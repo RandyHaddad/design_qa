@@ -1,0 +1,13 @@
+{
+  "calls": 62,
+  "successes": 62,
+  "errors": 0,
+  "avg_latency_s": 6.184795794948455,
+  "p50_latency_s": 5.389187335968018,
+  "p90_latency_s": 9.638749837875366,
+  "total_tokens_sum": 78421,
+  "prompt_tokens_sum": 27800,
+  "output_tokens_sum": 6895,
+  "avg_total_tokens": 1264.8548387096773,
+  "model": "gemini-2.5-flash"
+}

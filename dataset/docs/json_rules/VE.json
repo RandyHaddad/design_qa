@@ -1,0 +1,1368 @@
+{
+    "usage": {
+      "credits": 4,
+      "num_pages": 4,
+      "num_fields": 466
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "VE.1.1 Vehicle Number\n\nVE.1.1.1 The assigned vehicle number must appear on the vehicle as follows:\n\n- Locations: in three places, on the front of the chassis and both sides\n- Height: 150 mm minimum\n- Font: Block numbers (sans serif characters without italic, outline, shadow, or cursive numbers)\n- Stroke Width and Spacing between numbers: 18 mm minimum\n- Color: White numbers on a black background OR black numbers on a white background\n- Background: round, oval, square or rectangular\n- Spacing: 25 mm minimum between the edge of the numbers and the edge of the background\n- The numbers must not be obscured by parts of the vehicle\n\nVE.1.1.2 Additional letters or numerals must not show before or after the vehicle number",
+            "title": "VEHICLE IDENTIFICATION",
+            "figures": [],
+            "children": [
+              {
+                "text": "The assigned vehicle number must appear on the vehicle as follows:\n\n- Locations: in three places, on the front of the chassis and both sides\n- Height: 150 mm minimum\n- Font: Block numbers (sans serif characters without italic, outline, shadow, or cursive numbers)\n- Stroke Width and Spacing between numbers: 18 mm minimum\n- Color: White numbers on a black background OR black numbers on a white background\n- Background: round, oval, square or rectangular\n- Spacing: 25 mm minimum between the edge of the numbers and the edge of the background\n- The numbers must not be obscured by parts of the vehicle",
+                "title": "Vehicle Number",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "The assigned vehicle number must appear on the vehicle as follows:\n\n- Locations: in three places, on the front of the chassis and both sides\n- Height: 150 mm minimum\n- Font: Block numbers (sans serif characters without italic, outline, shadow, or cursive numbers)\n- Stroke Width and Spacing between numbers: 18 mm minimum\n- Color: White numbers on a black background OR black numbers on a white background\n- Background: round, oval, square or rectangular\n- Spacing: 25 mm minimum between the edge of the numbers and the edge of the background\n- The numbers must not be obscured by parts of the vehicle",
+                    "title": "Vehicle Number Display",
+                    "rule_number": "VE.1.1.1"
+                  },
+                  {
+                    "text": "Additional letters or numerals must not show before or after the vehicle number",
+                    "title": "Additional Letters or Numerals",
+                    "rule_number": "VE.1.1.2"
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team paints their vehicle number in block font on the front and sides of their car, ensuring the numbers are not obscured by any vehicle parts."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle number must be visible and not obscured by any vehicle parts."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The vehicle number should be displayed in three places: on the front of the chassis and both sides.",
+                      "q": "Where should the vehicle number be displayed?"
+                    },
+                    {
+                      "a": "The font must be block numbers (sans serif) without italic, outline, shadow, or cursive styles. The color should be white on a black background or black on a white background.",
+                      "q": "What are the requirements for the vehicle number's font and color?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must display its assigned number in specific locations and formats to ensure visibility and compliance with competition standards.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "VE.1.1",
+                "cross_references": []
+              },
+              {
+                "text": "Each vehicle must clearly display the school name.\n\n- Abbreviations are allowed if unique and generally recognized\n- The name must be in Roman characters minimum 50 mm high on both sides of the vehicle.\n- The characters must be placed on a high contrast background in an easily visible location.\n- The school name may also appear in non Roman characters, but the Roman character version must be uppermost on the sides.",
+                "title": "School Name",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses a high-contrast background to display their school name in Roman characters on both sides of their vehicle."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The school name must be easily visible and in Roman characters."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, abbreviations are allowed if they are unique and generally recognized.",
+                      "q": "Can the school name be abbreviated?"
+                    },
+                    {
+                      "a": "The minimum height for the school name characters is 50 mm.",
+                      "q": "What is the minimum height for the school name characters?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must display the school name prominently, using Roman characters, to ensure clear identification of the team.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "VE.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "The SAE International Logo must be displayed on the front and/or both sides of the vehicle in a prominent location.",
+                "title": "SAE Logo",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team places the SAE Logo on the front of their vehicle to ensure it is visible during inspections."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The SAE Logo must be prominently displayed to signify competition participation."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The SAE Logo should be placed on the front and/or both sides of the vehicle in a prominent location.",
+                      "q": "Where should the SAE Logo be placed on the vehicle?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must prominently display the SAE International Logo to signify participation in the competition.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "VE.1.3",
+                "cross_references": []
+              },
+              {
+                "text": "The vehicle must have space for the Inspection Sticker(s) IN.13.2 that is:\n\n- A clear and unobstructed area, minimum 25 cm wide x 20 cm high\n- Located on the upper front surface of the nose along the vehicle centerline",
+                "title": "Inspection Sticker",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures there is a clear space on the nose of their vehicle for the inspection sticker."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The inspection sticker space must be clear and unobstructed."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The inspection sticker space should be located on the upper front surface of the nose along the vehicle centerline.",
+                      "q": "Where should the inspection sticker space be located?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must have a designated space for inspection stickers to ensure compliance with inspection requirements.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "VE.1.4",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.13.2"
+                  }
+                ]
+              },
+              {
+                "text": "VE.1.5.1 Each vehicle must have a functional, properly mounted transponder and/or RFID tag of the specified type(s)\n\nVE.1.5.2 Refer to the Rules FAQ on the FSAE Online website for transponder and RFID tag information and mounting details",
+                "title": "Transponder / RFID Tag",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "Each vehicle must have a functional, properly mounted transponder and/or RFID tag of the specified type(s)",
+                    "title": "Transponder / RFID Tag Requirement",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team installs a transponder on their vehicle to ensure it can be tracked during the race."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The transponder or RFID tag must be functional and properly mounted."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The transponder or RFID tag is used for tracking and identifying the vehicle during the competition.",
+                          "q": "What is the purpose of the transponder or RFID tag?"
+                        }
+                      ],
+                      "interpretation": "Vehicles must be equipped with a functional transponder or RFID tag to facilitate tracking and identification during the competition.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "VE.1.5.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Refer to the Rules FAQ on the FSAE Online website for transponder and RFID tag information and mounting details",
+                    "title": "Transponder / RFID Tag Information",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team checks the FSAE Online website to ensure their RFID tag is mounted correctly."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The FSAE Online website provides accurate and up-to-date information on transponder and RFID tag requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Teams can find this information in the Rules FAQ on the FSAE Online website.",
+                          "q": "Where can teams find information on transponder and RFID tag specifications?"
+                        }
+                      ],
+                      "interpretation": "Teams should consult the FSAE Online website for detailed information on transponder and RFID tag specifications and mounting instructions.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "VE.1.5.2",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team installs a transponder on their vehicle to ensure it can be tracked during the race."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The transponder or RFID tag must be functional and properly mounted."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The transponder or RFID tag is used for tracking and identifying the vehicle during the competition.",
+                      "q": "What is the purpose of the transponder or RFID tag?"
+                    }
+                  ],
+                  "interpretation": "Vehicles must be equipped with a functional transponder or RFID tag to facilitate tracking and identification during the competition.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "VE.1.5",
+                "cross_references": []
+              }
+            ],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team ensures their vehicle has the correct number, school name, and SAE logo displayed, with space for inspection stickers and a transponder."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "The vehicle identification elements must be clearly visible and comply with the specified requirements."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "The vehicle number must be displayed in three places, with specific font, color, and size requirements.",
+                  "q": "What are the requirements for displaying the vehicle number?"
+                },
+                {
+                  "a": "The school name should be displayed on both sides of the vehicle in Roman characters.",
+                  "q": "Where should the school name be displayed?"
+                }
+              ],
+              "interpretation": "The vehicle must display its assigned number, school name, SAE logo, and have space for inspection stickers and a transponder/RFID tag to ensure proper identification and compliance with competition requirements.",
+              "domain_category": "Documentation"
+            },
+            "rule_number": "VE.1",
+            "cross_references": []
+          },
+          {
+            "text": "VE.2.1 Jacking Point\n\nVE.2.1.1 A Jacking Point must be provided at the rear of the vehicle\n\nVE.2.1.2 The Jacking Point must be:\n\n- Capable of supporting the vehicle weight and of engaging the organizer Quick Jacks\n- Visible to a person standing 1 m behind the vehicle\n- Color: Orange\n- Oriented laterally and perpendicular to the centerline of the vehicle\n- Made from round, 25 - 30 mm OD aluminum or steel tube\n- Exposed around the lower 180° of its circumference over a minimum length of 280 mm\n- Access from the rear of the tube must be unobstructed for 300 mm or more of its length\n- The height of the tube must allow 75 mm minimum clearance from the bottom of the tube to the ground\n- When the vehicle is raised to where the bottom of the tube is 200 mm above ground, the wheels do not touch the ground when they are in full rebound",
+            "title": "VEHICLE EQUIPMENT",
+            "figures": [],
+            "children": [
+              {
+                "text": "A Jacking Point must be provided at the rear of the vehicle",
+                "title": "Jacking Point",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "A Jacking Point must be provided at the rear of the vehicle",
+                    "title": "Jacking Point Requirement",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team installs a jacking point at the rear of their vehicle to allow for easy lifting during maintenance."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The jacking point must be functional and properly located at the rear of the vehicle."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The jacking point should be located at the rear of the vehicle.",
+                          "q": "Where should the jacking point be located?"
+                        }
+                      ],
+                      "interpretation": "The vehicle must have a designated jacking point at the rear to facilitate lifting and maintenance.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "VE.2.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The Jacking Point must be:\n\n- Capable of supporting the vehicle weight and of engaging the organizer Quick Jacks\n- Visible to a person standing 1 m behind the vehicle\n- Color: Orange\n- Oriented laterally and perpendicular to the centerline of the vehicle\n- Made from round, 25 - 30 mm OD aluminum or steel tube\n- Exposed around the lower 180° of its circumference over a minimum length of 280 mm\n- Access from the rear of the tube must be unobstructed for 300 mm or more of its length\n- The height of the tube must allow 75 mm minimum clearance from the bottom of the tube to the ground\n- When the vehicle is raised to where the bottom of the tube is 200 mm above ground, the wheels do not touch the ground when they are in full rebound",
+                    "title": "Jacking Point Specifications",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team uses a round steel tube painted orange to create a jacking point that meets the specified requirements."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The jacking point must be visible and meet all specified design requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The jacking point should be orange.",
+                          "q": "What color should the jacking point be?"
+                        }
+                      ],
+                      "interpretation": "The jacking point must meet specific design and visibility requirements to ensure it can be used effectively during vehicle maintenance.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "VE.2.1.2",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team installs a jacking point at the rear of their vehicle to allow for easy lifting during maintenance."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The jacking point must be functional and properly located at the rear of the vehicle."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The jacking point should be located at the rear of the vehicle.",
+                      "q": "Where should the jacking point be located?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must have a designated jacking point at the rear to facilitate lifting and maintenance.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "VE.2.1",
+                "cross_references": []
+              },
+              {
+                "text": "Each vehicle must have a removable device which attaches to the rear of the vehicle that:\n\n- Allows two people, standing erect behind the vehicle, to push the vehicle around the competition site\n- Is capable of slowing and stopping the forward motion of the vehicle and pulling it rearwards",
+                "title": "Push Bar",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team designs a push bar that can be easily attached and removed from the rear of their vehicle."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The push bar must be functional and allow for manual control of the vehicle."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The push bar allows two people to push, slow, and stop the vehicle manually.",
+                      "q": "What is the purpose of the push bar?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must be equipped with a push bar to facilitate manual movement and control during the competition.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "VE.2.2",
+                "cross_references": []
+              },
+              {
+                "text": "VE.2.3.1 Each team must have two or more fire extinguishers.\n\n- One extinguisher must readily be available in the team’s paddock area\n- One extinguisher must accompany the vehicle when moved using the push bar A commercially available on board fire system may be used instead of the fire extinguisher that accompanies the vehicle\n\nVE.2.3.2 Hand held fire extinguishers must NOT be mounted on or in the vehicle\n\nVE.2.3.3 Each fire extinguisher must meet the following:\n\n- Capacity: 0.9 kg (2 lbs)\n- Working Medium: Dry chemical/dry powder. Aqueous Film Forming Foam (AFFF) and Halon extinguishers and systems are prohibited.\n- Equipped with a manufacturer installed pressure/charge gauge.\n- Minimum acceptable ratings:\n\n• USA, Canada & Brazil: 10BC or 1A 10BC\n• Europe: 34B or 5A 34B\n• Australia: 20BE or 1A 10BE\n\n- Extinguishers of larger capacity (higher numerical ratings) are acceptable.",
+                "title": "Fire Extinguisher",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "Each team must have two or more fire extinguishers.\n\n- One extinguisher must readily be available in the team’s paddock area\n- One extinguisher must accompany the vehicle when moved using the push bar A commercially available on board fire system may be used instead of the fire extinguisher that accompanies the vehicle",
+                    "title": "Fire Extinguisher Requirement",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team keeps one fire extinguisher in their paddock area and another with the vehicle during movement."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The fire extinguishers must be readily available and meet the specified requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A team must have at least two fire extinguishers.",
+                          "q": "How many fire extinguishers must a team have?"
+                        }
+                      ],
+                      "interpretation": "Teams must have at least two fire extinguishers, one in the paddock and one accompanying the vehicle, to ensure safety during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Hand held fire extinguishers must NOT be mounted on or in the vehicle",
+                    "title": "Fire Extinguisher Mounting",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team ensures their fire extinguishers are not mounted on the vehicle to comply with safety regulations."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Mounting fire extinguishers on the vehicle poses a safety risk."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, handheld fire extinguishers must not be mounted on or in the vehicle.",
+                          "q": "Can handheld fire extinguishers be mounted on the vehicle?"
+                        }
+                      ],
+                      "interpretation": "Handheld fire extinguishers should not be mounted on the vehicle to prevent potential hazards during operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Each fire extinguisher must meet the following:\n\n- Capacity: 0.9 kg (2 lbs)\n- Working Medium: Dry chemical/dry powder. Aqueous Film Forming Foam (AFFF) and Halon extinguishers and systems are prohibited.\n- Equipped with a manufacturer installed pressure/charge gauge.\n- Minimum acceptable ratings:\n\n• USA, Canada & Brazil: 10BC or 1A 10BC\n• Europe: 34B or 5A 34B\n• Australia: 20BE or 1A 10BE\n\n- Extinguishers of larger capacity (higher numerical ratings) are acceptable.",
+                    "title": "Fire Extinguisher Specifications",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team selects fire extinguishers that meet the required capacity and rating standards for their region."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The fire extinguishers must meet the specified capacity and rating requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The minimum capacity for a fire extinguisher is 0.9 kg (2 lbs).",
+                          "q": "What is the minimum capacity for a fire extinguisher?"
+                        }
+                      ],
+                      "interpretation": "Fire extinguishers must meet specific capacity and rating requirements to ensure they are effective in case of a fire.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.3.3",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team keeps one fire extinguisher in their paddock area and another with the vehicle during movement."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The fire extinguishers must be readily available and meet the specified requirements."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A team must have at least two fire extinguishers.",
+                      "q": "How many fire extinguishers must a team have?"
+                    }
+                  ],
+                  "interpretation": "Teams must have at least two fire extinguishers, one in the paddock and one accompanying the vehicle, to ensure safety during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.2.3",
+                "cross_references": []
+              },
+              {
+                "text": "The following items must accompany the vehicle at all times:\n\n- Two pairs of High Voltage insulating gloves\n- A multimeter",
+                "title": "Electrical Equipment (EV Only)",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures their electric vehicle is equipped with high voltage gloves and a multimeter for safety."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The specified electrical equipment is necessary for safe operation of electric vehicles."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Two pairs of High Voltage insulating gloves and a multimeter must accompany the vehicle.",
+                      "q": "What electrical equipment must accompany an electric vehicle?"
+                    }
+                  ],
+                  "interpretation": "Electric vehicles must carry specific electrical safety equipment to ensure safe handling and operation during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.2.4",
+                "cross_references": []
+              },
+              {
+                "text": "VE.2.5.1 The mounts for video/photographic cameras must be of a safe and secure design.\n\nVE.2.5.2 All camera installations must be approved at Technical Inspection.\n\nVE.2.5.3 Helmet mounted cameras and helmet camera mounts are prohibited.\n\nVE.2.5.4 The body of a camera or recording unit that weighs more than 0.25 kg must be secured at a minimum of two points on different sides of the camera body.\n\nVE.2.5.5 If a tether is used to restrain the camera, the tether length must be limited to prevent contact with the driver.",
+                "title": "Camera Mounts",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "The mounts for video/photographic cameras must be of a safe and secure design.",
+                    "title": "Camera Mount Design",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team designs a camera mount that securely holds a camera in place during the race."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Camera mounts must be secure to prevent accidents."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Camera mounts must be of a safe and secure design.",
+                          "q": "What is required for camera mounts on the vehicle?"
+                        }
+                      ],
+                      "interpretation": "Camera mounts must be designed to securely hold cameras in place to prevent accidents during vehicle operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.5.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "All camera installations must be approved at Technical Inspection.",
+                    "title": "Camera Installation Approval",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits their camera installation for approval during technical inspection."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Camera installations must meet safety standards to be approved."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, all camera installations must be approved at Technical Inspection.",
+                          "q": "Do camera installations need approval?"
+                        }
+                      ],
+                      "interpretation": "All camera installations must be inspected and approved to ensure they meet safety standards.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.5.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Helmet mounted cameras and helmet camera mounts are prohibited.",
+                    "title": "Helmet Mounted Cameras",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team avoids using helmet mounted cameras to comply with safety regulations."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Helmet mounted cameras pose a safety risk."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, helmet mounted cameras and mounts are prohibited.",
+                          "q": "Are helmet mounted cameras allowed?"
+                        }
+                      ],
+                      "interpretation": "Helmet mounted cameras are not allowed to prevent potential safety hazards during vehicle operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.5.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The body of a camera or recording unit that weighs more than 0.25 kg must be secured at a minimum of two points on different sides of the camera body.",
+                    "title": "Camera Weight and Securing",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team secures a heavy camera at two points to ensure it remains stable during the race."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Securing cameras at multiple points ensures stability and safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They must be secured at a minimum of two points on different sides of the camera body.",
+                          "q": "How should cameras weighing more than 0.25 kg be secured?"
+                        }
+                      ],
+                      "interpretation": "Heavier cameras must be secured at multiple points to ensure stability and safety during vehicle operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.5.4",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "If a tether is used to restrain the camera, the tether length must be limited to prevent contact with the driver.",
+                    "title": "Camera Tethering",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team uses a short tether to secure their camera, ensuring it cannot reach the driver."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Short tethers prevent cameras from contacting the driver."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The tether length must be limited to prevent contact with the driver.",
+                          "q": "What is the requirement for camera tethers?"
+                        }
+                      ],
+                      "interpretation": "Camera tethers must be short enough to prevent them from contacting the driver, ensuring safety during operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.2.5.5",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team designs a secure camera mount and gets it approved during technical inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Camera mounts and installations must be secure to ensure safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, helmet mounted cameras and mounts are prohibited.",
+                      "q": "Are helmet mounted cameras allowed?"
+                    }
+                  ],
+                  "interpretation": "Camera mounts and installations must be secure and approved to ensure safety during vehicle operation.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.2.5",
+                "cross_references": []
+              }
+            ],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team ensures their vehicle has a jacking point, push bar, and fire extinguishers to comply with competition requirements."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "The specified equipment is necessary for safe and compliant vehicle operation."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "The jacking point is used to lift the vehicle for maintenance.",
+                  "q": "What is the purpose of the jacking point?"
+                },
+                {
+                  "a": "A team must have at least two fire extinguishers.",
+                  "q": "How many fire extinguishers must a team have?"
+                }
+              ],
+              "interpretation": "The vehicle must be equipped with specific equipment such as a jacking point, push bar, fire extinguishers, and camera mounts to ensure safety and compliance during the competition.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "VE.2",
+            "cross_references": []
+          },
+          {
+            "text": "VE.3.1 General\n\nVE.3.1.1 Any Driver Equipment:\n\n- Must be in good condition with no tears, rips, open seams, areas of significant wear, abrasions or stains which might compromise performance.\n- Must fit properly\n- May be inspected at any time\n\nVE.3.1.2 Flame Resistant Material\n\n- For this section some, but not all, of the approved materials are: Carbon X, Indura, Nomex, Polybenzimidazole (common name PBI) and Proban.\n\nVE.3.1.3 Synthetic Material – Prohibited\n\n- Shirts, socks or other undergarments (not to be confused with flame resistant underwear) made from nylon or any other synthetic material which could melt when exposed to high heat are prohibited.\n\nVE.3.1.4 Officials may impound any non approved Driver Equipment until the end of the competition.",
+            "title": "DRIVER EQUIPMENT",
+            "figures": [],
+            "children": [
+              {
+                "text": "VE.3.1.1 Any Driver Equipment:\n\n- Must be in good condition with no tears, rips, open seams, areas of significant wear, abrasions or stains which might compromise performance.\n- Must fit properly\n- May be inspected at any time\n\nVE.3.1.2 Flame Resistant Material\n\n- For this section some, but not all, of the approved materials are: Carbon X, Indura, Nomex, Polybenzimidazole (common name PBI) and Proban.\n\nVE.3.1.3 Synthetic Material – Prohibited\n\n- Shirts, socks or other undergarments (not to be confused with flame resistant underwear) made from nylon or any other synthetic material which could melt when exposed to high heat are prohibited.\n\nVE.3.1.4 Officials may impound any non approved Driver Equipment until the end of the competition.",
+                "title": "General",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "Any Driver Equipment:\n\n- Must be in good condition with no tears, rips, open seams, areas of significant wear, abrasions or stains which might compromise performance.\n- Must fit properly\n- May be inspected at any time",
+                    "title": "Driver Equipment Condition",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver checks their suit for any tears or wear before the competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Driver equipment must be in good condition to ensure safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Driver equipment must be in good condition with no tears, rips, or significant wear.",
+                          "q": "What condition must driver equipment be in?"
+                        }
+                      ],
+                      "interpretation": "Driver equipment must be in good condition and fit properly to ensure safety and performance during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "For this section some, but not all, of the approved materials are: Carbon X, Indura, Nomex, Polybenzimidazole (common name PBI) and Proban.",
+                    "title": "Flame Resistant Material",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver ensures their suit is made from Nomex to comply with safety standards."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Flame-resistant materials are necessary to protect drivers from fire hazards."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Approved materials include Carbon X, Indura, Nomex, Polybenzimidazole (PBI), and Proban.",
+                          "q": "What materials are approved for driver equipment?"
+                        }
+                      ],
+                      "interpretation": "Driver equipment must be made from flame-resistant materials to protect against fire hazards during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Shirts, socks or other undergarments (not to be confused with flame resistant underwear) made from nylon or any other synthetic material which could melt when exposed to high heat are prohibited.",
+                    "title": "Synthetic Material – Prohibited",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver avoids wearing nylon socks to comply with safety regulations."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Synthetic materials pose a risk of melting and causing injury during a fire."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, synthetic materials that can melt under high heat are prohibited.",
+                          "q": "Are synthetic materials allowed for driver equipment?"
+                        }
+                      ],
+                      "interpretation": "Synthetic materials that can melt under high heat are prohibited for driver equipment to prevent injury during a fire.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.1.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Officials may impound any non approved Driver Equipment until the end of the competition.",
+                    "title": "Non-approved Equipment",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver has their non-approved gloves impounded by officials during the competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Non-approved equipment poses a safety risk and may be impounded."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Officials may impound non-approved driver equipment until the end of the competition.",
+                          "q": "What happens to non-approved driver equipment?"
+                        }
+                      ],
+                      "interpretation": "Officials have the authority to impound any driver equipment that does not meet approval standards to ensure safety during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.1.4",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver ensures their suit is made from Nomex to comply with safety standards."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Flame-resistant materials are necessary to protect drivers from fire hazards."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Approved materials include Carbon X, Indura, Nomex, Polybenzimidazole (PBI), and Proban.",
+                      "q": "What materials are approved for driver equipment?"
+                    }
+                  ],
+                  "interpretation": "Driver equipment must be in good condition, made from flame-resistant materials, and free from prohibited synthetic materials to ensure safety during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.3.1",
+                "cross_references": []
+              },
+              {
+                "text": "VE.3.2.1 The driver must wear a helmet which:\n\n- Is closed face with an integral, immovable chin guard\n- Contains an integrated visor/face shield supplied with the helmet\n- Meets an approved standard\n- Is properly labeled for that standard\n\nVE.3.2.2 Acceptable helmet standards are listed below. Any additional approved standards are shown on the Technical Inspection Form or the FAQ on the FSAE Online website.\n\n- Snell K2010, K2015, K2020, M2010, M2015, M2020, SA2010, SAH2010, SA2015, SA2020\n- SFI Specs 31.1/2010, 31.1/2015, 41.1/2010, 41.1/2015\n- FIA Standards FIA 8860-2004, FIA 8860-2010, FIA 8860-2018, FIA 8859-2015",
+                "title": "Helmet",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "The driver must wear a helmet which:\n\n- Is closed face with an integral, immovable chin guard\n- Contains an integrated visor/face shield supplied with the helmet\n- Meets an approved standard\n- Is properly labeled for that standard",
+                    "title": "Helmet Requirements",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver selects a helmet that meets the Snell SA2020 standard for safety."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Helmets must meet specific safety standards to ensure driver protection."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Drivers must wear a closed face helmet with an integral, immovable chin guard and an integrated visor/face shield.",
+                          "q": "What type of helmet must drivers wear?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear helmets that meet specific safety standards to ensure protection during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Acceptable helmet standards are listed below. Any additional approved standards are shown on the Technical Inspection Form or the FAQ on the FSAE Online website.\n\n- Snell K2010, K2015, K2020, M2010, M2015, M2020, SA2010, SAH2010, SA2015, SA2020\n- SFI Specs 31.1/2010, 31.1/2015, 41.1/2010, 41.1/2015\n- FIA Standards FIA 8860-2004, FIA 8860-2010, FIA 8860-2018, FIA 8859-2015",
+                    "title": "Helmet Standards",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver ensures their helmet meets the FIA 8860-2018 standard for competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Helmets must meet specific standards to ensure driver safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Acceptable standards include Snell K2010, K2015, K2020, M2010, M2015, M2020, SA2010, SAH2010, SA2015, SA2020, SFI Specs 31.1/2010, 31.1/2015, 41.1/2010, 41.1/2015, and FIA Standards FIA 8860-2004, FIA 8860-2010, FIA 8860-2018, FIA 8859-2015.",
+                          "q": "What are some of the acceptable helmet standards?"
+                        }
+                      ],
+                      "interpretation": "Helmets must meet specific standards to ensure they provide adequate protection during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.2.2",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver selects a helmet that meets the Snell SA2020 standard for safety."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Helmets must meet specific safety standards to ensure driver protection."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Drivers must wear a closed face helmet with an integral, immovable chin guard and an integrated visor/face shield.",
+                      "q": "What type of helmet must drivers wear?"
+                    }
+                  ],
+                  "interpretation": "Drivers must wear helmets that meet specific safety standards to ensure protection during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.3.2",
+                "cross_references": []
+              },
+              {
+                "text": "The driver must wear the following:\n\nVE.3.3.1 Driver Suit\n\nA one piece suit, made from a minimum of two layers of Flame Resistant Material that covers the body from the neck to the ankles and the wrists.\n\nEach suit must meet one or more of the following standards and be labeled as such:\n\n- SFI 3.2A/5 (or higher ex: /10, /15, /20)\n- SFI 3.4/5 (or higher ex: /10, /15, /20)\n- FIA Standard 1986\n- FIA Standard 8856-2000\n- FIA Standard 8856-2018\n\nVE.3.3.2 Underclothing\n\nAll competitors should wear fire retardant underwear (long pants and long sleeve shirt) under their approved Driver Suit.\n\nVE.3.3.3 Balaclava\n\nA Balaclava (head sock) which covers the driver’s head, hair and neck, made from Flame Resistant Material\n\nVE.3.3.4 Socks\n\nSocks made from Flame Resistant Material that cover the bare skin between the driver’s suit and the Shoes.\n\nVE.3.3.5 Shoes\n\nShoes or boots made from Flame Resistant Material that meet an approved standard and labeled as such:\n\n- SFI Spec 3.3\n- FIA Standard 8856-2000\n- FIA Standard 8856-2018\n\nVE.3.3.6 Gloves\n\nGloves made from Flame Resistant Material.\n\nGloves of all leather construction or fire retardant gloves constructed using leather palms with no insulating Flame Resistant Material underneath are not acceptable.\n\nVE.3.3.7 Arm Restraints\n\n- Arm restraints must be worn in a way that the driver can release them and exit the vehicle unassisted regardless of the vehicle’s position.\n- Arm restraints must be commercially manufactured. Arm restraints certified to SFI Spec 3.3 and labeled as such meet this requirement.",
+                "title": "Driver Gear",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "A one piece suit, made from a minimum of two layers of Flame Resistant Material that covers the body from the neck to the ankles and the wrists.\n\nEach suit must meet one or more of the following standards and be labeled as such:\n\n- SFI 3.2A/5 (or higher ex: /10, /15, /20)\n- SFI 3.4/5 (or higher ex: /10, /15, /20)\n- FIA Standard 1986\n- FIA Standard 8856-2000\n- FIA Standard 8856-2018",
+                    "title": "Driver Suit",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears a suit that meets the FIA Standard 8856-2018 for safety."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Driver suits must meet specific standards to ensure safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A driver suit must meet standards such as SFI 3.2A/5, SFI 3.4/5, FIA Standard 1986, FIA Standard 8856-2000, or FIA Standard 8856-2018.",
+                          "q": "What standards must a driver suit meet?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear a flame-resistant suit that meets specific safety standards to ensure protection during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "All competitors should wear fire retardant underwear (long pants and long sleeve shirt) under their approved Driver Suit.",
+                    "title": "Underclothing",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears fire retardant underwear beneath their suit for added safety."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Fire retardant underwear provides additional protection against fire hazards."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Competitors should wear fire retardant underwear (long pants and long sleeve shirt) under their driver suit.",
+                          "q": "What type of underclothing should competitors wear?"
+                        }
+                      ],
+                      "interpretation": "Competitors should wear fire retardant underwear beneath their driver suit to provide additional protection against fire hazards.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A Balaclava (head sock) which covers the driver’s head, hair and neck, made from Flame Resistant Material",
+                    "title": "Balaclava",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears a flame-resistant balaclava to ensure their head and neck are protected."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "A balaclava provides essential protection for the head and neck."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A balaclava protects the driver's head, hair, and neck from fire hazards.",
+                          "q": "What is the purpose of a balaclava?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear a flame-resistant balaclava to protect their head, hair, and neck from fire hazards during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Socks made from Flame Resistant Material that cover the bare skin between the driver’s suit and the Shoes.",
+                    "title": "Socks",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears flame-resistant socks to ensure their feet are protected."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Flame-resistant socks provide essential protection for the feet."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Drivers should wear socks made from flame-resistant material.",
+                          "q": "What type of socks should drivers wear?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear flame-resistant socks to protect their feet and ankles from fire hazards during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.4",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Shoes or boots made from Flame Resistant Material that meet an approved standard and labeled as such:\n\n- SFI Spec 3.3\n- FIA Standard 8856-2000\n- FIA Standard 8856-2018",
+                    "title": "Shoes",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears shoes that meet the FIA Standard 8856-2018 for safety."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Driver shoes must meet specific standards to ensure safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Driver shoes must meet standards such as SFI Spec 3.3, FIA Standard 8856-2000, or FIA Standard 8856-2018.",
+                          "q": "What standards must driver shoes meet?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear flame-resistant shoes that meet specific safety standards to ensure protection during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.5",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Gloves made from Flame Resistant Material.\n\nGloves of all leather construction or fire retardant gloves constructed using leather palms with no insulating Flame Resistant Material underneath are not acceptable.",
+                    "title": "Gloves",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears flame-resistant gloves to ensure their hands are protected."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Flame-resistant gloves provide essential protection for the hands."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Gloves of all leather construction or those with leather palms and no insulating flame-resistant material underneath are not acceptable.",
+                          "q": "What type of gloves are not acceptable?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear flame-resistant gloves to protect their hands from fire hazards during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.6",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Arm restraints must be worn in a way that the driver can release them and exit the vehicle unassisted regardless of the vehicle’s position.\n\nArm restraints must be commercially manufactured. Arm restraints certified to SFI Spec 3.3 and labeled as such meet this requirement.",
+                    "title": "Arm Restraints",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A driver wears arm restraints that meet the SFI Spec 3.3 standard for safety."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Arm restraints must allow for unassisted exit to ensure driver safety."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Arm restraints ensure the driver can exit the vehicle unassisted, regardless of its position.",
+                          "q": "What is the purpose of arm restraints?"
+                        }
+                      ],
+                      "interpretation": "Drivers must wear arm restraints that allow them to exit the vehicle unassisted to ensure safety during the competition.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "VE.3.3.7",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver wears a suit that meets the FIA Standard 8856-2018 for safety."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Driver suits must meet specific standards to ensure safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A driver suit must meet standards such as SFI 3.2A/5, SFI 3.4/5, FIA Standard 1986, FIA Standard 8856-2000, or FIA Standard 8856-2018.",
+                      "q": "What standards must a driver suit meet?"
+                    }
+                  ],
+                  "interpretation": "Drivers must wear specific gear, including a flame-resistant suit, underclothing, balaclava, socks, shoes, gloves, and arm restraints, to ensure safety during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "VE.3.3",
+                "cross_references": []
+              }
+            ],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A driver wears a suit that meets the FIA Standard 8856-2018 for safety."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Driver suits must meet specific standards to ensure safety."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "A driver suit must meet standards such as SFI 3.2A/5, SFI 3.4/5, FIA Standard 1986, FIA Standard 8856-2000, or FIA Standard 8856-2018.",
+                  "q": "What standards must a driver suit meet?"
+                }
+              ],
+              "interpretation": "Drivers must wear specific gear, including a flame-resistant suit, underclothing, balaclava, socks, shoes, gloves, and arm restraints, to ensure safety during the competition.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "VE.3",
+            "cross_references": []
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/bdcff677-965e-4530-916c-cefe5b8156ff"
+  }

@@ -1,0 +1,611 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="SAE INTERNATIONAL" />
+    <node id="FORMULA SAE COMPETITION" />
+    <node id="VERSION 1.0" />
+    <node id="FORMULA SAE" />
+    <node id="COLLEGIATE DESIGN SERIES" />
+    <node id="FORMULA SAE RULES COMMITTEE" />
+    <node id="UNIVERSITY" />
+    <node id="FSAE ONLINE WEBSITE" />
+    <node id="EVENT WEBSITE" />
+    <node id="ELECTRICAL SYSTEM OFFICER" />
+    <node id="ELECTRICAL SYSTEM ADVISOR" />
+    <node id="FACULTY ADVISOR" />
+    <node id="ORGANIZER" />
+    <node id="COMPETITION SITE" />
+    <node id="FORMULA SAE RULES 2024" />
+    <node id="ELECTRONIC THROTTLE CONTROL (ETC)" />
+    <node id="STRUCTURAL EQUIVALENCY SPREADSHEET (SES)" />
+    <node id="ELECTRICAL SYSTEMS OFFICER" />
+    <node id="ELECTRICAL SYSTEMS ADVISOR" />
+    <node id="DYNAMIC EVENT OFFICIALS" />
+    <node id="FORMULA SAE&#174; RULES 2024" />
+    <node id="TECHNICAL INSPECTION" />
+    <node id="WHEELS AND TIRES" />
+    <node id="CHASSIS" />
+    <node id="STEERING WHEEL" />
+    <node id="REAR WHEEL STEERING" />
+    <node id="STRUCTURAL EQUIVALENCY SPREADSHEET" />
+    <node id="ROLL HOOP" />
+    <node id="PRIMARY STRUCTURE" />
+    <node id="FRONT BULKHEAD" />
+    <node id="IMPACT ATTENUATOR" />
+    <node id="PRIMARY STRUCTURE ENVELOPE" />
+    <node id="ROLLOVER PROTECTION ENVELOPE" />
+    <node id="MAJOR STRUCTURE" />
+    <node id="TIRE SURFACE ENVELOPE" />
+    <node id="MAIN HOOP" />
+    <node id="COMPONENT ENVELOPE" />
+    <node id="BUCKLING MODULUS" />
+    <node id="TRIANGULATION" />
+    <node id="TUBING AND MATERIAL" />
+    <node id="TEAM" />
+    <node id="SES" />
+    <node id="MAIN HOOP BRACES" />
+    <node id="HEAD RESTRAINT PROTECTION" />
+    <node id="FRONT HOOP" />
+    <node id="SIDE IMPACT STRUCTURE" />
+    <node id="SHOULDER HARNESS MOUNTING" />
+    <node id="ANTI-SUBMARINE BELT" />
+    <node id="LAP BELT" />
+    <node id="SHOULDER BELT" />
+    <node id="ANTI INTRUSION PLATE" />
+    <node id="COMPETITION YEAR" />
+    <node id="CUSTOM IMPACT ATTENUATOR" />
+    <node id="STANDARD IMPACT ATTENUATOR" />
+    <node id="HONEYCOMB ATTENUATOR" />
+    <node id="FOAM ATTENUATOR" />
+    <node id="FIREWALL" />
+    <node id="TRACTIVE SYSTEM FIREWALL" />
+    <node id="HARNESS" />
+    <node id="BRAKE SYSTEM ENCODER" />
+    <node id="ELECTRONIC THROTTLE CONTROL" />
+    <node id="ACCELERATOR PEDAL POSITION SENSOR" />
+    <node id="ALUMINUM ALLOY 6061-T6" />
+    <node id="ELECTRIC VEHICLE (EV)" />
+    <node id="CAN" />
+    <node id="FLEXRAY" />
+    <node id="COCKPIT" />
+    <node id="SHOULDER BELT MOUNT" />
+    <node id="COMPRESSED GAS CYLINDER" />
+    <node id="CATCH CANS" />
+    <node id="MOTOR SCATTER SHIELD" />
+    <node id="STEEL" />
+    <node id="SENSATA" />
+    <node id="THROTTLE POSITION SENSOR" />
+    <node id="ELECTRONIC THROTTLE" />
+    <node id="BRAKE SYSTEM PLAUSIBILITY DEVICE" />
+    <node id="BSPD" />
+    <node id="FUEL SYSTEM" />
+    <node id="ELECTRIC VEHICLES" />
+    <node id="TRACTIVE SYSTEM" />
+    <node id="ELECTRICAL SYSTEM FORM" />
+    <node id="ENERGY METER" />
+    <node id="ACCELERATION EVENT" />
+    <node id="SKIDPAD EVENT" />
+    <node id="AUTOCROSS EVENT" />
+    <node id="ENDURANCE EVENT" />
+    <node id="OUTBOARD WHEEL MOTORS" />
+    <node id="ACCUMULATOR CONTAINER" />
+    <node id="GLV SYSTEM" />
+    <node id="APPS" />
+    <node id="BSE" />
+    <node id="ISO 7010-W012" />
+    <node id="TRACTIVE SYSTEM MEASURING POINTS (TSMP)" />
+    <node id="TRACTIVE SYSTEM ACTIVE LIGHT (TSAL)" />
+    <node id="ACCUMULATOR MANAGEMENT SYSTEM" />
+    <node id="SHUTDOWN CIRCUIT" />
+    <node id="ELECTRICAL TECHNICAL INSPECTION" />
+    <node id="INSULATION MONITORING DEVICE (IMD)" />
+    <node id="BENDER ISOMETER&#174; IR155-3203" />
+    <node id="BENDER ISOMETER&#174; IR155-3204" />
+    <node id="TSMS" />
+    <node id="MASTER SWITCHES" />
+    <node id="SHUTDOWN BUTTONS" />
+    <node id="CHARGER" />
+    <node id="CHARGING SHUTDOWN CIRCUIT" />
+    <node id="INSULATION MONITORING DEVICE" />
+    <node id="CHIEF TECHNICAL INSPECTOR" />
+    <node id="MECHANICAL TECHNICAL INSPECTION" />
+    <node id="DRIVER COCKPIT CHECKS" />
+    <node id="EGRESS TEST" />
+    <node id="MECHANICAL INSPECTION" />
+    <node id="DRIVER TEMPLATE INSPECTION" />
+    <node id="COCKPIT TEMPLATE INSPECTION" />
+    <node id="TILT TEST" />
+    <node id="NOISE AND SWITCH TEST" />
+    <node id="RAIN TEST" />
+    <node id="BRAKE TEST" />
+    <node id="FSAE ONLINE" />
+    <node id="EXHAUST OUTLET" />
+    <node id="NOISE TEST" />
+    <node id="INSPECTION APPROVAL" />
+    <node id="INSPECTION STICKER" />
+    <node id="REINSPECTION" />
+    <node id="PRESENTATION EVENT" />
+    <node id="JUDGES" />
+    <node id="COST AND MANUFACTURING EVENT" />
+    <node id="COST EVENT" />
+    <node id="DESIGN EVENT" />
+    <node id="COST JUDGES" />
+    <node id="DESIGN JUDGES" />
+    <node id="CHIEF DESIGN JUDGE" />
+    <node id="DYNAMIC EVENTS" />
+    <node id="DYNAMIC AREA" />
+    <node id="STAGING AREA" />
+    <node id="PRACTICE AREA" />
+    <node id="DRIVER CHANGE AREA" />
+    <node id="EFFICIENCY EVENT" />
+    <node id="CHIEF MARSHALL/DIRECTOR OF OPERATIONS" />
+    <edge source="SAE INTERNATIONAL" target="FORMULA SAE COMPETITION">
+      <data key="d0">18.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FORMULA SAE">
+      <data key="d0">50.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="COLLEGIATE DESIGN SERIES">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FORMULA SAE RULES COMMITTEE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FSAE ONLINE WEBSITE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="EVENT WEBSITE">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FORMULA SAE RULES 2024">
+      <data key="d0">10.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FORMULA SAE&#174; RULES 2024">
+      <data key="d0">54.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FIREWALL">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="TRACTIVE SYSTEM FIREWALL">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="HARNESS">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="FSAE ONLINE">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="COST EVENT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="SAE INTERNATIONAL" target="DESIGN EVENT">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE COMPETITION" target="VERSION 1.0">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE COMPETITION" target="TECHNICAL INSPECTION">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="COLLEGIATE DESIGN SERIES">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="UNIVERSITY">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="FSAE ONLINE WEBSITE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="ELECTRICAL SYSTEM OFFICER">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="ELECTRICAL SYSTEM ADVISOR">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="FACULTY ADVISOR">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="EVENT WEBSITE">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="COMPETITION SITE">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="DYNAMIC EVENT OFFICIALS">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="ELECTRIC VEHICLES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="MECHANICAL INSPECTION">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="DESIGN JUDGES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="CHIEF DESIGN JUDGE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="DYNAMIC EVENTS">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="ENDURANCE EVENT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="EFFICIENCY EVENT">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE" target="TECHNICAL INSPECTION">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FSAE ONLINE WEBSITE" target="FORMULA SAE RULES 2024">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FSAE ONLINE WEBSITE" target="STANDARD IMPACT ATTENUATOR">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="EVENT WEBSITE" target="ORGANIZER">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ELECTRICAL SYSTEM OFFICER" target="ELECTRICAL SYSTEM ADVISOR">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="ELECTRICAL SYSTEM ADVISOR" target="FACULTY ADVISOR">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="ORGANIZER" target="COMPETITION SITE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE RULES 2024" target="ELECTRONIC THROTTLE CONTROL (ETC)">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE RULES 2024" target="STRUCTURAL EQUIVALENCY SPREADSHEET (SES)">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE RULES 2024" target="STRUCTURAL EQUIVALENCY SPREADSHEET">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ELECTRICAL SYSTEMS OFFICER" target="ELECTRICAL SYSTEMS ADVISOR">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="TECHNICAL INSPECTION">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="TEAM">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="SES">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="COMPETITION YEAR">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="CUSTOM IMPACT ATTENUATOR">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="BRAKE SYSTEM ENCODER">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="ALUMINUM ALLOY 6061-T6">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="ELECTRIC VEHICLE (EV)">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="SENSATA">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="BSPD">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="FUEL SYSTEM">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="RAIN TEST">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="BRAKE TEST">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="FSAE ONLINE">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="DYNAMIC AREA">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="STAGING AREA">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="PRACTICE AREA">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="DRIVER CHANGE AREA">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="ENDURANCE EVENT">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="ACCELERATION EVENT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="SKIDPAD EVENT">
+      <data key="d0">16.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="AUTOCROSS EVENT">
+      <data key="d0">16.0</data>
+    </edge>
+    <edge source="FORMULA SAE&#174; RULES 2024" target="EFFICIENCY EVENT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TECHNICAL INSPECTION" target="WHEELS AND TIRES">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="TECHNICAL INSPECTION" target="TRACTIVE SYSTEM">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TECHNICAL INSPECTION" target="CHIEF TECHNICAL INSPECTOR">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="TECHNICAL INSPECTION" target="ELECTRICAL TECHNICAL INSPECTION">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="TECHNICAL INSPECTION" target="INSPECTION APPROVAL">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="CHASSIS" target="STEERING WHEEL">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="CHASSIS" target="REAR WHEEL STEERING">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="CHASSIS" target="IMPACT ATTENUATOR">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="CHASSIS" target="COCKPIT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="CHASSIS" target="SHOULDER BELT MOUNT">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="CHASSIS" target="COMPRESSED GAS CYLINDER">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="STRUCTURAL EQUIVALENCY SPREADSHEET" target="TUBING AND MATERIAL">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="ROLL HOOP" target="PRIMARY STRUCTURE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="PRIMARY STRUCTURE" target="FRONT BULKHEAD">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="PRIMARY STRUCTURE" target="PRIMARY STRUCTURE ENVELOPE">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="PRIMARY STRUCTURE" target="ROLLOVER PROTECTION ENVELOPE">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FRONT BULKHEAD" target="IMPACT ATTENUATOR">
+      <data key="d0">15.0</data>
+    </edge>
+    <edge source="FRONT BULKHEAD" target="ANTI INTRUSION PLATE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="IMPACT ATTENUATOR" target="ANTI INTRUSION PLATE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="IMPACT ATTENUATOR" target="HONEYCOMB ATTENUATOR">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="IMPACT ATTENUATOR" target="FOAM ATTENUATOR">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="PRIMARY STRUCTURE ENVELOPE" target="MAJOR STRUCTURE">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="TIRE SURFACE ENVELOPE" target="MAIN HOOP">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="COMPONENT ENVELOPE">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="MAIN HOOP BRACES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="HEAD RESTRAINT PROTECTION">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="FRONT HOOP">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="SIDE IMPACT STRUCTURE">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="SHOULDER HARNESS MOUNTING">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="MAIN HOOP" target="TRACTIVE SYSTEM ACTIVE LIGHT (TSAL)">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="BUCKLING MODULUS" target="TRIANGULATION">
+      <data key="d0">5.0</data>
+    </edge>
+    <edge source="ANTI-SUBMARINE BELT" target="LAP BELT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="LAP BELT" target="SHOULDER BELT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="FIREWALL" target="COCKPIT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FIREWALL" target="CATCH CANS">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="ELECTRONIC THROTTLE CONTROL" target="ACCELERATOR PEDAL POSITION SENSOR">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ALUMINUM ALLOY 6061-T6" target="MOTOR SCATTER SHIELD">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="CAN" target="FLEXRAY">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MOTOR SCATTER SHIELD" target="STEEL">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="THROTTLE POSITION SENSOR" target="ELECTRONIC THROTTLE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ELECTRONIC THROTTLE" target="BRAKE SYSTEM PLAUSIBILITY DEVICE">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="BSPD" target="TRACTIVE SYSTEM">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ELECTRIC VEHICLES" target="TRACTIVE SYSTEM">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ELECTRIC VEHICLES" target="ELECTRICAL SYSTEM FORM">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="ELECTRIC VEHICLES" target="ENERGY METER">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="OUTBOARD WHEEL MOTORS">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="ACCUMULATOR CONTAINER">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="GLV SYSTEM">
+      <data key="d0">30.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="ISO 7010-W012">
+      <data key="d0">6.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="TRACTIVE SYSTEM MEASURING POINTS (TSMP)">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="TRACTIVE SYSTEM ACTIVE LIGHT (TSAL)">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="SHUTDOWN CIRCUIT">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="TSMS">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="ELECTRICAL TECHNICAL INSPECTION">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="TRACTIVE SYSTEM" target="INSULATION MONITORING DEVICE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ENERGY METER" target="ACCELERATION EVENT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ENERGY METER" target="SKIDPAD EVENT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ENERGY METER" target="AUTOCROSS EVENT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ENERGY METER" target="ENDURANCE EVENT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ACCELERATION EVENT" target="SKIDPAD EVENT">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="ENDURANCE EVENT" target="DRIVER CHANGE AREA">
+      <data key="d0">15.0</data>
+    </edge>
+    <edge source="ENDURANCE EVENT" target="CHIEF MARSHALL/DIRECTOR OF OPERATIONS">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="ENDURANCE EVENT" target="EFFICIENCY EVENT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="GLV SYSTEM" target="TRACTIVE SYSTEM ACTIVE LIGHT (TSAL)">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="GLV SYSTEM" target="SHUTDOWN CIRCUIT">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="GLV SYSTEM" target="MASTER SWITCHES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="APPS" target="BSE">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="ACCUMULATOR MANAGEMENT SYSTEM" target="SHUTDOWN CIRCUIT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ACCUMULATOR MANAGEMENT SYSTEM" target="CHARGING SHUTDOWN CIRCUIT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SHUTDOWN CIRCUIT" target="ELECTRICAL TECHNICAL INSPECTION">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="SHUTDOWN CIRCUIT" target="MASTER SWITCHES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="SHUTDOWN CIRCUIT" target="SHUTDOWN BUTTONS">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="INSULATION MONITORING DEVICE (IMD)" target="BENDER ISOMETER&#174; IR155-3203">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="INSULATION MONITORING DEVICE (IMD)" target="BENDER ISOMETER&#174; IR155-3204">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="CHARGER" target="CHARGING SHUTDOWN CIRCUIT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="CHARGING SHUTDOWN CIRCUIT" target="INSULATION MONITORING DEVICE">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="MECHANICAL TECHNICAL INSPECTION" target="DRIVER COCKPIT CHECKS">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="DRIVER COCKPIT CHECKS" target="EGRESS TEST">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="MECHANICAL INSPECTION" target="DRIVER TEMPLATE INSPECTION">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MECHANICAL INSPECTION" target="COCKPIT TEMPLATE INSPECTION">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MECHANICAL INSPECTION" target="TILT TEST">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="MECHANICAL INSPECTION" target="NOISE AND SWITCH TEST">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="FSAE ONLINE" target="PRESENTATION EVENT">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="FSAE ONLINE" target="COST AND MANUFACTURING EVENT">
+      <data key="d0">1.0</data>
+    </edge>
+    <edge source="EXHAUST OUTLET" target="NOISE TEST">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="INSPECTION APPROVAL" target="INSPECTION STICKER">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="INSPECTION APPROVAL" target="REINSPECTION">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="PRESENTATION EVENT" target="JUDGES">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="COST EVENT" target="COST JUDGES">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="DESIGN EVENT" target="DESIGN JUDGES">
+      <data key="d0">8.0</data>
+    </edge>
+  </graph>
+</graphml>

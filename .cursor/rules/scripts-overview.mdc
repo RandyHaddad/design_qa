@@ -1,0 +1,27 @@
+---
+globs: scripts/**
+---
+**Scripts overview and generation flow**
+
+- **common**:
+  - [scripts/common_prompts.py](mdc:scripts/common_prompts.py): shared prompt preamble string
+
+- **pdf cleanup and rule mining** (`scripts/pdf_cleanup/`):
+  - [scripts/pdf_cleanup/pdf_cleanup_pdfplumber.py](mdc:scripts/pdf_cleanup/pdf_cleanup_pdfplumber.py), [scripts/pdf_cleanup/rule_extraction_pdfplumber.py](mdc:scripts/pdf_cleanup/rule_extraction_pdfplumber.py): parse the PDF into text and rule lists
+  - [scripts/pdf_cleanup/extract_rules.py](mdc:scripts/pdf_cleanup/extract_rules.py), [scripts/pdf_cleanup/rule_nums.py](mdc:scripts/pdf_cleanup/rule_nums.py): produce section texts and rule number lists under `dataset/docs/`
+
+- **rule extraction dataset builders** (`scripts/rule_extraction/`):
+  - [scripts/rule_extraction/generate_retrieval_qa.py](mdc:scripts/rule_extraction/generate_retrieval_qa.py): emits `dataset/rule_extraction/rule_retrieval_qa.csv`
+  - [scripts/rule_extraction/generate_compilation_qa.py](mdc:scripts/rule_extraction/generate_compilation_qa.py): emits `dataset/rule_extraction/rule_compilation_qa.csv`
+
+- **rule comprehension dataset builders** (`scripts/rule_comprehension/`):
+  - definition: [scripts/rule_comprehension/definition_questions/generate_definition_qa.py](mdc:scripts/rule_comprehension/definition_questions/generate_definition_qa.py); image tooling in the same folder
+  - presence: [scripts/rule_comprehension/presence_questions/generate_presence_qa.py](mdc:scripts/rule_comprehension/presence_questions/generate_presence_qa.py); image tooling in the same folder
+  - outputs land in `dataset/rule_comprehension/` with matching images
+
+- **rule evaluation (compliance) dataset builders** (`scripts/rule_evaluation/`):
+  - [scripts/rule_evaluation/dimension_questions/generate_dimension_qa.py](mdc:scripts/rule_evaluation/dimension_questions/generate_dimension_qa.py) and support assets in `dimension_pdfs/` and `coord_orientations/`
+  - outputs land in `dataset/rule_compliance/rule_dimension_qa/` (both `context/` and `detailed_context/`)
+
+- **usage**: run these builders to regenerate CSVs/images if needed; keep outputs consistent with the schemas consumed by [eval/metrics/metrics.py](mdc:eval/metrics/metrics.py).
+

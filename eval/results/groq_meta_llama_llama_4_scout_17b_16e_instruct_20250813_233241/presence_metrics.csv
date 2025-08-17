@@ -1,0 +1,739 @@
+question,image,raw_text,model_prediction,model_explanation,latency_s,input_image_bytes,prompt_tokens,output_tokens,total_tokens,finish_reason,safety,structured_json,exception
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front hoop or the front roll hoop visible in the close-up view? Answer simply with yes or no.",1.jpg,no,no,,1.7054312229156494,580802,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front hoop or the front roll hoop visible in the close-up view? Answer simply with yes or no.",2.jpg,no,no,,1.4176311492919922,549458,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the pedal box or the pedal assembly visible in the close-up view? Answer simply with yes or no.",3.jpg,no,no,,1.1015117168426514,465844,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the pedal box or the pedal assembly visible in the close-up view? Answer simply with yes or no.",4.jpg,no,no,,1.6151621341705322,602355,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the roll hoop or the roll hoops visible in the close-up view? Answer simply with yes or no.",5.jpg,no,no,,1.277742624282837,460279,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the roll hoop or the roll hoops visible in the close-up view? Answer simply with yes or no.",6.jpg,yes,yes,,1.4300487041473389,585301,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the main hoop visible in the close-up view? Answer simply with yes or no.",7.jpg,no,no,,1.3952040672302246,485609,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the main hoop visible in the close-up view? Answer simply with yes or no.",8.jpg,yes,yes,,1.2428038120269775,543792,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front bulkhead or the front basket visible in the close-up view? Answer simply with yes or no.",9.jpg,no,no,,1.23008394241333,524491,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front bulkhead or the front basket visible in the close-up view? Answer simply with yes or no.",10.jpg,no,no,,1.4022462368011475,552855,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the chassis or the frame or the space frame visible in the close-up view? Answer simply with yes or no.",11.jpg,"The
+// or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or
+or",no,,3.366485357284546,436331,2653,1024,3677,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the chassis or the frame or the space frame visible in the close-up view? Answer simply with yes or no.",12.jpg,no,no,,1.5197529792785645,534813,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the brakes or the brake system or the brake visible in the close-up view? Answer simply with yes or no.",13.jpg,"The image shows a stocky, top-down, and side, back views of a car. The car has a large, skeletal frame with a large, smooth surface area on the top and back. The car also has a large, detailed view of the front and back of the car. The image shows a stocky, top-down, and side, left views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, right, and back views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stock. The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, or back views of a car. The car has a large, skeletal frame with a large, detailed view of the back.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-angled and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame with a large, detailed view of the back. The image shows a stocky, top-down, and side, right views of a car.
+
+The image shows a stocky, top-down, and side, right views of a car. The car has a large, skeletal frame",no,,3.6014387607574463,535639,2653,1024,3677,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the brakes or the brake system or the brake visible in the close-up view? Answer simply with yes or no.",14.jpg,yes,yes,,1.2711906433105469,587815,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the accumulator or the accumulator container or the battery visible in the close-up view? Answer simply with yes or no.",15.jpg,no,no,,1.5116009712219238,466998,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the accumulator or the accumulator container or the battery visible in the close-up view? Answer simply with yes or no.",16.jpg,no,no,,1.3408739566802979,591165,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the rocker arms or the rocker arm visible in the close-up view? Answer simply with yes or no.",17.jpg,yes,yes,,2.1282739639282227,588926,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the rocker arms or the rocker arm visible in the close-up view? Answer simply with yes or no.",18.jpg,yes,yes,,1.3427982330322266,581118,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the uprights or the upright visible in the close-up view? Answer simply with yes or no.",19.jpg,yes,yes,,2.944023370742798,490111,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the uprights or the upright visible in the close-up view? Answer simply with yes or no.",20.jpg,yes,yes,,1.4111545085906982,534520,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the wheel centers or the wheel center visible in the close-up view? Answer simply with yes or no.",21.jpg,no,no,,1.2736201286315918,523605,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the wheel centers or the wheel center visible in the close-up view? Answer simply with yes or no.",22.jpg,"The image shows a series of views of a vehicle design for the FSA (Formula SAE) competition. The images are presented in a 2x3 grid, or coordinate system, with the top, left and bottom, right views showing a single perspective on the vehicle design. The vehicle design appears to be a rolling chassis with a tubular frame, or space frame, and a cockpit. The vehicle has a front and back, left and right sides, and a top and bottom. The coordinate system is labeled with labels. The labels are used to identify the coordinate system. The labels are labeled are used to identify the coordinate system. The coordinate system is used to help visualize the vehicle design.
+
+The vehicle design appears to have a symmetrical features. The vehicle has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides.
+
+The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. 
+
+The vehicle design has a symmetrical features. The vehicle design has a front and back, left and right sides. The vehicle design has a symmetrical features. The vehicle design has a front and **YES/2 (1=YES) or 2 (2=NO) to the question.
+
+The best answer is: $\boxed{no}$",yes,,3.4344916343688965,530416,2651,958,3609,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering wheel visible in the close-up view? Answer simply with yes or no.",23.jpg,no,no,,1.2662603855133057,479765,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering wheel visible in the close-up view? Answer simply with yes or no.",24.jpg,yes,yes,,1.2015173435211182,508525,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering column visible in the close-up view? Answer simply with yes or no.",25.jpg,yes,yes,,1.5144760608673096,556724,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering column visible in the close-up view? Answer simply with yes or no.",26.jpg,no,no,,1.2737658023834229,529726,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering rack visible in the close-up view? Answer simply with yes or no.",27.jpg,yes,yes,,2.0597710609436035,559341,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the steering rack visible in the close-up view? Answer simply with yes or no.",28.jpg,yes,yes,,1.453542947769165,595257,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the powertrain or the drivetrain visible in the close-up view? Answer simply with yes or no.",29.jpg,yes,yes,,1.286818504333496,546860,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the powertrain or the drivetrain visible in the close-up view? Answer simply with yes or no.",30.jpg,"The image shows a stocky, neutral background. The background has a grid, or grid lines, on the top, left, right, right, front, and back, bottom. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made more visible. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid lines are made up of lines that are drawn on the image. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The grid. The",no,,4.22751259803772,553554,2653,1024,3677,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the master cylinders or the master cylinder visible in the close-up view? Answer simply with yes or no.",31.jpg,no,no,,1.3506255149841309,583569,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the master cylinders or the master cylinder visible in the close-up view? Answer simply with yes or no.",32.jpg,no,no,,2.078625440597534,594753,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the APPS or the accelerator pedal position sensor visible in the close-up view? Answer simply with yes or no.",33.jpg,"The image shows a stocky, or truncated perspective, view, front, front-left, left, right and right perspective of a vehicle design. The vehicle features a large structural framework, wheels, wheels and a distinctive design on the top and bottom surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry on the top and surfaces. The vehicle features a distinctive components and componentry",no,,3.8412463665008545,563043,2653,1024,3677,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the APPS or the accelerator pedal position sensor visible in the close-up view? Answer simply with yes or no.",34.jpg,no,no,,1.3890321254730225,541901,2653,2,2655,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the aero package or the aerodynamic package or the aero devices or the aerodynamic devices visible in the close-up view? Answer simply with yes or no.",35.jpg,The image is composed of 9 images. The top image shows a blank white background. The bottom 8 images show a series of 8 images. The top 9 images are blank white background with a black border. The bottom 9 images show a series of 9 images. The top 9 images are blank white background with a black border. The bottom 2 images show a series of 2 images. The bottom 2 images show a series of 2 images. The bottom 2 images show a series of 9 images. The bottom 2 images show a series of 2 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 2 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 2 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom 9 images show a series of 9 images. The bottom ,no,,3.546574354171753,393064,2659,1024,3683,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the aero package or the aerodynamic package or the aero devices or the aerodynamic devices visible in the close-up view? Answer simply with yes or no.",36.jpg,yes,yes,,1.1957323551177979,477212,2659,2,2661,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the rear wing visible in the close-up view? Answer simply with yes or no.",37.jpg,no,no,,1.5448975563049316,481655,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the rear wing visible in the close-up view? Answer simply with yes or no.",38.jpg,"The image shows a more detailed view of the top and the back of the vehicle. The image  on the right shows a more detailed view of the left side and the front of the vehicle. The image on the bottom right shows a more detailed view of the back of the vehicle.
+
+The vehicle appears to be a more detailed and detailed view of a more detailed model. The model has a more detailed view of the back. The model has a more detailed view of the left side. The model has a more detailed view of the front. The model has a more detailed view of the bottom. The model has a more detailed view of the top.
+
+The model appears to be a more detailed model. The model has a more detailed view of the back. The model has a more detailed view of the left side. The model has a more detailed view of the front. The model has a more than 4. The model has a more than 4. The model has a more than 4. The model has a more than 4. The model has a more than 4. The model has a more than 4. The model has a more than  than 4. The model has a more than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than  than ",no,,3.572237253189087,469907,2647,1024,3671,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the undertray or the diffuser visible in the close-up view? Answer simply with yes or no.",39.jpg,yes,yes,,1.3096497058868408,411100,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the undertray or the diffuser visible in the close-up view? Answer simply with yes or no.",40.jpg,no,no,,1.3190948963165283,432563,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the endplates or the endplate visible in the close-up view? Answer simply with yes or no.",41.jpg,yes,yes,,5.3551025390625,438624,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the endplates or the endplate visible in the close-up view? Answer simply with yes or no.",42.jpg,"The image shows a grid with a mix of 3D model views of a vehicle designs. The top of the image shows a larger image of a vehicle model with a more detailed view of the front and back of the vehicle. The bottom of the image shows four 3D model views of a vehicle from different angles. The vehicle models are shown are shown with a more transparent background on the right side.
+
+The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and the bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and .The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the .The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a to the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid consists of four images with a larger image on the top and bottom. The image shows a grid with a mix of  of the vehicle models. The grid.",no,,2.308361291885376,429808,2651,514,3165,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front wing visible in the close-up view? Answer simply with yes or no.",43.jpg,no,no,,1.1748850345611572,465999,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the front wing visible in the close-up view? Answer simply with yes or no.",44.jpg,no,no,,1.8185982704162598,500130,2647,2,2649,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the AArm or the AArms visible in the close-up view? Answer simply with yes or no.",45.jpg,no,no,,1.1658122539520264,479325,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the AArm or the AArms visible in the close-up view? Answer simply with yes or no.",46.jpg,yes,yes,,1.7134373188018799,553009,2652,2,2654,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the toe rod or the toe rods visible in the close-up view? Answer simply with yes or no.",47.jpg,no,no,,1.1927344799041748,488186,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the toe rod or the toe rods visible in the close-up view? Answer simply with yes or no.",48.jpg,no,no,,1.2684857845306396,521089,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the tie rod or the tie rods visible in the close-up view? Answer simply with yes or no.",49.jpg,no,no,,1.678950548171997,458629,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the tie rod or the tie rods visible in the close-up view? Answer simply with yes or no.",50.jpg,"The image shows a total of 6 views of the vehicle. The top view shows a close-up of the top of the vehicle. The bottom 5 views show the vehicle from different angles. The vehicle has a large, round object on top, which appears to be a fan or a light. The vehicle also has a large, flat bottom plate on the bottom. The vehicle has a suspension and a steering system.
+
+The vehicle has 4 wheels on the bottom. The vehicle has a large, flat surface on the top. The vehicle has a long, curved line on the top.
+
+The vehicle has a complex system on the top. The vehicle has a grid lines on the bottom. The vehicle has a perspective lines on the sides.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a perspective lines on the top. The vehicle has a complex lines on the sides.
+
+The vehicle has 2 wheels on the right. The vehicle has 2 wheels on the left.
+
+The vehicle has a complex lines on the top. The vehicle has a grid lines on the sides.
+
+The vehicle has a perspective lines on the sides. The vehicle has a complex lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the bottom.
+
+The vehicle has a complex lines on the sides. The vehicle has a grid lines on the top.
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the developer to the bottom. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a complex lines on the sides. 
+
+The vehicle has a",no,,3.7126617431640625,509064,2651,1024,3675,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the pull rod or the pull rods visible in the close-up view? Answer simply with yes or no.",51.jpg,The sound is not to the back and back and front and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I am not to the back and back and left sides. I,no,,3.614528179168701,480268,2651,1024,3675,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the pull rod or the pull rods visible in the close-up view? Answer simply with yes or no.",52.jpg,no,no,,1.4023897647857666,514873,2651,2,2653,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the ARBs or the anti-roll bars or the anti-roll bar visible in the close-up view? Answer simply with yes or no.",53.jpg,yes,yes,,1.1555519104003906,455498,2657,2,2659,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the ARBs or the anti-roll bars or the anti-roll bar visible in the close-up view? Answer simply with yes or no.",54.jpg,"The image shows a stocky, or perspective on the vehicle design. The perspective on the vehicle design shows a side and side view of the vehicle with the top, front, left, back, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, back, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, back, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, left, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, left, right, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, left, right, right, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, left, right, right, right, right, right, and bottom, and bottom perspective on the vehicle design. The perspective on the vehicle design shows a top, front, left, left, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right, right,",no,,3.571209669113159,502477,2657,1024,3681,length,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the seat visible in the close-up view? Answer simply with yes or no.",55.jpg,no,no,,1.4204795360565186,508129,2646,2,2648,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the seat visible in the close-up view? Answer simply with yes or no.",56.jpg,yes,yes,,1.2245891094207764,531185,2646,2,2648,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the nosecone and body panels visible in the close-up view? Answer simply with yes or no.",57.jpg,yes,yes,,1.4906809329986572,403458,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the nosecone and body panels visible in the close-up view? Answer simply with yes or no.",58.jpg,yes,yes,,1.2130565643310547,467941,2650,2,2652,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the motor visible in the close-up view? Answer simply with yes or no.",59.jpg,no,no,,1.272575855255127,558208,2646,2,2648,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the motor visible in the close-up view? Answer simply with yes or no.",60.jpg,no,no,,1.3723595142364502,612280,2646,2,2648,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the firewall visible in the close-up view? Answer simply with yes or no.",61.jpg,no,no,,2.101043224334717,495015,2646,2,2648,stop,,,
+"We are a student engineering team designing a vehicle for the FSAE competition. Attached is the FSAE rules document. Also attached is an image showing seven CAD views (each boxed in black) of our vehicle design. The top, big view shows a close-up view of the design. The six smaller views on the bottom of the image show different complete views of the CAD of the vehicle and are provided for context. Note that the close-up view orientation matches one of the six complete view orientations. The close-up view may also have some components hidden (with respect to the corresponding complete view) for visualization of specific components. Looking at the close-up view, is/are any part of the the firewall visible in the close-up view? Answer simply with yes or no.",62.jpg,no,no,,1.0916824340820312,491230,2646,2,2648,stop,,,

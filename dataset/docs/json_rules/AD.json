@@ -1,0 +1,1820 @@
+{
+    "usage": {
+      "credits": 4,
+      "num_pages": 4,
+      "num_fields": 632
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "",
+            "title": "THE FORMULA SAE SERIES",
+            "children": [
+              {
+                "text": "All competitions in the Formula SAE Series may post rule variations specific to the operation of the events in their countries. Vehicle design requirements and restrictions will remain unchanged. Any rule variations will be posted on the websites specific to those competitions.",
+                "title": "Rule Variations",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A competition in Germany may have different event operation rules compared to one in the USA, but both will follow the same vehicle design requirements."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Rule variations do not affect vehicle design requirements."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, competitions may have specific rule variations, but vehicle design requirements remain unchanged.",
+                      "q": "Can competitions have different rules?"
+                    },
+                    {
+                      "a": "Rule variations will be posted on the websites specific to those competitions.",
+                      "q": "Where can I find rule variations for a specific competition?"
+                    }
+                  ],
+                  "interpretation": "Competitions in different countries may have specific rule variations, but the core vehicle design requirements remain the same. These variations will be posted on the respective competition websites.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.1.1",
+                "cross_references": []
+              },
+              {
+                "text": "Teams must read the published announcements by SAE International and the other organizing bodies and be familiar with all official announcements concerning the competitions and any released rules interpretations.",
+                "title": "Official Announcements and Competition Information",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team regularly checks the SAE International website for any new announcements or rule changes."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams have access to the internet to check announcements."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Teams must read and be familiar with all official announcements and rules interpretations.",
+                      "q": "What should teams do with official announcements?"
+                    }
+                  ],
+                  "interpretation": "Teams are required to stay informed about official announcements and rules interpretations from SAE International and other organizing bodies.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "The official language of the Formula SAE series is English. Document submissions, presentations and discussions in English are acceptable at all competitions in the series.",
+                "title": "Official Languages",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team submits their design report in English, as it is the official language of the competition."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "All participants have a working knowledge of English."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The official language is English.",
+                      "q": "What is the official language of the Formula SAE series?"
+                    }
+                  ],
+                  "interpretation": "English is the official language for all communications, submissions, and presentations in the Formula SAE series.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.1.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.1"
+          },
+          {
+            "text": "The following websites are referenced in these rules. Refer to the websites for additional information and resources.",
+            "title": "OFFICIAL INFORMATION SOURCES",
+            "children": [
+              {
+                "text": "The Event Website for Formula SAE is specific to each competition, refer to: https://www.sae.org/attend/student-events",
+                "title": "Event Website",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team visits the event website to check the schedule and rules for their upcoming competition."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants have internet access to visit the event websites."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Information can be found on the specific event website for each competition.",
+                      "q": "Where can I find information about a specific Formula SAE competition?"
+                    }
+                  ],
+                  "interpretation": "Each competition has a specific event website where participants can find relevant information.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.2.1",
+                "cross_references": []
+              },
+              {
+                "text": "The FSAE Online website is at: http://fsaeonline.com/",
+                "title": "FSAE Online Website",
+                "children": [
+                  {
+                    "text": "Documents, forms, and information are accessed from the “Series Resources” link.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team downloads the registration form from the 'Series Resources' link on the FSAE Online website."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants know how to navigate the FSAE Online website."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Documents and forms can be accessed from the 'Series Resources' link on the FSAE Online website.",
+                          "q": "Where can I find documents and forms for Formula SAE?"
+                        }
+                      ],
+                      "interpretation": "Participants can access necessary documents and forms from the 'Series Resources' link on the FSAE Online website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.2.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Each registered team must have an account on the FSAE Online Website.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team creates an account on the FSAE Online website to access competition documents."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have internet access to create and manage their accounts."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, each registered team must have an account.",
+                          "q": "Do teams need an account on the FSAE Online website?"
+                        }
+                      ],
+                      "interpretation": "All registered teams are required to have an account on the FSAE Online website to access competition resources.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.2.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Each team must have one or more persons as Team Captain. The Team Captain must accept Team Members.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A Team Captain logs into the FSAE Online website to approve new team members."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have a clear leadership structure to designate a Team Captain."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The Team Captain is responsible for accepting team members.",
+                          "q": "What is the role of a Team Captain on the FSAE Online website?"
+                        }
+                      ],
+                      "interpretation": "Teams must designate one or more individuals as Team Captain, who is responsible for accepting team members on the FSAE Online website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.2.2.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Only persons designated Team Members or Team Captains are able to upload documents to the website.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A Team Member uploads the team's design report to the FSAE Online website."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have designated members responsible for document uploads."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Only designated Team Members or Team Captains can upload documents.",
+                          "q": "Who can upload documents to the FSAE Online website?"
+                        }
+                      ],
+                      "interpretation": "Only designated Team Members or Team Captains have the authority to upload documents to the FSAE Online website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.2.2.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.2.2"
+              },
+              {
+                "text": "Contact collegiatecompetitions@sae.org with any problems/comments/concerns. Consult the specific website for the other competitions requirements.",
+                "title": "Contacts",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team emails collegiatecompetitions@sae.org to inquire about a rule clarification."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants have access to email for communication."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Contact collegiatecompetitions@sae.org for any problems, comments, or concerns.",
+                      "q": "Who should I contact for issues related to Formula SAE competitions?"
+                    }
+                  ],
+                  "interpretation": "For any issues or inquiries, participants should contact the provided email address and check specific competition websites for additional requirements.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.2.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.2"
+          },
+          {
+            "text": "",
+            "title": "INDIVIDUAL PARTICIPATION REQUIREMENTS",
+            "children": [
+              {
+                "text": "",
+                "title": "Eligibility",
+                "children": [
+                  {
+                    "text": "Team members must be enrolled as degree seeking undergraduate or graduate students in the college or university of the team with which they are participating.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A student enrolled in a mechanical engineering program joins their university's Formula SAE team."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are currently enrolled in a degree program."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Team members must be enrolled as degree-seeking undergraduate or graduate students.",
+                          "q": "Who is eligible to be a team member?"
+                        }
+                      ],
+                      "interpretation": "Participants must be enrolled as degree-seeking students at the college or university they represent.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.3.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Team members who have graduated during the seven month period prior to the competition remain eligible to participate.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A student who graduated in May can participate in a competition held in November."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Graduates are aware of the eligibility timeframe."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, if they graduated within seven months prior to the competition.",
+                          "q": "Can recent graduates participate in the competition?"
+                        }
+                      ],
+                      "interpretation": "Graduates who completed their studies within seven months before the competition can still participate.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.3.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Teams which are formed with members from two or more universities are treated as a single team. A student at any university making up the team may compete at any competition where the team participates. The multiple universities are treated as one university with the same eligibility requirements.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team consists of students from both University A and University B, and they compete as one team."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "All participating universities agree to the single team arrangement."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They are treated as a single team with the same eligibility requirements.",
+                          "q": "How are teams from multiple universities treated?"
+                        }
+                      ],
+                      "interpretation": "Teams composed of members from multiple universities are considered a single team, and students from any of the universities can compete.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.3.1.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Each team member may participate at a competition for only one team. This includes competitions where the University enters both IC and EV teams.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A student chooses to compete with the university's IC team and cannot join the EV team."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are aware of the one-team participation rule."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, each team member can only participate for one team.",
+                          "q": "Can a team member participate in multiple teams?"
+                        }
+                      ],
+                      "interpretation": "A participant can only compete for one team, even if their university has multiple teams in different categories.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.3.1.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.3.1"
+              },
+              {
+                "text": "Team members must be minimum 18 years of age.",
+                "title": "Age",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A 19-year-old student joins the Formula SAE team."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants are aware of the age requirement."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Team members must be at least 18 years old.",
+                      "q": "What is the minimum age requirement for team members?"
+                    }
+                  ],
+                  "interpretation": "All team members must be at least 18 years old to participate.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.3.2",
+                "cross_references": []
+              },
+              {
+                "text": "Team members who will drive a competition vehicle at any time during a competition must hold a valid, government issued driver’s license.",
+                "title": "Driver’s License",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member with a valid driver's license is selected to drive the competition vehicle."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants are aware of the driver's license requirement."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, drivers must have a valid, government-issued driver's license.",
+                      "q": "Do drivers need a license to participate?"
+                    }
+                  ],
+                  "interpretation": "Drivers in the competition must have a valid driver's license issued by the government.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.3.3",
+                "cross_references": []
+              },
+              {
+                "text": "Team members must be members of SAE International. Proof of membership, such as membership card, is required at the competition.",
+                "title": "Society Membership",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member shows their SAE membership card during registration at the competition."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants are aware of the membership requirement."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, team members must be members of SAE International.",
+                      "q": "Is SAE International membership required for team members?"
+                    }
+                  ],
+                  "interpretation": "All team members must be members of SAE International and provide proof of membership at the competition.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.3.4",
+                "cross_references": []
+              },
+              {
+                "text": "Individual medical insurance coverage is required and is the sole responsibility of the participant.",
+                "title": "Medical Insurance",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A participant ensures they have medical insurance before attending the competition."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants are aware of the need for medical insurance."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, individual medical insurance coverage is required.",
+                      "q": "Is medical insurance required for participants?"
+                    }
+                  ],
+                  "interpretation": "Participants must have their own medical insurance coverage, which is their responsibility.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.3.5",
+                "cross_references": []
+              },
+              {
+                "text": "Team members who require accessibility for areas outside of ADA Compliance must contact organizers at collegiatecompetitions@sae.org prior to start of competition.",
+                "title": "Disabled Accessibility",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A participant contacts the organizers to arrange for special accessibility needs at the competition site."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Participants are aware of the process for requesting accessibility accommodations."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "They should contact the organizers at collegiatecompetitions@sae.org before the competition.",
+                      "q": "What should participants do if they need accessibility accommodations?"
+                    }
+                  ],
+                  "interpretation": "Participants needing accessibility accommodations beyond ADA compliance should contact the organizers before the competition.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.3.6",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.3"
+          },
+          {
+            "text": "",
+            "title": "INDIVIDUAL REGISTRATION REQUIREMENTS",
+            "children": [
+              {
+                "text": "",
+                "title": "Preliminary Registration",
+                "children": [
+                  {
+                    "text": "All students and faculty must be affiliated to your respective school/college/university on the Event Website before the deadline shown on the Event Website.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A student ensures their profile is linked to their university on the Event Website before the registration deadline."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are aware of the registration deadline."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Students and faculty must be affiliated with their institution on the Event Website before the deadline.",
+                          "q": "What is required for preliminary registration?"
+                        }
+                      ],
+                      "interpretation": "Students and faculty must be affiliated with their institution on the Event Website by the specified deadline.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.4.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "International student participants (or unaffiliated Faculty Advisors) who are not SAE International members must create a free customer account profile on www.sae.org. Upon completion, please email collegiatecompetitions@sae.org the assigned customer number stating also the event and university affiliation.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An international student creates an SAE account and emails their customer number to the competition organizers."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "International participants have internet access to create an account."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They must create a free account on www.sae.org and email their customer number to the organizers.",
+                          "q": "What must international students do if they are not SAE members?"
+                        }
+                      ],
+                      "interpretation": "International students or unaffiliated faculty must create a free account on the SAE website and email their customer number to the organizers.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.4.1.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.4.1"
+              },
+              {
+                "text": "",
+                "title": "Onsite Registration",
+                "children": [
+                  {
+                    "text": "All team members and faculty advisors must register at the competition site.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team registers at the competition site upon arrival."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are aware of the need for onsite registration."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "All team members and faculty advisors must register at the competition site.",
+                          "q": "What is required for onsite registration?"
+                        }
+                      ],
+                      "interpretation": "All participants must complete registration at the competition site.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.4.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "All onsite participants, including students, faculty and volunteers, must sign a liability waiver upon registering onsite.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A participant signs the liability waiver during onsite registration."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are aware of the liability waiver requirement."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, all onsite participants must sign a liability waiver.",
+                          "q": "Do participants need to sign a waiver at the competition?"
+                        }
+                      ],
+                      "interpretation": "Participants must sign a liability waiver during onsite registration.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.4.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Onsite registration must be completed before the vehicle may be unloaded, uncrated, or worked upon in any manner.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team waits to unload their vehicle until after they have completed onsite registration."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Participants are aware of the registration process before working on vehicles."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Teams can start working on their vehicles only after completing onsite registration.",
+                          "q": "When can teams start working on their vehicles at the competition?"
+                        }
+                      ],
+                      "interpretation": "Teams must complete onsite registration before they can begin working on their vehicles.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.4.2.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.4.2"
+              }
+            ],
+            "rule_number": "AD.4"
+          },
+          {
+            "text": "",
+            "title": "TEAM ADVISORS AND OFFICERS",
+            "children": [
+              {
+                "text": "",
+                "title": "Faculty Advisor",
+                "children": [
+                  {
+                    "text": "Each team must have a Faculty Advisor appointed by their university.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A university appoints a professor as the Faculty Advisor for their Formula SAE team."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Universities have faculty available to serve as advisors."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, each team must have a Faculty Advisor appointed by their university.",
+                          "q": "Is a Faculty Advisor required for each team?"
+                        }
+                      ],
+                      "interpretation": "Teams are required to have a Faculty Advisor appointed by their university.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The Faculty Advisor should accompany the team to the competition and will be considered by the officials to be the official university representative.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A Faculty Advisor travels with the team to the competition to provide support and representation."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Faculty Advisors are available to travel with the team."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The Faculty Advisor should accompany the team and is considered the official university representative.",
+                          "q": "What is the role of the Faculty Advisor at the competition?"
+                        }
+                      ],
+                      "interpretation": "The Faculty Advisor is expected to attend the competition and acts as the official representative of the university.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Faculty Advisors: a. May advise their teams on general engineering and engineering project management theory b. Must not design, build or repair any part of the vehicle c. Must not develop any documentation or presentation",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A Faculty Advisor provides advice on project management but does not participate in vehicle construction."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Faculty Advisors understand their advisory role limitations."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They cannot design, build, repair the vehicle, or develop documentation.",
+                          "q": "What are the restrictions on Faculty Advisors?"
+                        }
+                      ],
+                      "interpretation": "Faculty Advisors can provide guidance on engineering and project management but cannot be involved in the design, construction, or documentation of the vehicle.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.1.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.5.1"
+              },
+              {
+                "text": "The Electrical System Officer (ESO) is responsible for all electrical operations of the vehicle during the event.",
+                "title": "Electrical System Officer (EV Only)",
+                "children": [
+                  {
+                    "text": "Every participating team must appoint one or more ESO for the event.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team appoints a member with electrical expertise as their ESO for the competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have members with the necessary expertise to serve as ESO."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, every participating team must appoint one or more ESOs.",
+                          "q": "Is an Electrical System Officer required for EV teams?"
+                        }
+                      ],
+                      "interpretation": "Teams must appoint at least one Electrical System Officer to manage electrical operations during the event.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESO must meet the following: a. Is a valid team member, see AD.3 Individual Participation Requirements b. One or more ESO must not be a driver. c. Is certified or has received appropriate practical training whether formal or informal for working with High Voltage systems in automotive vehicles. - Give details of the training on the ESO/ESA form",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESO completes a high voltage safety course and records the details on the ESO/ESA form."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have access to training resources for high voltage systems."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The ESO must be a team member, not a driver, and have training in high voltage systems.",
+                          "q": "What are the requirements for an ESO?"
+                        }
+                      ],
+                      "interpretation": "The ESO must be a team member, cannot be a driver, and must have training in high voltage systems, with details provided on the ESO/ESA form.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Duties of the ESO - see EV.11.1.1",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team reviews rule EV.11.1.1 to understand the ESO's responsibilities."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams will refer to the specified rule for detailed duties."
+                          }
+                        ],
+                        "confidence_score": 0.85,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The duties are outlined in rule EV.11.1.1.",
+                          "q": "Where can I find the duties of the ESO?"
+                        }
+                      ],
+                      "interpretation": "The duties of the ESO are detailed in rule EV.11.1.1.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.2.3",
+                    "cross_references": [
+                      {
+                        "rule_id": "EV.11.1.1"
+                      }
+                    ]
+                  }
+                ],
+                "rule_number": "AD.5.2"
+              },
+              {
+                "text": "",
+                "title": "Electric System Advisor (EV Only)",
+                "children": [
+                  {
+                    "text": "The Electrical System Advisor (ESA) must be a professionally competent person(s) nominated by the team who can advise on the electrical and control systems that will be integrated into the vehicle. The faculty advisor may also be the ESA if all the requirements below are met.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team nominates an electrical engineer as their ESA for the competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have access to professionals with the necessary expertise."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A professionally competent person nominated by the team, or the Faculty Advisor if qualified.",
+                          "q": "Who can be an ESA?"
+                        }
+                      ],
+                      "interpretation": "The ESA should be a professional with expertise in electrical and control systems, and the Faculty Advisor can serve as ESA if qualified.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA must supply details of their experience of electrical and/or control systems engineering as used in the vehicle on the ESO/ESA form for approval by the organizers.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESA submits their resume detailing their experience with automotive electrical systems."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESA has relevant experience to document."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Details of their experience with electrical and control systems on the ESO/ESA form.",
+                          "q": "What must the ESA provide for approval?"
+                        }
+                      ],
+                      "interpretation": "The ESA must document their experience with electrical and control systems on the ESO/ESA form for organizer approval.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA must be sufficiently qualified to advise the team on their proposed electrical and control system designs based on significant experience of the technology being developed and its implementation into vehicles or other safety critical systems. More than one person may be needed.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team consults with multiple experts to cover all aspects of their vehicle's electrical systems."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams can access multiple experts if needed."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Significant experience with electrical and control systems in vehicles or safety-critical systems.",
+                          "q": "What qualifications should the ESA have?"
+                        }
+                      ],
+                      "interpretation": "The ESA should have significant experience to advise on electrical and control system designs, and multiple advisors may be necessary.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA must advise the team on the merits of any relevant engineering solutions. Solutions should be discussed, questioned and approved before they are implemented into the final vehicle design.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESA reviews a proposed circuit design with the team to ensure it meets safety standards."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESA is actively involved in the design review process."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The ESA advises on the merits of solutions, ensuring they are discussed and approved before implementation.",
+                          "q": "What is the role of the ESA in evaluating engineering solutions?"
+                        }
+                      ],
+                      "interpretation": "The ESA should guide the team in evaluating engineering solutions, ensuring they are thoroughly vetted before implementation.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.4",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA should advise the students on any required training to work with the systems on the vehicle.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESA suggests a workshop on high voltage safety for the team."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESA is knowledgeable about training resources."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The ESA should advise on any required training for working with the vehicle's systems.",
+                          "q": "What should the ESA advise students on?"
+                        }
+                      ],
+                      "interpretation": "The ESA should recommend any necessary training for students to safely work with the vehicle's systems.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.5",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA must review the Electrical System Form and to confirm that in principle the vehicle has been designed using good engineering practices.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESA reviews the Electrical System Form to ensure compliance with engineering standards."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESA is familiar with good engineering practices."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "That it follows good engineering practices as documented in the Electrical System Form.",
+                          "q": "What must the ESA confirm about the vehicle's design?"
+                        }
+                      ],
+                      "interpretation": "The ESA must review and confirm that the vehicle's design follows good engineering practices as documented in the Electrical System Form.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.6",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESA must ensure that the team communicates any unusual aspects of the design to the organizers to reduce the risk of exclusion or significant changes being required to pass Technical Inspection.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "An ESA informs the organizers about a unique battery configuration to ensure it passes inspection."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESA is proactive in communicating with organizers."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Ensure they are communicated to organizers to avoid issues during Technical Inspection.",
+                          "q": "What should the ESA do about unusual design aspects?"
+                        }
+                      ],
+                      "interpretation": "The ESA should ensure that any unusual design aspects are communicated to organizers to avoid issues during Technical Inspection.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.5.3.7",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.5.3"
+              }
+            ],
+            "rule_number": "AD.5"
+          },
+          {
+            "text": "",
+            "title": "COMPETITION REGISTRATION",
+            "children": [
+              {
+                "text": "",
+                "title": "General Information",
+                "children": [
+                  {
+                    "text": "Registration for Formula SAE competitions must be completed on the Event Website.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team completes their competition registration on the Event Website."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have internet access to register online."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Teams must register on the Event Website.",
+                          "q": "Where must teams register for Formula SAE competitions?"
+                        }
+                      ],
+                      "interpretation": "Teams must complete their registration for competitions on the Event Website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.6.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Refer to the individual competition websites for registration requirements for other competitions.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team visits a competition's website to understand its unique registration process."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams are aware that different competitions may have unique registration requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Check the individual competition websites for specific registration requirements.",
+                          "q": "Where can I find specific registration requirements for a competition?"
+                        }
+                      ],
+                      "interpretation": "Teams should check individual competition websites for specific registration requirements.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "AD.6.1.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.6.1"
+              }
+            ],
+            "rule_number": "AD.6"
+          },
+          {
+            "text": "Refer to the Event Website for specific registration requirements and details.",
+            "title": "Registration Details",
+            "children": [
+              {
+                "text": "Refer to the Event Website for specific registration requirements and details.",
+                "title": "Event Website Reference",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team checks the Event Website to find out the registration opening date."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The Event Website is regularly updated with accurate information."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "On the Event Website.",
+                      "q": "Where can I find the registration requirements?"
+                    }
+                  ],
+                  "interpretation": "Teams must check the Event Website for all registration requirements and details.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.2.1",
+                "cross_references": []
+              },
+              {
+                "text": "Once a competition reaches the registration limit, a Waitlist will open.",
+                "title": "Waitlist Opening",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team registers late and is placed on the Waitlist."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The Waitlist is managed fairly and transparently."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A Waitlist will open.",
+                      "q": "What happens when the registration limit is reached?"
+                    }
+                  ],
+                  "interpretation": "If the competition is full, a Waitlist will be available for additional teams.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.2.2",
+                "cross_references": []
+              },
+              {
+                "text": "Beginning on the date and time posted on the Event Website, any remaining slots will be available to any team on a first come, first serve basis.",
+                "title": "First Come, First Serve",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team quickly registers when a slot becomes available after the initial registration period."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams are aware of the first come, first serve policy."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "On a first come, first serve basis.",
+                      "q": "How are remaining slots allocated?"
+                    }
+                  ],
+                  "interpretation": "Remaining slots after the initial registration period are filled on a first come, first serve basis.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.2.3",
+                "cross_references": []
+              },
+              {
+                "text": "Registration and the Waitlist will close at the date and time posted on the Event Website or when all available slots have been taken, whichever occurs first.",
+                "title": "Registration and Waitlist Closure",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team misses the registration deadline because all slots were filled quickly."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The Event Website accurately reflects the registration status."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "When all slots are filled or at the specified time on the Event Website.",
+                      "q": "When does registration close?"
+                    }
+                  ],
+                  "interpretation": "Registration and Waitlist close either when all slots are filled or at a specified time.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.2.4",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.6.2"
+          },
+          {
+            "text": "Registration fees must be paid to the organizer by the deadline specified on the respective competition website.",
+            "title": "Registration Fees",
+            "children": [
+              {
+                "text": "Registration fees must be paid to the organizer by the deadline specified on the respective competition website.",
+                "title": "Payment Deadline",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures payment is made before the deadline to secure their spot."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The competition website provides clear payment instructions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "By the deadline on the competition website.",
+                      "q": "When are registration fees due?"
+                    }
+                  ],
+                  "interpretation": "Teams must pay registration fees by the deadline on the competition website.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.3.1",
+                "cross_references": []
+              },
+              {
+                "text": "Registration fees are not refundable and not transferrable to any other competition.",
+                "title": "Non-refundable Fees",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team decides not to participate but cannot get a refund for their registration fee."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams understand the non-refundable nature of the fees."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they are non-refundable.",
+                      "q": "Can registration fees be refunded?"
+                    }
+                  ],
+                  "interpretation": "Once paid, registration fees cannot be refunded or transferred to another competition.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.3.2",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.6.3"
+          },
+          {
+            "text": "Waitlisted teams must submit all documents by the same deadlines as registered teams to remain on the Waitlist.",
+            "title": "Waitlist",
+            "children": [
+              {
+                "text": "Waitlisted teams must submit all documents by the same deadlines as registered teams to remain on the Waitlist.",
+                "title": "Document Submission for Waitlist",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A waitlisted team submits all required documents on time to stay eligible."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Waitlisted teams are informed of the document deadlines."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they must meet the same deadlines as registered teams.",
+                      "q": "Do waitlisted teams have different document deadlines?"
+                    }
+                  ],
+                  "interpretation": "Waitlisted teams must adhere to the same document submission deadlines as registered teams.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.4.1",
+                "cross_references": []
+              },
+              {
+                "text": "Once a team withdraws from the competition, the organizer will inform the next team on the Waitlist by email (the individual who registered the team to the Waitlist) that a spot on the registered list has opened.",
+                "title": "Notification of Open Spot",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team receives an email notification about an available spot and decides to register."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The contact information for waitlisted teams is accurate and up-to-date."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "By email to the individual who registered the team.",
+                      "q": "How are waitlisted teams notified of an open spot?"
+                    }
+                  ],
+                  "interpretation": "The next team on the Waitlist is notified by email if a spot becomes available.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.4.2",
+                "cross_references": []
+              },
+              {
+                "text": "The team will then have 24 hours to accept or reject the position and an additional 24 hours to have the registration payment completed or in process.",
+                "title": "Acceptance and Payment Timeline",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team quickly accepts an open spot and processes payment within the given timeframe."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams are prepared to make quick decisions and payments."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "24 hours to accept and another 24 hours to process payment.",
+                      "q": "How long do teams have to accept an open spot?"
+                    }
+                  ],
+                  "interpretation": "Teams have 24 hours to accept an open spot and another 24 hours to process payment.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "AD.6.4.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "AD.6.4"
+          },
+          {
+            "text": "Registered teams that will not attend the competition must inform the organizer, as posted on the Event Website.",
+            "title": "Withdrawals",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team decides to withdraw and promptly informs the organizer."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Teams regularly check the Event Website for updates."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "Inform the organizer as instructed on the Event Website.",
+                  "q": "What should a team do if they cannot attend the competition?"
+                }
+              ],
+              "interpretation": "Teams unable to attend must notify the organizer as per instructions on the Event Website.",
+              "domain_category": "Documentation"
+            },
+            "rule_number": "AD.6.5",
+            "cross_references": []
+          },
+          {
+            "text": "Personal cars and trailers must be parked in designated areas only. Only authorized vehicles will be allowed in the track areas.",
+            "title": "COMPETITION SITE",
+            "children": [
+              {
+                "text": "Personal cars and trailers must be parked in designated areas only. Only authorized vehicles will be allowed in the track areas.",
+                "title": "Personal Vehicles",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team parks their trailer in the designated area to comply with the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Designated parking areas are clearly marked and communicated."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "In designated areas only.",
+                      "q": "Where can personal vehicles be parked?"
+                    }
+                  ],
+                  "interpretation": "Teams must park personal vehicles in designated areas; only authorized vehicles are allowed on the track.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "AD.7.1",
+                "cross_references": []
+              },
+              {
+                "text": "The use of motorcycles, quads, bicycles, scooters, skateboards, rollerblades or similar person-carrying devices by team members and spectators in any part of the competition area, including the paddocks, is prohibited.",
+                "title": "Prohibited Devices",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member leaves their skateboard at home to comply with the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams understand the safety risks associated with personal transportation devices."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, bicycles and similar devices are prohibited.",
+                      "q": "Can team members use bicycles in the competition area?"
+                    }
+                  ],
+                  "interpretation": "Personal transportation devices are not allowed in the competition area for safety reasons.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "AD.7.2",
+                "cross_references": []
+              },
+              {
+                "text": "The use of self-propelled pit carts, tool boxes, tire carriers or similar motorized devices in any part of the competition site, including the paddocks, is prohibited.",
+                "title": "Prohibited Motorized Devices",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses manual carts to transport tools to comply with the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams are aware of the prohibition of motorized devices."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they are prohibited.",
+                      "q": "Are motorized pit carts allowed in the paddocks?"
+                    }
+                  ],
+                  "interpretation": "Motorized devices like pit carts and tool boxes are not allowed in the competition site to ensure safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "AD.7.3",
+                "cross_references": []
+              },
+              {
+                "text": "Cleanup of trash and debris is the responsibility of the teams.",
+                "title": "Trash Cleanup",
+                "children": [
+                  {
+                    "text": "Cleanup of trash and debris is the responsibility of the teams. The team’s work area should be kept uncluttered.",
+                    "title": "Team Responsibility for Cleanup",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team regularly cleans their area to maintain a tidy workspace."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have access to trash disposal facilities."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The teams are responsible.",
+                          "q": "Who is responsible for cleaning up trash?"
+                        }
+                      ],
+                      "interpretation": "Teams must keep their work areas clean and are responsible for trash cleanup.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "AD.7.4.1",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "AD.7.4"
+              }
+            ],
+            "rule_number": "AD.7"
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/90b07581-d67e-435a-98bf-5e2a13f3abc3"
+  }

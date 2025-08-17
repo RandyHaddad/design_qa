@@ -1,0 +1,929 @@
+{
+    "usage": {
+      "credits": 2,
+      "num_pages": 2,
+      "num_fields": 320
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "",
+            "title": "DOCUMENTATION",
+            "children": [
+              {
+                "text": "",
+                "title": "Requirements",
+                "children": [
+                  {
+                    "text": "The documents supporting each vehicle must be submitted before the deadlines posted on the Event Website or otherwise published by the organizer.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits their vehicle design documents two days before the deadline posted on the event website."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The deadlines are clearly communicated on the Event Website."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They may be subject to penalties or not accepted at all.",
+                          "q": "What happens if documents are submitted after the deadline?"
+                        },
+                        {
+                          "a": "On the Event Website or as published by the organizer.",
+                          "q": "Where can I find the submission deadlines?"
+                        }
+                      ],
+                      "interpretation": "Teams must submit all required vehicle documents by the deadlines specified on the event's official website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The procedures for submitting documents are published on the Event Website or otherwise identified by the organizer.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team checks the Event Website to understand how to submit their documents."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The procedures are easily accessible on the Event Website."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "On the Event Website or as identified by the organizer.",
+                          "q": "Where can I find the document submission procedures?"
+                        }
+                      ],
+                      "interpretation": "The process for document submission is detailed on the event's official website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.1.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "DR.1.1"
+              },
+              {
+                "text": "",
+                "title": "Definitions",
+                "children": [
+                  {
+                    "text": "The date and time of upload to the website",
+                    "title": "Submission Date",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team uploads their document on March 1st at 3 PM, making that the submission date."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The website records the exact time of upload."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The date and time when the document is uploaded to the website.",
+                          "q": "What is considered the submission date?"
+                        }
+                      ],
+                      "interpretation": "The submission date is when the document is uploaded to the website.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The date and time by which the document must be uploaded or submitted",
+                    "title": "Submission Deadline",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A document must be uploaded by April 10th at 5 PM to meet the submission deadline."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The deadline is clearly communicated to all teams."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "It may be considered late and subject to penalties.",
+                          "q": "What happens if a document is uploaded after the submission deadline?"
+                        }
+                      ],
+                      "interpretation": "The submission deadline is the last date and time by which documents must be uploaded.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The last date and time that documents may be uploaded or submitted",
+                    "title": "No Submissions Accepted After",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "The final date for document submission is May 1st at 11:59 PM."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The final submission date is non-negotiable."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, submissions are not accepted after this date.",
+                          "q": "Can documents be submitted after this date?"
+                        }
+                      ],
+                      "interpretation": "No documents will be accepted after this specified date and time.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Uploaded after the Submission Deadline and prior to No Submissions Accepted After. Submitted largely incomplete prior to or after the Submission Deadline.",
+                    "title": "Late Submission",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team uploads their document one day after the deadline, making it a late submission."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams understand the difference between late and on-time submissions."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Documents uploaded after the deadline but before the final cutoff, or incomplete submissions.",
+                          "q": "What defines a late submission?"
+                        }
+                      ],
+                      "interpretation": "A late submission is one that is uploaded after the deadline but before the final cutoff, or is incomplete.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.4",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Not uploaded prior to No Submissions Accepted After. Not in the specified form or format.",
+                    "title": "Not Submitted",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team fails to upload their document by the final cutoff date."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams are aware of the submission format requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "It may result in penalties or disqualification.",
+                          "q": "What happens if a document is not submitted?"
+                        }
+                      ],
+                      "interpretation": "A document is considered 'Not Submitted' if it is not uploaded by the final cutoff or is not in the correct format.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.5",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The number of days between the Submission Deadline and the Submission Date. Any partial day is rounded up to a full day. Examples: submitting a few minutes late would be one day penalty; submitting 25 hours late would be two days penalty.",
+                    "title": "Amount Late",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A document submitted 1 hour late is considered 1 day late."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams understand that any lateness is rounded up to a full day."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "By counting the days past the deadline, rounding up any partial day.",
+                          "q": "How is the 'Amount Late' calculated?"
+                        }
+                      ],
+                      "interpretation": "The 'Amount Late' is calculated by the number of days past the deadline, with any partial day counting as a full day.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.6",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A designated event official who is assigned to review and accept a Submission",
+                    "title": "Reviewer",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A reviewer checks the submitted documents for completeness and accuracy."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Reviewers are knowledgeable about the submission requirements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A designated event official known as a reviewer.",
+                          "q": "Who reviews the submitted documents?"
+                        }
+                      ],
+                      "interpretation": "A reviewer is an official responsible for evaluating and accepting submitted documents.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.1.2.7",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "DR.1.2"
+              },
+              {
+                "text": "",
+                "title": "SUBMISSION DETAILS",
+                "children": [
+                  {
+                    "text": "Teams entering Formula SAE competitions in North America must upload the required documents to the team account on the FSAE Online Website, see AD.2.2",
+                    "title": "Submission Location",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team logs into their FSAE Online account to upload their documents."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have access to the FSAE Online Website."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "To the team account on the FSAE Online Website.",
+                          "q": "Where should North American teams upload their documents?"
+                        }
+                      ],
+                      "interpretation": "Teams must upload their documents to the FSAE Online Website for North American competitions.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "DR.2.1",
+                    "cross_references": [
+                      {
+                        "rule_id": "AD.2.2"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Refer to Table DR-1 Submission Information",
+                    "title": "Submission Format Requirements",
+                    "children": [
+                      {
+                        "text": "Template files with the required format must be used when specified in Table DR-1",
+                        "title": "",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A team downloads the template file from Table DR-1 to prepare their submission."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Teams have access to Table DR-1 for format specifications."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "The format specified in the template files from Table DR-1.",
+                              "q": "What format should be used for submissions?"
+                            }
+                          ],
+                          "interpretation": "Teams must use the specified template files for submissions as outlined in Table DR-1.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "DR.2.2.1",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Template files are available on the FSAE Online Website, see AD.2.2.1",
+                        "title": "",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A team visits the FSAE Online Website to download the necessary template files."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Teams know how to navigate the FSAE Online Website to find templates."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "On the FSAE Online Website.",
+                              "q": "Where can template files be found?"
+                            }
+                          ],
+                          "interpretation": "Template files for submissions can be downloaded from the FSAE Online Website.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "DR.2.2.2",
+                        "cross_references": [
+                          {
+                            "rule_id": "AD.2.2.1"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Do Not alter the format of any provided template files",
+                        "title": "",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A team uses the template file as is, without making any format changes."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Teams understand the importance of maintaining the original format."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "No, the format must remain unchanged.",
+                              "q": "Can the format of template files be altered?"
+                            }
+                          ],
+                          "interpretation": "Teams must not change the format of the provided template files for submissions.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "DR.2.2.3",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Each submission must be one single file in the specified format (PDF - Portable Document File, XLSX - Microsoft Excel Worksheet File)",
+                        "title": "",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A team submits their document as a single PDF file."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Teams are familiar with creating PDF and XLSX files."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "PDF and XLSX.",
+                              "q": "What file formats are acceptable for submissions?"
+                            }
+                          ],
+                          "interpretation": "Submissions must be in a single file format, either PDF or XLSX, as specified.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "DR.2.2.4",
+                        "cross_references": []
+                      }
+                    ],
+                    "rule_number": "DR.2.2"
+                  },
+                  {
+                    "text": "",
+                    "title": "SUBMISSION PENALTIES",
+                    "children": [
+                      {
+                        "text": "",
+                        "title": "Submissions",
+                        "children": [
+                          {
+                            "text": "Each team is responsible for confirming that their documents have been properly uploaded or submitted and that the deadlines have been met",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team double-checks their document upload to ensure it was successful."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams have access to the submission portal to verify uploads."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Each team is responsible.",
+                                  "q": "Who is responsible for ensuring documents are submitted on time?"
+                                }
+                              ],
+                              "interpretation": "Teams must ensure their documents are uploaded correctly and on time.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.1.1",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Prior to the Submission Deadline: a. Documents may be uploaded at any time b. Uploads may be replaced with new uploads without penalty",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team uploads a revised document before the deadline without incurring a penalty."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are aware of the flexibility in document submission before the deadline."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Yes, they can be replaced without penalty.",
+                                  "q": "Can documents be replaced before the deadline?"
+                                }
+                              ],
+                              "interpretation": "Teams can upload and replace documents without penalty before the deadline.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.1.2",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "If a Submitted Document revision is requested by the Reviewer, a new Submission Deadline for the revised document may apply",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A reviewer requests changes to a document, and the team is given a new deadline to resubmit."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Reviewers communicate new deadlines clearly to teams."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "A new submission deadline may be set for the revised document.",
+                                  "q": "What happens if a document revision is requested?"
+                                }
+                              ],
+                              "interpretation": "If a reviewer requests a revision, a new deadline may be set for the revised document.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.1.3",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Teams will not be notified if a document is submitted incorrectly",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team submits a document in the wrong format and is not notified of the error."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are diligent in checking their submissions for correctness."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "No, teams will not be notified.",
+                                  "q": "Will teams be notified of incorrect submissions?"
+                                }
+                              ],
+                              "interpretation": "Teams are not informed if their document submission is incorrect.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.1.4",
+                            "cross_references": []
+                          }
+                        ],
+                        "rule_number": "DR.3.1"
+                      },
+                      {
+                        "text": "",
+                        "title": "Penalty Detail",
+                        "children": [
+                          {
+                            "text": "Late Submissions will receive a point penalty as shown in Table DR-2, subject to official discretion.",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team submits their document late and receives a point penalty."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are aware of the penalties outlined in Table DR-2."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "A point penalty as shown in Table DR-2, subject to official discretion.",
+                                  "q": "What is the penalty for late submissions?"
+                                }
+                              ],
+                              "interpretation": "Late submissions incur a point penalty, as detailed in Table DR-2, but this is subject to official discretion.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.2.1",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Additional penalties will apply if Not Submitted, subject to official discretion",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team fails to submit a required document and faces additional penalties."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Officials will apply penalties fairly and consistently."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Additional penalties may be applied, subject to official discretion.",
+                                  "q": "What happens if documents are not submitted?"
+                                }
+                              ],
+                              "interpretation": "If documents are not submitted, additional penalties may be applied at the discretion of officials.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.2.2",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Penalties up to and including Removal of Team Entry may apply based on document reviews, subject to official discretion",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team is removed from the competition due to failure to submit critical documents."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams understand the severity of not complying with document requirements."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Yes, removal is possible based on document reviews, subject to official discretion.",
+                                  "q": "Can a team be removed from the competition for document issues?"
+                                }
+                              ],
+                              "interpretation": "Severe penalties, including removal from the competition, may be applied based on document reviews.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.2.3",
+                            "cross_references": []
+                          }
+                        ],
+                        "rule_number": "DR.3.2"
+                      },
+                      {
+                        "text": "",
+                        "title": "Removal of Team Entry",
+                        "children": [
+                          {
+                            "text": "The organizer may remove the team entry when the: a. Identified documents are Not Submitted in 5 days or less from the deadline. Removals will take place after each Document Submission deadline. b. Team does not respond to Reviewer requests or organizer communications",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team is removed for not submitting documents and ignoring reviewer requests."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are aware of the importance of timely submissions and communication."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Failure to submit documents within 5 days of the deadline or not responding to communications.",
+                                  "q": "What can lead to a team's removal from the competition?"
+                                }
+                              ],
+                              "interpretation": "Teams may be removed from the competition if they fail to submit documents within 5 days of the deadline or do not respond to communications.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.3.1",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "When a team entry will be removed: a. The team will be notified prior to cancelling registration b. No refund of entry fees will be given",
+                            "title": "",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team is informed of their impending removal due to document issues."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams understand that no refunds are given upon removal."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Yes, teams will be notified before registration is cancelled.",
+                                  "q": "Will teams be notified before removal from the competition?"
+                                }
+                              ],
+                              "interpretation": "Teams will be notified before their registration is cancelled, and no entry fee refund will be provided if removed.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.3.2",
+                            "cross_references": []
+                          }
+                        ],
+                        "rule_number": "DR.3.3"
+                      },
+                      {
+                        "text": "",
+                        "title": "Specific Penalties",
+                        "children": [
+                          {
+                            "text": "a. There is no point penalty for ETC documents b. The team will not be allowed to run ETC on their vehicle and must use mechanical throttle operation when: • The ETC Notice of Intent is Not Submitted • The ETC Systems Form is Not Submitted, or is not accepted",
+                            "title": "Electronic Throttle Control (ETC) (IC Only)",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team fails to submit ETC documents and switches to mechanical throttle."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are aware of the consequences of not submitting ETC documents."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "The team must use mechanical throttle operation instead of ETC.",
+                                  "q": "What happens if ETC documents are not submitted?"
+                                }
+                              ],
+                              "interpretation": "No point penalty is given for ETC document issues, but teams must use mechanical throttle if ETC documents are not submitted or accepted.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.4.1",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "There is no point penalty for a late fuel type order. Once the deadline has passed, the team will be allocated the basic fuel type.",
+                            "title": "Fuel Type IC.5.1",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team submits their fuel type order late and receives the basic fuel type."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams understand the implications of late fuel type orders."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "No point penalty, but the basic fuel type will be allocated.",
+                                  "q": "Is there a penalty for late fuel type orders?"
+                                }
+                              ],
+                              "interpretation": "Late fuel type orders do not incur a point penalty, but the team will receive the basic fuel type after the deadline.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.4.2",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Please submit material requested for the Event Program by the published deadlines",
+                            "title": "Program Submissions",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team submits their Event Program materials on time."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "Teams are aware of the deadlines for Program Submissions."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Low"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Materials requested for the Event Program must be submitted by the deadlines.",
+                                  "q": "What is required for Program Submissions?"
+                                }
+                              ],
+                              "interpretation": "Teams must submit materials for the Event Program by the specified deadlines.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "DR.3.4.3",
+                            "cross_references": []
+                          }
+                        ],
+                        "rule_number": "DR.3.4"
+                      }
+                    ],
+                    "rule_number": "DR.3"
+                  }
+                ],
+                "rule_number": "DR.2"
+              }
+            ],
+            "rule_number": "DR.1"
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/edb49f64-3857-46c9-847e-4fa6cd425abe"
+  }

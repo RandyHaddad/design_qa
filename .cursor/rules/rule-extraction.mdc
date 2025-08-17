@@ -1,0 +1,56 @@
+---
+globs: scripts/rule_extraction/*.py, eval/metrics/metrics.py, eval/full_evaluation.py, dataset/rule_extraction/*.csv
+description: Rule Extraction (Retrieval + Compilation) overview, datasets, formatting, evaluation functions, and run instructions
+---
+## Scope
+This rule covers the DesignQA Rule Extraction segment: Retrieval and Compilation. It summarizes dataset generation, required output formatting, and evaluation functions, with links to the relevant files.
+
+## Datasets and Generators
+- Retrieval QAs → [dataset/rule_extraction/rule_retrieval_qa.csv](mdc:dataset/rule_extraction/rule_retrieval_qa.csv)
+  - Built by [scripts/rule_extraction/generate_retrieval_qa.py](mdc:scripts/rule_extraction/generate_retrieval_qa.py)
+  - Logic:
+    - Loads rules from [dataset/docs/csv_rules/all_rules_extracted.csv](mdc:dataset/docs/csv_rules/all_rules_extracted.csv)
+    - Skips likely titles: `len(rule_text) < 40` or `None`
+    - Excludes rule prefixes: `GR`, `AR`, `DR`
+    - Question template uses [scripts/common_prompts.py](mdc:scripts/common_prompts.py) preamble and asks “What does rule {rule_number} state exactly?”
+    - Ground truth is the exact `rule_text`
+
+- Compilation QAs → [dataset/rule_extraction/rule_compilation_qa.csv](mdc:dataset/rule_extraction/rule_compilation_qa.csv)
+  - Built by [scripts/rule_extraction/generate_compilation_qa.py](mdc:scripts/rule_extraction/generate_compilation_qa.py)
+  - Logic:
+    - Uses a hardcoded list of terms (with `/` synonyms) and searches rule_text case‑insensitively
+    - Adds all subrules by hierarchical prefix match (e.g., `T.7` → `T.7.*`)
+    - Adds any rule numbers referenced in text (regex extraction)
+    - De‑duplicates by `rule_num`
+    - Ground truth is a Python list of rule numbers (stored as a string in CSV)
+
+## Required Output Formatting (contract)
+- Retrieval: return only the exact rule text. No extra words.
+- Compilation: return only rule numbers separated by `, ` (comma+space), e.g., `T.7, T.7.1, IN.8.2`. No extra words.
+
+## Evaluation Functions and Metrics
+Implemented in [eval/metrics/metrics.py](mdc:eval/metrics/metrics.py):
+- `eval_retrieval_qa(path)`
+  - Normalizes text (lowercase, strip punctuation/articles/extra spaces)
+  - Scores macro‑averaged F1 over bag‑of‑words between `model_prediction` and `ground_truth`
+
+- `eval_compilation_qa(path)`
+  - Parses ground truth list via `ast.literal_eval`
+  - Splits predictions by `, ` into rule tokens
+  - Scores macro‑averaged F1 over predicted vs ground‑truth rule sets
+
+## Running Evaluation
+Use [eval/full_evaluation.py](mdc:eval/full_evaluation.py). Provide CSVs that include `ground_truth` and your `model_prediction` column.
+
+Example (rule extraction only):
+```bash
+python eval/full_evaluation.py \
+  --path_to_retrieval path/to/retrieval_eval.csv \
+  --path_to_compilation path/to/compilation_eval.csv
+```
+
+## Notes and Pitfalls
+- Retrieval scoring expects high textual overlap; avoid adding boilerplate or commentary
+- Compilation scoring expects `, ` delimiter; other separators reduce F1
+- Keep predictions short and precise; extra tokens hurt normalization/F1
+

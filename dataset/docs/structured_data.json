@@ -1,0 +1,585 @@
+{
+  "citations": null,
+  "result": [
+    {
+      "sectionCode": "GR",
+      "title": "GENERAL REGULATIONS",
+      "rules": [
+        {
+          "ruleNumber": "GR.1",
+          "title": "FORMULA SAE COMPETITION OBJECTIVE",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.1.1",
+              "title": "Collegiate Design Series",
+              "text": "SAE International's Collegiate Design Series (CDS) programs prepare undergraduate and graduate engineering students in a variety of disciplines for future employment in mobility-related industries by challenging them with a real world, engineering application.\n\nThrough the Engineering Design Process, experiences may include but are not limited to:\n\n• Project management, budgeting, communication, and resource management skills\n\n• Team collaboration\n\n• Applying industry rules and regulations\n\n• Design, build, and test the performance of a real vehicle\n\n• Interact and compete with other students from around the globe\n\n• Develop and prepare technical documentation\n\nStudents also gain valuable exposure to and engagement with industry professionals to enhance 21st century learning skills, to build their own network and help prepare them for the workforce after graduation.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.1.2",
+              "title": "Formula SAE Concept",
+              "text": "The Formula SAE® competitions challenge teams of university undergraduate and graduate students to conceive, design, fabricate, develop and compete with small, formula style vehicles.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.1.3",
+              "title": "Engineering Competition",
+              "text": "Formula SAE® is an engineering education competition that requires performance demonstration of vehicles in a series of events, both off track and on track against the clock.\n\nEach competition gives teams the chance to demonstrate their creativity and engineering skills in comparison to teams from other universities around the world.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.1.4",
+              "title": "Vehicle Design Objectives",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.1.4.1",
+                  "title": null,
+                  "text": "Teams are to assume that they work for an engineering firm that is designing, fabricating, testing and demonstrating a prototype vehicle.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.1.4.2",
+                  "title": null,
+                  "text": "The vehicle should have high performance and be sufficiently durable to successfully complete all the events at the Formula SAE competitions.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.1.4.3",
+                  "title": null,
+                  "text": "Additional design factors include: aesthetics, cost, ergonomics, maintainability, and manufacturability.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.1.4.4",
+                  "title": null,
+                  "text": "Each design will be judged and evaluated against other competing designs in a series of Static and Dynamic events to determine the vehicle that best meets the design goals and may be profitably built and marketed.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.1.5",
+              "title": "Good Engineering Practices",
+              "text": "Vehicles entered into Formula SAE competitions should be designed and fabricated in accordance with good engineering practices.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.2",
+          "title": "ORGANIZER AUTHORITY",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.2.1",
+              "title": "General Authority",
+              "text": "SAE International and the competition organizing bodies reserve the right to revise the schedule of any competition and/or interpret or modify the competition rules at any time and in any manner that is, in their sole judgment, required for the efficient operation of the event or the Formula SAE series as a whole.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.2.2",
+              "title": "Right to Impound",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.2.2.1",
+                  "title": null,
+                  "text": "SAE International and other competition organizing bodies may impound any onsite vehicle or part of the vehicle at any time during a competition.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.2.2.2",
+                  "title": null,
+                  "text": "Team access to the vehicle or impound may be restricted.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.2.3",
+              "title": "Problem Resolution",
+              "text": "Any problems that arise during the competition will be resolved through the onsite organizers and the decision will be final.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.2.4",
+              "title": "Restriction on Vehicle Use",
+              "text": "SAE International, competition organizer(s) and officials are not responsible for use of vehicles designed in compliance with these Formula SAE Rules outside of the official Formula SAE competitions.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.3",
+          "title": "TEAM RESPONSIBILITY",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.3.1",
+              "title": "Rules Compliance",
+              "text": "By registering for a Formula SAE competition, the team, members of the team as individuals, faculty advisors and other personnel of the entering university agree to comply with, and be bound by, these rules and all rule interpretations or procedures issued or announced by SAE International, the Formula SAE Rules Committee and the other organizing bodies.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.3.2",
+              "title": "Student Project",
+              "text": "By registering for any university program, the University registered assumes liability of the student project.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.3.3",
+              "title": "Understanding the Rules",
+              "text": "Teams, team members as individuals and faculty advisors, are responsible for reading and understanding the rules in effect for the competition in which they are participating.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.3.4",
+              "title": "Participating in the Competition",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.3.4.1",
+                  "title": null,
+                  "text": "Teams, individual team members, faculty advisors and other representatives of a registered university who are present onsite at a competition are “participating in the competition” from the time they arrive at the competition site until they depart the site at the conclusion of the competition or earlier by withdrawing.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.3.4.2",
+                  "title": null,
+                  "text": "All team members, faculty advisors and other university representatives must cooperate with, and follow all instructions from, competition organizers, officials and judges.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.3.5",
+              "title": "Forfeit for Non Appearance",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.3.5.1",
+                  "title": null,
+                  "text": "It is the responsibility of each team to be in the right place at the right time.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.3.5.2",
+                  "title": null,
+                  "text": "If a team is not present and ready to compete at the scheduled time, they forfeit their attempt at that event.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.3.5.3",
+                  "title": null,
+                  "text": "There are no makeups for missed appearances.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.4",
+          "title": "RULES AUTHORITY AND ISSUE",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.4.1",
+              "title": "Rules Authority",
+              "text": "The Formula SAE Rules are the responsibility of the Formula SAE Rules Committee and are issued under the authority of the SAE International Collegiate Design Series.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.4.2",
+              "title": "Rules Validity",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.4.2.1",
+                  "title": null,
+                  "text": "The Formula SAE Rules posted on the website and dated for the calendar year of the competition are the rules in effect for the competition.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.2.2",
+                  "title": null,
+                  "text": "Rules appendices or supplements may be posted on the website and incorporated into the rules by reference.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.2.3",
+                  "title": null,
+                  "text": "Additional guidance or reference documents may be posted on the website.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.2.4",
+                  "title": null,
+                  "text": "Any rules, questions, or resolutions from previous years are not valid for the current competition year.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.4.3",
+              "title": "Rules Alterations",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.4.3.1",
+                  "title": null,
+                  "text": "The Formula SAE rules may be revised, updated, or amended at any time.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.3.2",
+                  "title": null,
+                  "text": "Official designated announcements from the Formula SAE Rules Committee, SAE International or the other organizing bodies are to be considered part of, and have the same validity as, these rules.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.3.3",
+                  "title": null,
+                  "text": "Draft rules or proposals may be issued for comments, however they are a courtesy, are not valid for any competitions, and may or may not be implemented in whole or in part.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.4.4",
+              "title": "Rules Compliance",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.4.4.1",
+                  "title": null,
+                  "text": "All participants must comply with the latest issue of the Formula SAE Rules. Refer to the FSAE Online Website to verify the current version.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.4.2",
+                  "title": null,
+                  "text": "Teams and team members must comply with the general rules and any specific rules for each competition they enter.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.4.4.3",
+                  "title": null,
+                  "text": "Any regulations pertaining to the use of the competition site by teams or individuals and which are posted, announced and/or otherwise publicly available are incorporated into the Formula SAE Rules by reference.\n\nAs examples, all competition site waiver requirements, speed limits, parking and facility use rules apply to Formula SAE participants.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.4.5",
+              "title": "Violations on Intent",
+              "text": "The violation of the intent of a rule will be considered a violation of the rule itself.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.5",
+          "title": "RULES OF CONDUCT",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.5.1",
+              "title": "Unsportsmanlike Conduct",
+              "text": "If unsportsmanlike conduct occurs, the team will receive a warning from an official.\n\nA second violation will result in expulsion of the team from the competition.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.5.2",
+              "title": "Official Instructions",
+              "text": "Failure of a team member to follow an instruction or command directed specifically to that team or team member will result in a 25 point penalty.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.5.3",
+              "title": "Arguments with Officials",
+              "text": "Argument with, or disobedience of, any official may result in the team being eliminated from the competition.\n\nAll members of the team may be immediately escorted from the grounds.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.5.4",
+              "title": "Alcohol and Illegal Material",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.5.4.1",
+                  "title": null,
+                  "text": "Alcohol, illegal drugs, weapons or other illegal material are prohibited on the competition site during the entire competition.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.5.4.2",
+                  "title": null,
+                  "text": "Any violation of this rule by any team member or faculty advisor will cause immediate disqualification and expulsion of the entire team.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.5.4.3",
+                  "title": null,
+                  "text": "Any use of drugs, or the use of alcohol by an underage individual will be reported to the local authorities.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.5.5",
+              "title": "Smoking – Prohibited",
+              "text": "Smoking and e-cigarette use is prohibited in all competition areas.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.6",
+          "title": "RULES FORMAT AND USE",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.6.1",
+              "title": "Definition of Terms",
+              "text": "• Must - designates a requirement\n\n• Must NOT - designates a prohibition or restriction\n\n• Should - gives an expectation\n\n• May - gives permission, not a requirement and not a recommendation",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.6.2",
+              "title": "Capitalized Terms",
+              "text": "Items or areas which have specific definitions or are covered by specific rules are capitalized. For example, \"Rules Questions\" or \"Primary Structure\"",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.6.3",
+              "title": "Headings",
+              "text": "The article, section and paragraph headings in these rules are provided only to facilitate reading: they do not affect the paragraph contents.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.6.4",
+              "title": "Applicability",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.6.4.1",
+                  "title": null,
+                  "text": "Unless otherwise specified, all rules apply to all vehicles at all times",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.6.4.2",
+                  "title": null,
+                  "text": "Rules specific to vehicles based on their powertrain will be specified as such in the rule text:\n\n• Internal Combustion \"IC\" or \"IC Only\"\n\n• Electric Vehicle \"EV\" or \"EV Only\"",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.6.5",
+              "title": "Figures and Illustrations",
+              "text": "Figures and illustrations give clarification or guidance, but are rules only when referred to in the text of a rule",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.6.6",
+              "title": "Change Identification",
+              "text": "Any summary of changed rules and/or changed portions marked in the rules themselves are provided for courtesy, and may or may not include all changes.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.7",
+          "title": "RULES QUESTIONS",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.7.1",
+              "title": "Question Types",
+              "text": "Designated officials will answer questions that are not already answered in the rules or FAQs or that require new or novel rule interpretations.\n\nRules Questions may also be used to request approval, as specified in these rules.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.7.2",
+              "title": "Question Format",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.7.2.1",
+                  "title": null,
+                  "text": "All Rules Questions must include:\n\n• Full name and contact information of the person submitting the question: <empty>\n\n• University name – no abbreviations: <empty>\n\n• The specific competition your team has, or is planning to, enter.\n\n• Number of the applicable rule(s): <empty>",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.7.2.2",
+                  "title": "Response Time",
+                  "text": "Please allow a minimum of two weeks for a response\n\nDo not resubmit questions",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.7.2.3",
+                  "title": "Submission Addresses",
+                  "text": "a. Teams entering Formula SAE competitions: Follow the link and instructions published on the FSAE Online Website to \"Submit a Rules Question\"\n\nb. Teams entering other competitions please visit those respective competition websites for further instructions.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.7.3",
+              "title": "Question Publication",
+              "text": "Any submitted question and the official answer may be reproduced and freely distributed, in both complete and edited versions.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.8",
+          "title": "PROTESTS",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.8.1",
+              "title": "Cause for Protest",
+              "text": "A team may protest any rule interpretation, score or official action (unless specifically excluded from Protest) which they feel has caused some actual, non trivial, harm to their team, or has had a substantive effect on their score.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.8.2",
+              "title": "Preliminary Review – Required",
+              "text": "Questions about scoring, judging, policies or any official action must be brought to the attention of the organizer or SAE International staff for an informal preliminary review before a protest may be filed.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.8.3",
+              "title": "Protest Format",
+              "text": "• All protests must be filed in writing\n\n- The completed protest must be presented to the organizer or SAE International staff by the team captain.\n\n• Team video or data acquisition will not be reviewed as part of a protest.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.8.4",
+              "title": "Protest Point Bond",
+              "text": "A team must post a 25 point protest bond which will be forfeited if their protest is rejected.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.8.5",
+              "title": "Protest Period",
+              "text": "Protests concerning any aspect of the competition must be filed in the protest period announced by the competition organizers or 30 minutes of the posting of the scores of the event to which the protest relates.",
+              "children": []
+            },
+            {
+              "ruleNumber": "GR.8.6",
+              "title": "Decision",
+              "text": "The decision regarding any protest is final.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "ruleNumber": "GR.9",
+          "title": "VEHICLE ELIGIBILITY",
+          "text": null,
+          "children": [
+            {
+              "ruleNumber": "GR.9.1",
+              "title": "Student Developed Vehicle",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.9.1.1",
+                  "title": null,
+                  "text": "Vehicles entered into Formula SAE competitions must be conceived, designed, fabricated and maintained by the student team members without direct involvement from professional engineers, automotive engineers, racers, machinists or related professionals.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.1.2",
+                  "title": "Information Sources",
+                  "text": "The student team may use any literature or knowledge related to design and information from professionals or from academics as long as the information is given as a discussion of alternatives with their pros and cons.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.1.3",
+                  "title": "Professional Assistance",
+                  "text": "Professionals must not make design decisions or drawings. The Faculty Advisor may be required to sign a statement of compliance with this restriction.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.1.4",
+                  "title": "Student Fabrication",
+                  "text": "Students should perform all fabrication tasks",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.9.2",
+              "title": "Definitions",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.9.2.1",
+                  "title": "Competition Year",
+                  "text": "The period beginning at the event of the Formula SAE series where the vehicle first competes and continuing until the start of the corresponding event held approximately 12 months later.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.2.2",
+                  "title": "First Year Vehicle",
+                  "text": "A vehicle which has, at minimum, a newly built chassis and is in its initial Competition Year",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.2.3",
+                  "title": "Second Year Vehicle",
+                  "text": "A vehicle which has competed in a previous Competition Year",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.2.4",
+                  "title": "Third Year Vehicle",
+                  "text": "A vehicle which has competed in more than one previous Competition Year",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "ruleNumber": "GR.9.3",
+              "title": "Formula SAE Competition Eligibility",
+              "text": null,
+              "children": [
+                {
+                  "ruleNumber": "GR.9.3.1",
+                  "title": null,
+                  "text": "Only First Year Vehicles may enter the Formula SAE Competitions.\n\na. If there is any question about the status as a First Year Vehicle, the team must provide additional information and/or evidence.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.3.2",
+                  "title": null,
+                  "text": "Second Year Vehicles must not enter Formula SAE Competitions, unless permitted by the organizer of the specific competition.",
+                  "children": []
+                },
+                {
+                  "ruleNumber": "GR.9.3.3",
+                  "title": null,
+                  "text": "Third Year Vehicles must not enter any Formula SAE Competitions",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "num_fields": 275,
+    "num_pages": 10,
+    "credits": 10.0
+  },
+  "studio_link": "https://studio.reducto.ai/job/6a168710-eddf-48a5-8d63-cc03bdac7b67"
+}

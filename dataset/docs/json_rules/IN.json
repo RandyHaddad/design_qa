@@ -1,0 +1,2001 @@
+{
+    "usage": {
+      "credits": 9,
+      "num_pages": 9,
+      "num_fields": 685
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "The objective of Technical Inspection is to determine if the vehicle meets the Formula SAE Rules requirements and restrictions and if, considered as a whole, it satisfies the intent of the Rules.",
+            "title": "INSPECTION REQUIREMENTS",
+            "children": [
+              {
+                "text": "Each vehicle must pass all applicable parts of Technical Inspection, receive Inspection Approval IN.13.1 and show the Inspection Sticker IN.13.2 before it may participate in any Dynamic event.",
+                "title": "Inspection Required",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures their vehicle passes all inspection points and receives the necessary approval and sticker before entering a race."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The inspection process is thorough and covers all safety aspects."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "It must pass all applicable parts of Technical Inspection and receive Inspection Approval and show the Inspection Sticker.",
+                      "q": "What must a vehicle do before participating in dynamic events?"
+                    }
+                  ],
+                  "interpretation": "Vehicles must complete and pass all parts of the Technical Inspection to participate in dynamic events.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.1.1",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.13.1"
+                  },
+                  {
+                    "rule_id": "IN.13.2"
+                  }
+                ]
+              },
+              {
+                "text": "The exact procedures and instruments used for inspection and testing are entirely at the discretion of the Chief Technical Inspector(s). Decisions of the Chief Technical Inspector(s) and the Organizer concerning vehicle compliance are final.",
+                "title": "Technical Inspection Authority",
+                "figures": [],
+                "children": [
+                  {
+                    "text": "The exact procedures and instruments used for inspection and testing are entirely at the discretion of the Chief Technical Inspector(s).",
+                    "title": "Inspection Procedures",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "The Chief Inspector decides to use a specific type of caliper for measuring vehicle dimensions."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Inspectors are trained and experienced in using various tools."
+                          }
+                        ],
+                        "confidence_score": 0.85,
+                        "risk_of_enrichment": "Medium"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The Chief Technical Inspector(s) decide the procedures and instruments for inspection.",
+                          "q": "Who decides the inspection procedures?"
+                        }
+                      ],
+                      "interpretation": "The Chief Technical Inspector(s) have full authority to decide the procedures and tools for inspection.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "IN.1.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Decisions of the Chief Technical Inspector(s) and the Organizer concerning vehicle compliance are final.",
+                    "title": "Final Decisions",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team disagrees with a compliance decision but must accept it as final."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The decisions are made based on clear evidence and rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, the decisions are final.",
+                          "q": "Can a team contest the decision of the Chief Technical Inspector?"
+                        }
+                      ],
+                      "interpretation": "The decisions made by the Chief Technical Inspector(s) and the Organizer regarding vehicle compliance cannot be contested.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "IN.1.2.2",
+                    "cross_references": []
+                  }
+                ],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team must follow the inspection procedures set by the Chief Inspector without contesting."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Inspectors are unbiased and follow the rules strictly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The Chief Technical Inspector(s).",
+                      "q": "Who has the authority over inspection procedures?"
+                    },
+                    {
+                      "a": "No, they are final.",
+                      "q": "Are the decisions of the Chief Technical Inspector contestable?"
+                    }
+                  ],
+                  "interpretation": "The Chief Technical Inspector(s) have the authority to determine inspection procedures and their decisions are final.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "IN.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "Teams must make sure that their vehicle, and the required equipment, obeys the Formula SAE Rules before Technical Inspection.",
+                "title": "Team Responsibility",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team double-checks their vehicle's compliance with the rules before presenting it for inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams have access to all necessary rule documentation."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To ensure their vehicle and equipment comply with the rules.",
+                      "q": "What is the team's responsibility before inspection?"
+                    }
+                  ],
+                  "interpretation": "Teams are responsible for ensuring their vehicles comply with all rules before inspection.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "IN.1.3",
+                "cross_references": []
+              },
+              {
+                "text": "Officials may Reinspect any vehicle at any time during the competition IN.15",
+                "title": "Reinspection",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle is reinspected after a minor collision to ensure it still complies with safety standards."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Reinspections are conducted fairly and without bias."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, at any time.",
+                      "q": "Can a vehicle be reinspected during the competition?"
+                    }
+                  ],
+                  "interpretation": "Vehicles can be reinspected at any time during the competition to ensure ongoing compliance.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.1.4",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.15"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.1"
+          },
+          {
+            "text": "The conduct of the inspection process, including vehicle condition, measurement, visible access, inspection items, correction, and marked items.",
+            "title": "INSPECTION CONDUCT",
+            "children": [
+              {
+                "text": "Vehicles must be presented for Technical Inspection in finished condition, fully assembled, complete and ready to run. Technical inspectors will not inspect any vehicle presented for inspection in an unfinished state.",
+                "title": "Vehicle Condition",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures their vehicle is fully assembled before presenting it for inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams understand the requirement for a fully assembled vehicle."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, it must be fully assembled and ready to run.",
+                      "q": "Can a vehicle be inspected if it's not fully assembled?"
+                    }
+                  ],
+                  "interpretation": "Vehicles must be fully assembled and ready for operation before inspection.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "IN.2.1",
+                "cross_references": []
+              },
+              {
+                "text": "Allowable dimensions are absolute, and do not have any tolerance unless specifically stated. Measurement tools and methods may vary. No allowance is given for measurement accuracy or error.",
+                "title": "Measurement",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses precise tools to ensure their vehicle dimensions meet the exact requirements."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Measurement tools are calibrated and accurate."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Medium"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, unless specifically stated.",
+                      "q": "Are there tolerances for measurement errors?"
+                    }
+                  ],
+                  "interpretation": "Measurements must be precise, with no tolerance for error unless specified.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "IN.2.2",
+                "cross_references": []
+              },
+              {
+                "text": "All items on the Technical Inspection Form must be clearly visible to the technical inspectors without using instruments such as endoscopes or mirrors. Methods to provide visible access include but are not limited to removable body panels, access panels, and other components.",
+                "title": "Visible Access",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team designs their vehicle with removable panels to allow easy inspection access."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams will design vehicles to allow easy inspection access."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, all items must be visible without such tools.",
+                      "q": "Can inspectors use mirrors to see inspection items?"
+                    }
+                  ],
+                  "interpretation": "Inspectors must be able to see all items on the inspection form without special tools.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.2.3",
+                "cross_references": []
+              },
+              {
+                "text": "Technical Inspection will examine all items included on the Technical Inspection Form to make sure the vehicle and other equipment obeys the Rules. Technical Inspectors may examine any other items at their discretion.",
+                "title": "Inspection Items",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Inspectors decide to check an additional component not listed on the form due to safety concerns."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Inspectors are thorough and prioritize safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Medium"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, at their discretion.",
+                      "q": "Can inspectors check items not on the inspection form?"
+                    }
+                  ],
+                  "interpretation": "Inspectors will check all items on the inspection form and may check additional items if needed.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.2.4",
+                "cross_references": []
+              },
+              {
+                "text": "If any part of a vehicle does not comply with the rules, or is otherwise a concern, the team must: Correct the problem, Continue Inspection or have the vehicle Reinspected.",
+                "title": "Correction",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team finds a non-compliant part during inspection and replaces it before continuing."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams have the resources to make necessary corrections."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "They must correct the issue and continue or have the vehicle reinspected.",
+                      "q": "What must a team do if their vehicle doesn't comply with the rules?"
+                    }
+                  ],
+                  "interpretation": "Teams must fix any non-compliance issues before continuing or completing inspection.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.2.5",
+                "cross_references": []
+              },
+              {
+                "text": "Officials may mark, seal, or designate items or areas which have been inspected to document the inspection and reduce the chance of tampering. Damaged or lost marks or seals require Reinspection IN.15",
+                "title": "Marked Items",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A seal on a vehicle component is found broken, requiring reinspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Marks and seals are applied securely and visibly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The item must be reinspected.",
+                      "q": "What happens if an inspection mark is damaged?"
+                    }
+                  ],
+                  "interpretation": "Inspected items may be marked to prevent tampering, and any damage to these marks requires reinspection.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.2.6",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.15"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.2"
+          },
+          {
+            "text": "Bring these to Initial Inspection: Technical Inspection Form, All Driver Equipment per VE.3 to be used by each driver, Fire Extinguishers (for paddock and vehicle) VE.2.3, Wet Tires V.4.3.2",
+            "title": "INITIAL INSPECTION",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team prepares all required documents and equipment before heading to the initial inspection."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Teams have access to all required equipment and documentation."
+                  }
+                ],
+                "confidence_score": 0.95,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "Technical Inspection Form, Driver Equipment, Fire Extinguishers, and Wet Tires.",
+                  "q": "What must be brought to the initial inspection?"
+                }
+              ],
+              "interpretation": "Teams must bring specific items, including inspection forms and safety equipment, to the initial inspection.",
+              "domain_category": "Documentation"
+            },
+            "rule_number": "IN.3",
+            "cross_references": [
+              {
+                "rule_id": "VE.3"
+              },
+              {
+                "rule_id": "VE.2.3"
+              },
+              {
+                "rule_id": "V.4.3.2"
+              }
+            ]
+          },
+          {
+            "text": "Specific requirements for electric vehicles during the electrical technical inspection, including inspection items, accumulator inspection, and insulation tests.",
+            "title": "ELECTRICAL TECHNICAL INSPECTION (EV ONLY)",
+            "children": [
+              {
+                "text": "Bring these to Electrical Technical Inspection: Charger(s) for the Accumulator(s) EV.8.1, Accumulator Container Hand Cart EV.4.10, Spare Accumulator(s) (if applicable) EV.5.1.4, Electrical Systems Form (ESF) and Component Data Sheets EV.2, Copies of any submitted Rules Questions with the received answer GR.7. The following basic tools in good condition: Insulated cable shears, Insulated screw drivers, Multimeter with protected probe tips, Insulated tools, if screwed connections are used in the Tractive System, Face Shield, HV insulating gloves which are 12 months or less from their test date, Two HV insulating blankets of minimum 0.83 m² each, Safety glasses with side shields for all team members that might work on the Tractive System or Accumulator.",
+                "title": "Inspection Items",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An EV team gathers all necessary equipment and documents for the electrical inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams have all required safety equipment and documentation."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Chargers, Accumulator Hand Cart, Spare Accumulators, ESF, Component Data Sheets, and safety tools.",
+                      "q": "What items are required for the electrical technical inspection?"
+                    }
+                  ],
+                  "interpretation": "Electric vehicles must bring specific equipment and documentation to the electrical inspection, including chargers, accumulators, and safety tools.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.4.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.8.1"
+                  },
+                  {
+                    "rule_id": "EV.4.10"
+                  },
+                  {
+                    "rule_id": "EV.5.1.4"
+                  },
+                  {
+                    "rule_id": "EV.2"
+                  },
+                  {
+                    "rule_id": "GR.7"
+                  }
+                ]
+              },
+              {
+                "text": "The Accumulator(s) and associated equipment (Hand Cart, Chargers, etc) may be inspected during Electrical Technical Inspection, or separately from the rest of Electrical Technical Inspection.",
+                "title": "Accumulator Inspection",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team opts to have their accumulators inspected separately to save time during the main inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Separate inspections do not delay the overall inspection process."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, they can be inspected separately.",
+                      "q": "Can accumulators be inspected separately from the main electrical inspection?"
+                    }
+                  ],
+                  "interpretation": "Accumulators and related equipment can be inspected either during or separately from the main electrical inspection.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.4.2",
+                "cross_references": []
+              },
+              {
+                "text": "If the Accumulator Container(s) is not easily accessible during Electrical Tech Inspection, provide detailed pictures of the internals taken during assembly. Tech inspectors may require access to check any Accumulator(s) for rules compliance.",
+                "title": "Accumulator Access",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team provides detailed photos of their accumulator internals to facilitate inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Photos are clear and detailed enough for inspection purposes."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Provide detailed pictures of the internals taken during assembly.",
+                      "q": "What should a team do if their accumulator is not easily accessible?"
+                    }
+                  ],
+                  "interpretation": "If accumulators are not easily accessible, teams must provide detailed assembly pictures, and inspectors may require access for compliance checks.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.4.3",
+                "cross_references": []
+              },
+              {
+                "text": "The Insulation Monitoring Device will be tested by connecting a resistor between the Tractive System Measuring Points (EV.5.8), and several electrically conductive vehicle parts while the Tractive System is active. The test passes if the IMD shuts down the Tractive System in 30 seconds or less at a fault resistance of 50% below the response value corresponding to 250 Ohm / Volt.",
+                "title": "Insulation Monitoring Device Test",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "During testing, the IMD successfully shuts down the system within the required time frame."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The IMD is properly calibrated and functional."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To ensure the IMD can shut down the Tractive System quickly in case of a fault.",
+                      "q": "What is the purpose of the Insulation Monitoring Device Test?"
+                    }
+                  ],
+                  "interpretation": "The Insulation Monitoring Device must shut down the Tractive System within 30 seconds if a fault is detected at a specified resistance level.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.4.4",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.5.8"
+                  }
+                ]
+              },
+              {
+                "text": "The insulation resistance between the Tractive System and GLV System Ground will be measured. The available measurement voltages are 250 V and 500 V. All vehicles with a maximum nominal operation voltage below 500 V will be measured with the next available voltage level. All teams with a system voltage of 500 V or more will be measured with 500 V. To pass the Insulation Measurement Test the measured insulation resistance must be minimum 500 Ohm/Volt related to the maximum nominal Tractive System operation voltage.",
+                "title": "Insulation Measurement Test",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle with a 400 V system is tested at 500 V and meets the required insulation resistance."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Measurement equipment is accurate and reliable."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "500 Ohm/Volt related to the maximum nominal Tractive System operation voltage.",
+                      "q": "What is the minimum insulation resistance required for the Insulation Measurement Test?"
+                    }
+                  ],
+                  "interpretation": "The insulation resistance between the Tractive System and ground must meet specific criteria based on the vehicle's operating voltage.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.4.5",
+                "cross_references": []
+              },
+              {
+                "text": "The sound level will be measured with a free field microphone placed free from obstructions in a radius of 2 m around the vehicle against the criteria in EV.9.5",
+                "title": "Ready to Drive Sound",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle's sound level is tested and meets the criteria set in the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The sound measurement setup is free from obstructions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "With a free field microphone placed 2 m around the vehicle.",
+                      "q": "How is the Ready to Drive Sound measured?"
+                    }
+                  ],
+                  "interpretation": "The vehicle's sound level is measured to ensure it meets specific criteria when ready to drive.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.4.6",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.9.5"
+                  }
+                ]
+              },
+              {
+                "text": "All or portions of the Tractive System, Charger and other components may be sealed IN.2.6. Additional monitoring to verify conformance to rules may be installed. Refer to the Event Website for further information. Electric Vehicles must pass Electrical Technical Inspection and Mechanical Technical Inspection before the vehicle may attempt any further Inspections. See EV.11.3.2",
+                "title": "Electrical Inspection Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An EV passes both required inspections and is cleared for further testing."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "All inspection criteria are met before proceeding."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Both Electrical Technical Inspection and Mechanical Technical Inspection.",
+                      "q": "What must an electric vehicle pass before further inspections?"
+                    }
+                  ],
+                  "interpretation": "Electric vehicles must pass both electrical and mechanical inspections before proceeding to further inspections.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.4.7",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.2.6"
+                  },
+                  {
+                    "rule_id": "EV.11.3.2"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.4"
+          },
+          {
+            "text": "The Clearance Checks and Egress Test may be performed separately or in conjunction with other parts of Technical Inspection.",
+            "title": "DRIVER COCKPIT CHECKS",
+            "children": [
+              {
+                "text": "Each driver in the normal driving position is checked for the three: Helmet clearance F.5.6.3, Head Restraint positioning T.2.8.5, Harness fit and adjustment T.2.5, T.2.6, T.2.7",
+                "title": "Driver Clearance",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver is checked to ensure their helmet does not touch the vehicle frame."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Drivers are seated in their normal driving position during checks."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Helmet clearance, head restraint positioning, and harness fit.",
+                      "q": "What are the three checks for driver clearance?"
+                    }
+                  ],
+                  "interpretation": "Drivers must be checked for helmet clearance, head restraint positioning, and harness fit in the normal driving position.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.5.1",
+                "cross_references": [
+                  {
+                    "rule_id": "F.5.6.3"
+                  },
+                  {
+                    "rule_id": "T.2.8.5"
+                  },
+                  {
+                    "rule_id": "T.2.5"
+                  },
+                  {
+                    "rule_id": "T.2.6"
+                  },
+                  {
+                    "rule_id": "T.2.7"
+                  }
+                ]
+              },
+              {
+                "text": "Each driver must be able to exit to the side of the vehicle in no more than 5 seconds. The Egress Test will be conducted for each driver as follows: a. The driver must wear the specified Driver Equipment VE.3.2,VE.3.3 b. Egress time begins with the driver in the fully seated position, with hands in driving position on the connected steering wheel. c. Egress test may have the driver touch the (IC) Cockpit Main Switch IC.9.4 (EV) Shutdown Button EV.7.10.4 d. Egress time will stop when the driver has both feet on the pavement.",
+                "title": "Egress Test",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver practices egress to ensure they can exit the vehicle quickly in an emergency."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Drivers are familiar with the egress procedure."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "5 seconds.",
+                      "q": "What is the maximum time allowed for a driver to exit the vehicle?"
+                    }
+                  ],
+                  "interpretation": "Drivers must be able to exit the vehicle within 5 seconds, starting from a fully seated position.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.5.2",
+                "cross_references": [
+                  {
+                    "rule_id": "VE.3.2"
+                  },
+                  {
+                    "rule_id": "VE.3.3"
+                  },
+                  {
+                    "rule_id": "IC.9.4"
+                  },
+                  {
+                    "rule_id": "EV.7.10.4"
+                  }
+                ]
+              },
+              {
+                "text": "To drive the vehicle, each team driver must: a. Meet the Driver Clearance requirements IN.5.1 b. Successfully complete the Egress Test IN.5.2 A driver(s) must complete the Driver Cockpit Checks to pass Mechanical Inspection",
+                "title": "Driver Clearance and Egress Test Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A driver completes both tests and is cleared to participate in the event."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "All drivers are tested under the same conditions."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Driver Clearance and Egress Test.",
+                      "q": "What must a driver pass to be eligible to drive?"
+                    }
+                  ],
+                  "interpretation": "Drivers must pass both the clearance and egress tests to be eligible to drive the vehicle.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.5.3",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.5.1"
+                  },
+                  {
+                    "rule_id": "IN.5.2"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.5"
+          },
+          {
+            "text": "The Driver Template Inspection will be conducted as part of the Mechanical Inspection.",
+            "title": "DRIVER TEMPLATE INSPECTIONS",
+            "children": [
+              {
+                "text": "The Driver Template shown in F.5.6.4 will be positioned as given in F.5.6.5",
+                "title": "Conduct",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Inspectors use the template to ensure driver space meets the required dimensions."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Templates are accurate and used correctly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "As shown in F.5.6.4 and positioned as given in F.5.6.5.",
+                      "q": "How should the Driver Template be positioned?"
+                    }
+                  ],
+                  "interpretation": "The Driver Template must be positioned according to specific guidelines during inspection.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.6.1",
+                "cross_references": [
+                  {
+                    "rule_id": "F.5.6.4"
+                  },
+                  {
+                    "rule_id": "F.5.6.5"
+                  }
+                ]
+              },
+              {
+                "text": "To pass Mechanical Technical Inspection, the Driver Template must meet the clearance specified in F.5.6.3",
+                "title": "Driver Template Clearance Criteria",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes inspection as the driver template meets all clearance requirements."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Clearance criteria are clearly defined and measurable."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The criteria specified in F.5.6.3.",
+                      "q": "What clearance criteria must the Driver Template meet?"
+                    }
+                  ],
+                  "interpretation": "The Driver Template must meet specific clearance criteria to pass inspection.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.6.2",
+                "cross_references": [
+                  {
+                    "rule_id": "F.5.6.3"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.6"
+          },
+          {
+            "text": "The Cockpit Template Inspections will be conducted as part of the Mechanical Inspection.",
+            "title": "COCKPIT TEMPLATE INSPECTIONS",
+            "children": [
+              {
+                "text": "The Cockpit Opening will be checked using the template and procedure given in T.1.1. The Internal Cross Section will be checked using the template and procedure given in T.1.2",
+                "title": "Conduct",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Inspectors use a template to ensure the cockpit opening meets the required dimensions."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Templates are used consistently across inspections."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Using the template and procedure given in T.1.1.",
+                      "q": "How is the cockpit opening checked?"
+                    }
+                  ],
+                  "interpretation": "The cockpit opening and internal cross section are checked using specific templates and procedures.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.7.1",
+                "cross_references": [
+                  {
+                    "rule_id": "T.1.1"
+                  },
+                  {
+                    "rule_id": "T.1.2"
+                  }
+                ]
+              },
+              {
+                "text": "To pass Mechanical Technical Inspection, both Cockpit Templates must fit as described.",
+                "title": "Cockpit Template Criteria",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes inspection as both cockpit templates fit correctly."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Template fitting criteria are clear and measurable."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "They must fit as described.",
+                      "q": "What must the cockpit templates do to pass inspection?"
+                    }
+                  ],
+                  "interpretation": "Both cockpit templates must fit correctly to pass inspection.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "IN.7.2",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "IN.7"
+          },
+          {
+            "text": "The following items must be brought to Mechanical Technical Inspection: Vehicle on Dry Tires V.4.3.1, Technical Inspection Form, Push Bar VE.2.2, Structural Equivalency Spreadsheet (SES) – electronic copy F.2.1, Monocoque Laminate Test Specimens (if applicable) F.4.3, The Impact Attenuator that was tested (if applicable) F.8.8.7, Accumulator Container samples (EV only) (if applicable) F.10.2.1.c, F.10.2.2.c",
+            "title": "MECHANICAL TECHNICAL INSPECTION",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team ensures all required items are ready for the mechanical inspection."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Teams have access to all required items and documentation."
+                  }
+                ],
+                "confidence_score": 0.95,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "Vehicle on Dry Tires, Technical Inspection Form, Push Bar, SES, and other specified items.",
+                  "q": "What items are required for the mechanical technical inspection?"
+                }
+              ],
+              "interpretation": "Teams must bring specific items, including the vehicle on dry tires and various documents, to the mechanical inspection.",
+              "domain_category": "Documentation"
+            },
+            "rule_number": "IN.8",
+            "cross_references": [
+              {
+                "rule_id": "V.4.3.1"
+              },
+              {
+                "rule_id": "VE.2.2"
+              },
+              {
+                "rule_id": "F.2.1"
+              },
+              {
+                "rule_id": "F.4.3"
+              },
+              {
+                "rule_id": "F.8.8.7"
+              },
+              {
+                "rule_id": "F.10.2.1.c"
+              },
+              {
+                "rule_id": "F.10.2.2.c"
+              }
+            ]
+          },
+          {
+            "text": "Mechanical Technical Inspection involves checking the stability and strength of aerodynamic devices, monocoque inspections, engine inspection (IC only), and completion of mechanical inspection.",
+            "title": "Mechanical Technical Inspection",
+            "children": [
+              {
+                "text": "Aerodynamic Devices may be checked by pushing on the device in any direction and at any point. The intent is to reduce the likelihood of wings detaching.",
+                "title": "Aerodynamic Devices Stability and Strength",
+                "children": [
+                  {
+                    "text": "Any Aerodynamic Devices may be checked by pushing on the device in any direction and at any point.",
+                    "title": "Aerodynamic Devices Check",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team designs a rear wing that must withstand forces applied during inspection to ensure it remains attached during a race."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The inspection is performed by qualified technical inspectors."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "To ensure they are stable and do not detach during operation.",
+                          "q": "What is the purpose of checking aerodynamic devices?"
+                        }
+                      ],
+                      "interpretation": "Aerodynamic devices on the vehicle will be tested for stability by applying force in various directions to ensure they do not detach during operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "IN.8.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "If any deflection is significant, then a force of approximately 200 N may be applied. Loaded deflection should not be more than 25 mm. Any permanent deflection less than 5 mm.",
+                    "title": "Deflection Test",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A front wing is tested to ensure it does not permanently deform under a 200 N force."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The force is applied uniformly across the device."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Loaded deflection should not exceed 25 mm.",
+                          "q": "What is the maximum allowed deflection under load?"
+                        }
+                      ],
+                      "interpretation": "Aerodynamic devices must not deflect significantly under a 200 N force, ensuring structural integrity.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "IN.8.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "If any vehicle on track is observed to have large, uncontrolled movements of Aerodynamic Devices, then officials may Black Flag the vehicle for IN.15 Reinspection.",
+                    "title": "On-Track Observation",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A car's rear wing is observed to wobble excessively during a race, prompting a reinspection."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Officials are trained to identify unsafe movements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The vehicle may be black-flagged for reinspection.",
+                          "q": "What happens if a vehicle's aerodynamic devices move uncontrollably?"
+                        }
+                      ],
+                      "interpretation": "Vehicles with unstable aerodynamic devices during a race may be flagged for reinspection to ensure safety.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "IN.8.2.3",
+                    "cross_references": [
+                      {
+                        "rule_id": "IN.15"
+                      }
+                    ]
+                  }
+                ],
+                "rule_number": "IN.8.2"
+              },
+              {
+                "text": "Dimensions of the Monocoque will be confirmed. When the Front Hoop is integrally bonded or laminated to the monocoque, provide documentation and pictures. Teams must provide documentation for items not verifiable by inspectors.",
+                "title": "Monocoque Inspections",
+                "children": [
+                  {
+                    "text": "Dimensions of the Monocoque will be confirmed F.7.1.4.",
+                    "title": "Monocoque Dimensions",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits their monocoque design for dimension verification to ensure it meets the required specifications."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The dimensions are measured accurately."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Its dimensions must be confirmed.",
+                          "q": "What must be confirmed about the monocoque?"
+                        }
+                      ],
+                      "interpretation": "The dimensions of the monocoque structure must be verified to ensure compliance with design specifications.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "IN.8.3.1",
+                    "cross_references": [
+                      {
+                        "rule_id": "F.7.1.4"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "When the Front Hoop is integrally bonded or laminated to the monocoque, provide documentation that shows dimensions on the tubes and pictures of the dimensioned tube being included in the layup.",
+                    "title": "Front Hoop Bonding",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team provides photos and documents showing the front hoop being bonded to the monocoque."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The documentation accurately reflects the bonding process."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Documentation showing dimensions and pictures of the process.",
+                          "q": "What documentation is required for the front hoop bonding?"
+                        }
+                      ],
+                      "interpretation": "Teams must provide evidence of the bonding process of the front hoop to the monocoque, including documentation and pictures.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "IN.8.3.2",
+                    "cross_references": [
+                      {
+                        "rule_id": "F.7.4.3"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "For items which cannot be verified by an inspector, the team must provide documentation, visual and/or written, that the requirements have been met.",
+                    "title": "Verification Documentation",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits a video showing the internal structure of a component that cannot be inspected visually."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The documentation is truthful and accurate."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Documentation proving compliance.",
+                          "q": "What must teams provide for unverifiable items?"
+                        }
+                      ],
+                      "interpretation": "Teams must supply documentation for any components that cannot be directly verified by inspectors to prove compliance.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "IN.8.3.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A team found to be improperly presenting any evidence of the manufacturing process may be barred from competing with a monocoque.",
+                    "title": "Improper Evidence Presentation",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team is disqualified after submitting altered photos of their monocoque construction."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Inspectors can accurately identify falsified evidence."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The team may be barred from competing with a monocoque.",
+                          "q": "What are the consequences of presenting false manufacturing evidence?"
+                        }
+                      ],
+                      "interpretation": "Teams that falsify or improperly present manufacturing evidence risk disqualification from using a monocoque in competition.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "IN.8.3.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "IN.8.3"
+              },
+              {
+                "text": "The organizer may measure or tear down engines to confirm conformance to the rules.",
+                "title": "Engine Inspection (IC Only)",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An engine is disassembled to verify it meets the displacement limits set by the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The inspection is thorough and accurate."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The engine may be measured or torn down to check compliance.",
+                      "q": "What might happen during an engine inspection?"
+                    }
+                  ],
+                  "interpretation": "Internal combustion engines may be disassembled or measured to ensure they meet competition rules.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.8.4",
+                "cross_references": []
+              },
+              {
+                "text": "All vehicles must pass Mechanical Technical Inspection before a vehicle may attempt any further inspections.",
+                "title": "Mechanical Inspection Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes the mechanical inspection and proceeds to the tilt test."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "All mechanical components are inspected thoroughly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The mechanical technical inspection.",
+                      "q": "What must be completed before further inspections?"
+                    }
+                  ],
+                  "interpretation": "Vehicles must complete and pass the mechanical inspection before proceeding to other inspections.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.8.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "IN.8"
+          },
+          {
+            "text": "The tilt test ensures vehicle stability and fluid containment under tilt conditions.",
+            "title": "Tilt Test",
+            "children": [
+              {
+                "text": "The vehicle must contain the maximum amount of fluids it may carry. The tallest driver must be seated in the normal driving position. Tilt tests may be conducted in one or both directions. (IC only) Engines with mechanically actuated fuel pumps must be run to fill and pressure the system downstream of the High Pressure pump.",
+                "title": "Tilt Test Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle is tilted to check for leaks with the tallest driver in place."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle is properly prepared for the test."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Maximum fluids, tallest driver seated, and possibly running the engine for IC vehicles.",
+                      "q": "What is required for the tilt test?"
+                    }
+                  ],
+                  "interpretation": "The tilt test checks for fluid leaks and stability with the vehicle fully loaded and the tallest driver seated.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.9.1",
+                "cross_references": [
+                  {
+                    "rule_id": "IC.6.2"
+                  }
+                ]
+              },
+              {
+                "text": "No fluid leakage of any type when the vehicle is tilted to a 45° angle. Vehicle does not roll when tilted at a 60° angle, corresponding to 1.7 g.",
+                "title": "Tilt Test Criteria",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A car is tilted to 60° to ensure it does not roll over."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The test is conducted on a stable platform."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "45° for fluid leakage and 60° for rollover stability.",
+                      "q": "What angles are used in the tilt test?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must not leak fluids or roll over when tilted to specified angles, ensuring safety and stability.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.9.2",
+                "cross_references": []
+              },
+              {
+                "text": "Tilt Tests must be passed before a vehicle may attempt any further inspections.",
+                "title": "Tilt Test Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes the tilt test and moves on to the noise test."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle meets all tilt test criteria."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The tilt test.",
+                      "q": "What must be completed before further inspections?"
+                    }
+                  ],
+                  "interpretation": "Passing the tilt test is mandatory before proceeding to other inspections, ensuring the vehicle's stability and safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.9.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "IN.9"
+          },
+          {
+            "text": "The noise and switch test ensures compliance with sound level regulations and verifies switch functionality.",
+            "title": "Noise and Switch Test (IC Only)",
+            "children": [
+              {
+                "text": "The sound level will be measured during a stationary test, with the vehicle gearbox in neutral at the defined Test Speed. Measurements will be made with a free field microphone placed free from obstructions, at the Exhaust Outlet vertical level, 0.5 m from the end of the Exhaust Outlet, at an angle of 45° with the outlet in the horizontal plane.",
+                "title": "Sound Level Measurement",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle undergoes a noise test with the microphone placed 0.5 m from the exhaust outlet."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The microphone is calibrated correctly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "With a microphone placed at specific positions relative to the exhaust outlet.",
+                      "q": "How is the sound level measured?"
+                    }
+                  ],
+                  "interpretation": "Sound levels are measured with specific microphone placement to ensure vehicles meet noise regulations.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.1",
+                "cross_references": [
+                  {
+                    "rule_id": "IC.7.2.2"
+                  }
+                ]
+              },
+              {
+                "text": "Where the Exhaust has more than one Exhaust Outlet, the noise test is repeated for each outlet, and the highest sound level is used. Exhaust Outlets not parallel to the ground may be tested outside of the horizontal plane. If the exhaust has any form of active tuning or throttling device, it must meet all requirements in all positions. When the exhaust has a manually adjustable tuning device, the position must be visible to officials, manually operable during the test, and not moved after passing.",
+                "title": "Special Configurations",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A car with dual exhausts undergoes separate noise tests for each outlet."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "All exhaust configurations are tested accurately."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The noise test is repeated for each outlet, and the highest level is used.",
+                      "q": "What must be done if the exhaust has multiple outlets?"
+                    }
+                  ],
+                  "interpretation": "Vehicles with special exhaust configurations must meet noise requirements for all possible setups and positions.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.2",
+                "cross_references": []
+              },
+              {
+                "text": "An engine which, according to the manufacturers’ specifications and without the required restrictor, is capable of producing 5 hp per 100 cc or less. Submit a Rules Question to request approval of an Industrial Engine.",
+                "title": "Industrial Engine",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team submits a request to use an industrial engine that meets the power criteria."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The engine specifications are accurately reported."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Submit a rules question for approval.",
+                      "q": "What is required for using an industrial engine?"
+                    }
+                  ],
+                  "interpretation": "Industrial engines must be approved for use by submitting a rules question, ensuring they meet power restrictions.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "IN.10.3",
+                "cross_references": []
+              },
+              {
+                "text": "Maximum Test Speed is the engine speed that corresponds to an average piston speed of 914.4 m/min for automotive/motorcycle engines and 731.5 m/min for industrial engines. The calculated speed will be rounded to the nearest 500 rpm. Idle Test Speed is determined by the vehicle’s calibrated idle speed. If the idle speed varies, the vehicle will be tested across the range of idle speeds. The vehicle must be compliant at all engine speeds up to the maximum defined Test Speed.",
+                "title": "Test Speeds",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle is tested for noise compliance at various engine speeds up to the maximum test speed."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The engine speeds are accurately measured."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "914.4 m/min, rounded to the nearest 500 rpm.",
+                      "q": "What is the maximum test speed for automotive engines?"
+                    }
+                  ],
+                  "interpretation": "Test speeds are defined for noise testing, ensuring compliance across a range of engine speeds.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.4",
+                "cross_references": []
+              },
+              {
+                "text": "At idle 103 dBC, fast weighting. At all other speeds 110 dBC, fast weighting.",
+                "title": "Maximum Permitted Sound Level",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle's sound level is measured to ensure it does not exceed 110 dBC at higher speeds."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Sound level measurements are accurate."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "103 dBC, fast weighting.",
+                      "q": "What is the maximum sound level at idle?"
+                    }
+                  ],
+                  "interpretation": "Sound levels must not exceed specified limits at idle and other speeds to ensure compliance with noise regulations.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.5",
+                "cross_references": []
+              },
+              {
+                "text": "Noise levels may be monitored at any time. The Noise Test may be repeated at any time.",
+                "title": "Noise Level Retesting",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle undergoes a noise retest after modifications to the exhaust system."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Retesting is conducted under the same conditions as the initial test."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, at any time.",
+                      "q": "Can noise levels be retested?"
+                    }
+                  ],
+                  "interpretation": "Noise levels can be retested at any time to ensure ongoing compliance with regulations.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.6",
+                "cross_references": []
+              },
+              {
+                "text": "The function of one or more of the Primary Master Switch, Cockpit Main Switch, and/or BOTS will be verified during the Noise Test.",
+                "title": "Switch Function",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle's master switch is tested to ensure it functions correctly during the noise test."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Switches are accessible and operable during the test."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Primary Master Switch, Cockpit Main Switch, and/or BOTS.",
+                      "q": "What switches are tested during the noise test?"
+                    }
+                  ],
+                  "interpretation": "Switch functions are verified during the noise test to ensure they operate correctly and safely.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.10.7",
+                "cross_references": [
+                  {
+                    "rule_id": "IC.9.3"
+                  },
+                  {
+                    "rule_id": "IC.9.4"
+                  },
+                  {
+                    "rule_id": "T.3.3"
+                  }
+                ]
+              },
+              {
+                "text": "Noise Tests must be passed before a vehicle may attempt any further inspections.",
+                "title": "Noise Test Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes the noise test and proceeds to the brake test."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle meets all noise test criteria."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The noise test.",
+                      "q": "What must be completed before further inspections?"
+                    }
+                  ],
+                  "interpretation": "Passing the noise test is mandatory before proceeding to other inspections, ensuring the vehicle meets sound regulations.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "IN.10.8",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "IN.10"
+          },
+          {
+            "text": "The rain test ensures the vehicle's electrical systems are protected against water ingress.",
+            "title": "Rain Test (EV Only)",
+            "children": [
+              {
+                "text": "Tractive System must be Active. The vehicle must not be in Ready to Drive mode. Any driven wheels must not touch the ground.",
+                "title": "Rain Test Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An electric vehicle undergoes a rain test with its tractive system active and wheels elevated."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle is properly prepared for the test."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Tractive system active, not in drive mode, wheels off the ground.",
+                      "q": "What are the requirements for the rain test?"
+                    }
+                  ],
+                  "interpretation": "The rain test checks the vehicle's electrical system protection while ensuring it is not in drive mode and wheels are off the ground.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.11.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7"
+                  }
+                ]
+              },
+              {
+                "text": "A driver must not be seated in the vehicle. The water spray will be rain-like, not a direct high-pressure water jet. Spray water at the vehicle from any possible direction for 120 seconds. Stop the water spray. Observe the vehicle for 120 seconds.",
+                "title": "Rain Test Conduct",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle is sprayed with water to check for leaks in the electrical system."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The water spray simulates realistic rain conditions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "By spraying water at the vehicle for 120 seconds and observing for another 120 seconds.",
+                      "q": "How is the rain test conducted?"
+                    }
+                  ],
+                  "interpretation": "The rain test involves spraying the vehicle with water to simulate rain, ensuring no water ingress into critical systems.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.11.2",
+                "cross_references": []
+              },
+              {
+                "text": "The test is passed if the Insulation Monitoring Device does not react during the entire 240 seconds duration.",
+                "title": "Rain Test Completion",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle passes the rain test with no alerts from the insulation monitoring device."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The monitoring device is functioning correctly."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No reaction from the insulation monitoring device.",
+                      "q": "What indicates a pass in the rain test?"
+                    }
+                  ],
+                  "interpretation": "The rain test is passed if the insulation monitoring device shows no reaction, indicating no water ingress.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.11.3",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.6"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "IN.11"
+          },
+          {
+            "text": "The brake test ensures the vehicle's braking system can lock all four wheels during a stop.",
+            "title": "Brake Test",
+            "children": [
+              {
+                "text": "The brake system will be dynamically tested and must demonstrate the capability of locking all four wheels when stopping the vehicle in a straight line at the end of an acceleration run specified by the brake inspectors.",
+                "title": "Objective",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle accelerates and then brakes to lock all wheels, passing the brake test."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The test is conducted on a suitable surface."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To demonstrate the capability of locking all four wheels during a stop.",
+                      "q": "What is the objective of the brake test?"
+                    }
+                  ],
+                  "interpretation": "The brake test checks if the vehicle can lock all wheels during a stop, ensuring effective braking performance.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.12.1",
+                "cross_references": []
+              },
+              {
+                "text": "Brake Test procedure: Accelerate to speed (typically getting into 2nd gear) until reaching the designated area. Apply the brakes with force sufficient to demonstrate full lockup of all four wheels. The Brake Test passes if all four wheels lock up and the engine stays running during the complete test.",
+                "title": "Brake Test Conduct (IC Only)",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle accelerates to 2nd gear and brakes to lock all wheels, with the engine running."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle is capable of reaching the required speed."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "All four wheels must lock up, and the engine must stay running.",
+                      "q": "What must happen for the brake test to pass?"
+                    }
+                  ],
+                  "interpretation": "The brake test involves accelerating and then braking to lock all wheels, ensuring the engine remains running throughout.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "IN.12.2",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "IN.12"
+          },
+          {
+            "text": "- IN.12.3.1 Brake Test procedure:\n\na. Accelerate to speed until reaching the designated area\n\nb. Switch off the Tractive System\n\nc. Apply the brakes with force sufficient to demonstrate full lockup of all four wheels\n\n- IN.12.3.2 The Brake Test passes if all four wheels lock while the Tractive System is shut down\n\n- IN.12.3.3 The Tractive System Active Light may switch a short time after the vehicle has come to a complete stop as the reduction of the system voltage is not immediate. See EV.7.2.2.c",
+            "title": "Brake Test Conduct (EV Only)",
+            "children": [],
+            "rule_number": "IN.12.3"
+          },
+          {
+            "text": "- IN.13.1 Inspection Approval\n\n- IN.13.1.1 When all parts of Technical Inspection are complete as shown on the Technical Inspection sheet, the vehicle receives Inspection Approval\n\n- IN.13.1.2 The completed Inspection Sticker denotes the Inspection Approval\n\n- IN.13.1.3 The Inspection Approval is contingent on the vehicle remaining in the required condition throughout the competition.\n\n- IN.13.1.4 The Organizer, Chief Technical Inspector, or a designee may void Inspection Approval at any time for any reason\n\n- IN.13.2 Inspection Sticker\n\n- IN.13.2.1 Inspection Sticker(s) are issued following the completion of all or part of Technical Inspection\n\n- IN.13.2.2 Inspection Sticker(s) must show in the location given in VE.1.4\n\n- IN.13.3 Inspection Validity\n\n- IN.13.3.1 Inspection Stickers may be removed from vehicles that are not in compliance with the Rules or are required to be Reinspected.\n\n- IN.13.3.2 Inspection Approval is valid only for the duration of the specific Formula SAE competition during which the inspection is conducted.",
+            "title": "INSPECTION APPROVAL",
+            "children": [],
+            "rule_number": "IN.13"
+          },
+          {
+            "text": "- IN.14.1 Prior to Inspection Approval\n\nOnce the vehicle has been presented for judging in the Cost or Design Events, or submitted for Technical Inspection, and until the vehicle has the full Inspection Approval, the only modifications permitted to the vehicle are those directed by the Inspector(s) and noted on the Inspection Form.\n\n- IN.14.2 After Inspection Approval\n\nIN.14.2.1 The vehicle must maintain all required specifications (including but not limited to ride height, suspension travel, braking capacity (pad material/composition), sound level and wing location) throughout the competition.\n\nIN.14.2.2 Changes to fit the vehicle to different drivers are allowed. Permitted changes are:\n\n• Adjustment of the driver restraint system, Head Restraint, seat and pedal assembly\n\n• Substitution of the Head Restraint or seat insert\n\n• Adjustment of mirrors\n\nIN.14.2.3 Once the vehicle receives Inspection Approval, the ONLY modifications permitted to the vehicle are the following:\n\n• Adjustment of belts, chains and clutches\n\n• Adjustment of brake bias\n\n• Adjustment to engine / powertrain operating parameters, including fuel mixture and ignition timing, and any software calibration changes\n\n• Adjustment of the suspension\n\n• Changing springs, sway bars and shims in the suspension\n\n• Adjustment of Tire Pressure, subject to V.4.3.4\n\n• Adjustment of wing or wing element(s) angle, but not the location T.7.1\n\n• Replenishment of fluids\n\n• Replacement of worn tires or brake pads. Replacement tires and brake pads must be identical in material/composition/size to those presented and approved at Technical Inspection.\n\n• Changing of wheels and tires for weather conditions D.6\n\n• Recharging Low Voltage batteries\n\n• Recharging High Voltage Accumulators\n\nIN.14.3 Repairs or Changes After Inspection Approval\n\nThe Inspection Approval may be voided for any reason including, but not limited to:\n\na. Damage to the vehicle IN.13.1.3\n\nb. Changes beyond those allowed per IN.14.2 above",
+            "title": "MODIFICATIONS AND REPAIRS",
+            "children": [],
+            "rule_number": "IN.14"
+          },
+          {
+            "text": "IN.15.1 Requirement\n\n- IN.15.1.1 Any vehicle may be Reinspected at any time for any reason\n\n- IN.15.1.2 Reinspection must be completed to restore Inspection Approval, if voided\n\nIN.15.2 Conduct\n\n- IN.15.2.1 The Technical Inspection process may be repeated in entirety or in part\n\nIN.15.2.2 Specific areas or items to be inspected are at the discretion of the Chief Technical Inspector\n\nIN.15.3 Result\n\n- IN.15.3.1 With Voided Inspection Approval\n\n- Successful completion of Reinspection will restore Inspection Approval IN.13.1\n\n- IN.15.3.2 During Dynamic Events\n\na. Issues found during Reinspection will void Inspection Approval\n\nb. Penalties may be applied to the Dynamic Events the vehicle has competed in\n\n- Applied penalties may include additional time added to event(s), loss of one or more fastest runs, up to DQ, subject to official discretion.",
+            "title": "REINSPECTION",
+            "children": [],
+            "rule_number": "IN.15"
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/7456c6fd-c488-4004-a4f9-8cd9b3725f9a"
+  }

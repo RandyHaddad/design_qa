@@ -1,0 +1,2838 @@
+{
+    "usage": {
+      "credits": 20,
+      "num_pages": 20,
+      "num_fields": 1020
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "",
+            "title": "DEFINITIONS",
+            "children": [
+              {
+                "text": "Every part electrically connected to the Motor(s) and/or Accumulator(s)",
+                "title": "Tractive System – TS",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A motor connected to the battery pack is part of the Tractive System."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The definition of the Tractive System is limited to electrical connections."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The Tractive System includes every part electrically connected to the motors and/or accumulators.",
+                      "q": "What is included in the Tractive System?"
+                    },
+                    {
+                      "a": "The Tractive System is crucial as it forms the main power system of the vehicle, enabling it to move.",
+                      "q": "Why is the Tractive System important?"
+                    }
+                  ],
+                  "interpretation": "The Tractive System includes all components that are electrically connected to the motors and accumulators, forming the main power system of the vehicle.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "EV.1.1",
+                "cross_references": []
+              },
+              {
+                "text": "Every electrical part that is not part of the Tractive System",
+                "title": "Grounded Low Voltage - GLV",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The vehicle's lighting system is part of the GLV."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "GLV components operate at lower voltages for safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "GLV stands for Grounded Low Voltage.",
+                      "q": "What does GLV stand for?"
+                    },
+                    {
+                      "a": "GLV includes all electrical parts not part of the Tractive System, usually operating at lower voltages.",
+                      "q": "What is the difference between GLV and the Tractive System?"
+                    }
+                  ],
+                  "interpretation": "Grounded Low Voltage (GLV) refers to all electrical components that are not part of the Tractive System, typically operating at lower voltages for safety.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "EV.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "All the battery cells or super capacitors that store the electrical energy to be used by the Tractive System",
+                "title": "Accumulator",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A lithium-ion battery pack used to power the vehicle's motors is an Accumulator."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The Accumulator is solely for storing energy for the Tractive System."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The Accumulator stores electrical energy to be used by the Tractive System.",
+                      "q": "What is the role of the Accumulator?"
+                    },
+                    {
+                      "a": "The Accumulator consists of battery cells or super capacitors.",
+                      "q": "What components make up the Accumulator?"
+                    }
+                  ],
+                  "interpretation": "The Accumulator is the storage system for electrical energy, consisting of battery cells or super capacitors, which powers the Tractive System.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "EV.1.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "EV.1"
+          },
+          {
+            "text": "",
+            "title": "DOCUMENTATION",
+            "children": [
+              {
+                "text": "",
+                "title": "Electrical System Form - ESF",
+                "children": [
+                  {
+                    "text": "Each team must submit an Electrical System Form (ESF) with a clearly structured documentation of the entire vehicle electrical system (including control and Tractive System). Submission and approval of the ESF does not mean that the vehicle will automatically pass Electrical Technical Inspection with the described items / parts.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits an ESF detailing their vehicle's electrical layout, including wiring diagrams and component specifications."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The ESF must include all electrical components and systems."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The ESF documents the entire vehicle's electrical system, including control and Tractive System.",
+                          "q": "What is the purpose of the ESF?"
+                        },
+                        {
+                          "a": "No, approval of the ESF does not guarantee passing the technical inspection.",
+                          "q": "Does approval of the ESF ensure passing the technical inspection?"
+                        }
+                      ],
+                      "interpretation": "Teams are required to submit a detailed Electrical System Form (ESF) that documents the entire vehicle's electrical system. Approval of this form does not guarantee passing the technical inspection.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "EV.2.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The ESF may provide guidance or more details than the Formula SAE Rules.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team includes extra safety measures in their ESF that are not explicitly required by the rules."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams may add extra details to enhance clarity and safety."
+                          }
+                        ],
+                        "confidence_score": 0.85,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, the ESF can provide additional guidance or details.",
+                          "q": "Can the ESF include more details than the rules specify?"
+                        }
+                      ],
+                      "interpretation": "The Electrical System Form (ESF) can include additional guidance or details beyond what is specified in the Formula SAE Rules.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "EV.2.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Use the format provided and submit the ESF as given in section DR - Document Requirements",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team follows the template provided in the Document Requirements to complete their ESF."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The format provided is mandatory for submission."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The format provided in the Document Requirements section should be used.",
+                          "q": "What format should be used for the ESF?"
+                        }
+                      ],
+                      "interpretation": "Teams must use the specified format for the ESF and submit it according to the Document Requirements section.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "EV.2.1.3",
+                    "cross_references": [
+                      {
+                        "rule_id": "DR"
+                      }
+                    ]
+                  }
+                ],
+                "rule_number": "EV.2.1"
+              },
+              {
+                "text": "Penalties for the ESF are imposed as given in section DR - Document Requirements.",
+                "title": "Submission Penalties",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team submits their ESF late and incurs penalties as described in the Document Requirements."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Penalties are strictly enforced as per the Document Requirements."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Penalties are detailed in the Document Requirements section.",
+                      "q": "Where can I find the penalties for ESF submission?"
+                    }
+                  ],
+                  "interpretation": "Penalties related to the submission of the ESF are outlined in the Document Requirements section.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "EV.2.2",
+                "cross_references": [
+                  {
+                    "rule_id": "DR"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "EV.2"
+          },
+          {
+            "text": "",
+            "title": "ELECTRICAL LIMITATIONS",
+            "children": [
+              {
+                "text": "",
+                "title": "Operation",
+                "children": [
+                  {
+                    "text": "Supplying power to the motor to drive the vehicle in reverse is prohibited",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team designs their vehicle to only move forward under power, complying with the rule."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Reverse driving under power is considered unsafe or unnecessary."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, supplying power to drive the vehicle in reverse is prohibited.",
+                          "q": "Can the vehicle be powered to drive in reverse?"
+                        }
+                      ],
+                      "interpretation": "Vehicles are not allowed to use power to drive in reverse.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Drive by wire control of wheel torque is permitted",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle uses electronic controls to manage wheel torque instead of mechanical linkages."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Drive-by-wire systems are reliable and safe for use in competition."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, drive-by-wire control of wheel torque is permitted.",
+                          "q": "Is drive-by-wire technology allowed?"
+                        }
+                      ],
+                      "interpretation": "Vehicles are allowed to use electronic systems to control wheel torque, known as drive-by-wire technology.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Any algorithm or electronic control unit that can adjust the requested wheel torque may only decrease the total driver requested torque and must not increase it",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A control unit reduces torque to prevent wheel spin, but cannot increase it beyond the driver's input."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Increasing torque beyond driver input could lead to loss of control."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, they can only decrease the requested torque.",
+                          "q": "Can control systems increase the driver-requested torque?"
+                        }
+                      ],
+                      "interpretation": "Control systems that adjust wheel torque can only reduce the torque requested by the driver, not increase it, ensuring safety and control.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.1.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "EV.3.1"
+              },
+              {
+                "text": "",
+                "title": "Energy Meter",
+                "children": [
+                  {
+                    "text": "All Electric Vehicles must run with the Energy Meter provided by the organizer Refer to the FSAEOnline Website AD.2.2 for detail information on the Energy Meter",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team installs the organizer-provided Energy Meter to comply with the rules."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The Energy Meter is essential for monitoring power usage."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, all electric vehicles must use the provided Energy Meter.",
+                          "q": "Is the use of an Energy Meter mandatory?"
+                        }
+                      ],
+                      "interpretation": "All electric vehicles are required to use the Energy Meter provided by the event organizers, with further details available online.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "EV.3.2.1",
+                    "cross_references": [
+                      {
+                        "rule_id": "AD.2.2"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "The Energy Meter must be installed in an easily accessible location",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team places the Energy Meter on the dashboard for easy access."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Accessibility is required for quick checks and maintenance."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "It must be installed in an easily accessible location.",
+                          "q": "Where should the Energy Meter be installed?"
+                        }
+                      ],
+                      "interpretation": "The Energy Meter should be placed where it can be easily accessed for inspection and maintenance.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "EV.3.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "All Tractive System power must flow through the Energy Meter",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team routes all power cables through the Energy Meter to comply with the rule."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Accurate energy monitoring is crucial for compliance."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, it is required for accurate energy monitoring.",
+                          "q": "Does all Tractive System power need to flow through the Energy Meter?"
+                        }
+                      ],
+                      "interpretation": "The Energy Meter must measure all power used by the Tractive System, ensuring accurate monitoring of energy consumption.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "EV.3.2.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Power and Voltage limits will be checked by the Energy Meter data Energy is calculated as the time integrated value of the measured voltage multiplied by the measured current logged by the Energy Meter.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "The Energy Meter records voltage and current to ensure the vehicle stays within power limits."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The Energy Meter provides accurate and reliable data."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Energy is calculated as the integral of voltage and current over time.",
+                          "q": "How is energy calculated by the Energy Meter?"
+                        }
+                      ],
+                      "interpretation": "The Energy Meter logs power and voltage data to ensure compliance with limits, calculating energy as the integral of voltage and current over time.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.2.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "EV.3.2"
+              },
+              {
+                "text": "",
+                "title": "Power and Voltage",
+                "children": [
+                  {
+                    "text": "The maximum power measured by the Energy Meter must not exceed 80 kW",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team tunes their motor controller to ensure power does not exceed 80 kW."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Exceeding 80 kW could pose safety risks."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The maximum power limit is 80 kW.",
+                          "q": "What is the maximum power limit for electric vehicles?"
+                        }
+                      ],
+                      "interpretation": "The vehicle's power output, as measured by the Energy Meter, must not exceed 80 kW to ensure safety and compliance.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The maximum permitted voltage that may occur between any two points must not exceed 600 V DC",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team designs their battery system to operate below 600 V DC."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Voltages above 600 V DC are considered unsafe."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The maximum voltage limit is 600 V DC.",
+                          "q": "What is the maximum voltage limit for the vehicle's electrical system?"
+                        }
+                      ],
+                      "interpretation": "The voltage between any two points in the vehicle's electrical system must not exceed 600 V DC to ensure safety.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The powertrain must not regenerate energy when vehicle speed is between 0 and 5 km/hr",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team disables regenerative braking at low speeds to comply with the rule."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Regeneration at low speeds may cause control issues."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, regeneration is not allowed between 0 and 5 km/hr.",
+                          "q": "Can the powertrain regenerate energy at low speeds?"
+                        }
+                      ],
+                      "interpretation": "The vehicle's powertrain should not regenerate energy when the speed is between 0 and 5 km/hr, likely to prevent inefficiencies or safety issues.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.3.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "EV.3.3"
+              },
+              {
+                "text": "",
+                "title": "Violations",
+                "children": [
+                  {
+                    "text": "A Violation occurs when one or two of these exist: a. Use of more than the specified maximum power EV.3.3.1 b. Exceed the maximum voltage EV.3.3.2 - for one or both conditions: • Continuously for 100 ms or more • After a moving average over 500 ms is applied",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle's power spikes above 80 kW for 150 ms, resulting in a violation."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Short-term spikes can be dangerous and are thus regulated."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Exceeding limits for 100 ms or more, or after a 500 ms moving average.",
+                          "q": "What constitutes a violation of power or voltage limits?"
+                        }
+                      ],
+                      "interpretation": "A violation is recorded if the vehicle exceeds power or voltage limits for 100 ms or more, or after applying a 500 ms moving average.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.4.1",
+                    "cross_references": [
+                      {
+                        "rule_id": "EV.3.3.1"
+                      },
+                      {
+                        "rule_id": "EV.3.3.2"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Missing Energy Meter data due to the team’s fault, tampering, or attempting to tamper with the Energy Meter will be treated as a Violation.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team accidentally disconnects the Energy Meter, resulting in missing data and a violation."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Data integrity is crucial for fair competition."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "It is treated as a violation if due to team fault or tampering.",
+                          "q": "What happens if Energy Meter data is missing?"
+                        }
+                      ],
+                      "interpretation": "If Energy Meter data is missing due to team error or tampering, it is considered a violation, emphasizing the importance of data integrity.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.4.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Tampering, or attempting to tamper with the Energy Meter or its data may result in Disqualification (DQ)",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team is disqualified for altering Energy Meter readings to hide a rule violation."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Tampering undermines the fairness and safety of the competition."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Tampering can result in disqualification.",
+                          "q": "What are the consequences of tampering with the Energy Meter?"
+                        }
+                      ],
+                      "interpretation": "Tampering with the Energy Meter or its data can lead to disqualification, highlighting the seriousness of maintaining data integrity.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.4.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "EV.3.4"
+              },
+              {
+                "text": "",
+                "title": "Penalties",
+                "children": [
+                  {
+                    "text": "Violations during the Acceleration, Skidpad, Autocross Events: a. Each run with one or more Violations will Disqualify (DQ) the best run of the team b. Multiple runs with Violations will DQ multiple runs, ex two runs with Violations DQ the two best runs",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team has two violations during the Skidpad event, disqualifying their two best runs."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Disqualification serves as a deterrent against rule violations."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The best run is disqualified, and multiple violations lead to multiple disqualifications.",
+                          "q": "What happens if a violation occurs during an event?"
+                        }
+                      ],
+                      "interpretation": "If violations occur during specific events, the best run is disqualified. Multiple violations lead to multiple disqualifications.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.5.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Violations during the Endurance event: • Each Violation: 60 second penalty D.14.2.1",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team receives a 60-second penalty for a power violation during the Endurance event."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Time penalties are effective in maintaining fair competition."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Each violation incurs a 60-second penalty.",
+                          "q": "What is the penalty for a violation during the Endurance event?"
+                        }
+                      ],
+                      "interpretation": "Each violation during the Endurance event results in a 60-second penalty, affecting the team's overall performance.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "EV.3.5.2",
+                    "cross_references": [
+                      {
+                        "rule_id": "D.14.2.1"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Repeated Violations may void Inspection Approval or receive additional penalties up to and including Disqualification, subject to official discretion.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team with multiple violations faces disqualification after failing to comply with rules repeatedly."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Repeated non-compliance indicates a disregard for rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They may void inspection approval or lead to disqualification.",
+                          "q": "What are the consequences of repeated violations?"
+                        }
+                      ],
+                      "interpretation": "Repeated violations can lead to voiding of inspection approval or further penalties, including disqualification, at the discretion of officials.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.3.5.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The respective data of each run in which a team has a Violation and the resulting decision may be made public.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team's violation data is published to ensure transparency in rule enforcement."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Public disclosure deters rule violations."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, data and decisions regarding violations may be disclosed.",
+                          "q": "Will violation data be made public?"
+                        }
+                      ],
+                      "interpretation": "Data from runs with violations and the resulting decisions may be publicly disclosed, promoting transparency and accountability.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "EV.3.5.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "EV.3.5"
+              }
+            ],
+            "rule_number": "EV.3"
+          },
+          {
+            "text": "",
+            "title": "COMPONENTS",
+            "children": [
+              {
+                "text": "",
+                "title": "Motors",
+                "children": [
+                  {
+                    "text": "Only electrical motors are allowed. The number of motors is not limited.",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team uses four electric motors, one for each wheel, to optimize performance."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Electric motors are chosen for their efficiency and compatibility with the Tractive System."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Only electrical motors are allowed, with no limit on the number.",
+                          "q": "Are there any restrictions on the type of motors used?"
+                        }
+                      ],
+                      "interpretation": "Teams can use any number of electrical motors, but no other types of motors are permitted.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "EV.4.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Motors must meet T.5.3",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team selects motors that meet the specifications in T.5.3 to ensure compliance."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Compliance with T.5.3 ensures safety and performance standards."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Motors must comply with rule T.5.3.",
+                          "q": "What requirements must motors meet?"
+                        }
+                      ],
+                      "interpretation": "Motors used in the vehicle must comply with the specifications outlined in rule T.5.3.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "EV.4.1.2",
+                    "cross_references": [
+                      {
+                        "rule_id": "T.5.3"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "If used, Outboard Wheel Motors, where the motor, attendant cables and wiring do not meet F.11.1.3, must: a. Include an Interlock EV.7.8 - This Interlock(s) must Open the Shutdown Circuit EV.7.2.2 before failure of the Tractive System wiring when the wiring is damaged or the Wheel/Motor assembly is damaged or knocked off the vehicle. b. Reduce the length of the portions of wiring and other connections that do not meet F.11.1.3 to the extent possible",
+                    "title": "",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team installs an interlock system on their outboard wheel motors to ensure safety compliance."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Interlocks prevent unsafe conditions in case of damage."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They must have an interlock to open the shutdown circuit if damaged, and minimize non-compliant wiring lengths.",
+                          "q": "What safety measures are required for Outboard Wheel Motors?"
+                        }
+                      ],
+                      "interpretation": "Outboard Wheel Motors must have an interlock to open the shutdown circuit if wiring is damaged, and wiring lengths not meeting F.11.1.3 should be minimized.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "EV.4.1.3",
+                    "cross_references": [
+                      {
+                        "rule_id": "F.11.1.3"
+                      },
+                      {
+                        "rule_id": "EV.7.8"
+                      },
+                      {
+                        "rule_id": "EV.7.2.2"
+                      }
+                    ]
+                  }
+                ],
+                "rule_number": "EV.4.1"
+              }
+            ],
+            "rule_number": "EV.4"
+          },
+          {
+            "text": "The Tractive System Motor(s) must be connected to the Accumulator through a Motor Controller. No direct connections between Motor(s) and Accumulator.",
+            "title": "Motor Controller",
+            "children": [],
+            "rule_number": "EV.4.2"
+          },
+          {
+            "text": "",
+            "title": "Accumulator Container",
+            "children": [
+              {
+                "text": "Accumulator Containers must meet F.10",
+                "title": "Accumulator Containers must meet F.10",
+                "children": [],
+                "rule_number": "EV.4.3.1"
+              },
+              {
+                "text": "The Accumulator Container(s) must be removable from the vehicle while still remaining rules compliant",
+                "title": "Removability of Accumulator Container",
+                "children": [],
+                "rule_number": "EV.4.3.2"
+              },
+              {
+                "text": "The Accumulator Container(s) must be completely closed at all times (when mounted to the vehicle and when removed from the vehicle) without the need to install extra protective covers",
+                "title": "Closure of Accumulator Container",
+                "children": [],
+                "rule_number": "EV.4.3.3"
+              },
+              {
+                "text": "The Accumulator Container(s) may contain Holes or Openings. Only the wiring harness, ventilation, cooling and fasteners may pass through holes in the Accumulator Container(s). Holes and Openings in the Accumulator Container must meet F.10.4. External holes must meet EV.6.1",
+                "title": "Holes or Openings in Accumulator Container",
+                "children": [],
+                "rule_number": "EV.4.3.4"
+              },
+              {
+                "text": "Any Accumulators that may vent an explosive gas must have a ventilation system or pressure relief valve to release the vented gas",
+                "title": "Ventilation for Explosive Gas",
+                "children": [],
+                "rule_number": "EV.4.3.5"
+              },
+              {
+                "text": "Completely sealed Accumulator Containers must have a pressure relief valve",
+                "title": "Pressure Relief for Sealed Containers",
+                "children": [],
+                "rule_number": "EV.4.3.6"
+              },
+              {
+                "text": "Pressure relief valves must not have line of sight to the driver, with the Firewall installed or removed",
+                "title": "Pressure Relief Valve Positioning",
+                "children": [],
+                "rule_number": "EV.4.3.7"
+              },
+              {
+                "text": "Each Accumulator Container must be labelled with the School Name and Vehicle Number, Symbol specified in ISO 7010-W012 (triangle with black lightning bolt on yellow background) with triangle side length of 100 mm minimum, Text “Always Energized”, Text “High Voltage” if the voltage meets T.9.1.1",
+                "title": "Labelling of Accumulator Container",
+                "children": [],
+                "rule_number": "EV.4.3.8"
+              }
+            ],
+            "rule_number": "EV.4.3"
+          },
+          {
+            "text": "",
+            "title": "Grounded Low Voltage System",
+            "children": [
+              {
+                "text": "The GLV System must be a Low Voltage system that is Grounded to the Chassis and able to operate with Accumulator removed from the vehicle",
+                "title": "GLV System Requirements",
+                "children": [],
+                "rule_number": "EV.4.4.1"
+              },
+              {
+                "text": "The GLV System must include a Master Switch, see EV.7.9.1",
+                "title": "GLV System Master Switch",
+                "children": [],
+                "rule_number": "EV.4.4.2"
+              },
+              {
+                "text": "A GLV Measuring Point (GLVMP) must be installed which is connected to GLV System Ground, next to the TSMP, 4 mm shrouded banana jack, Color: Black, Marked “GND”",
+                "title": "GLV Measuring Point (GLVMP)",
+                "children": [],
+                "rule_number": "EV.4.4.3"
+              },
+              {
+                "text": "Low Voltage Batteries must meet T.9.2",
+                "title": "Low Voltage Batteries",
+                "children": [],
+                "rule_number": "EV.4.4.4"
+              }
+            ],
+            "rule_number": "EV.4.4"
+          },
+          {
+            "text": "Refer to T.4.2 for specific requirements of the APPS",
+            "title": "Accelerator Pedal Position Sensor - APPS",
+            "children": [],
+            "rule_number": "EV.4.5"
+          },
+          {
+            "text": "Refer to T.4.3 for specific requirements of the BSE",
+            "title": "Brake System Encoder - BSE",
+            "children": [],
+            "rule_number": "EV.4.6"
+          },
+          {
+            "text": "",
+            "title": "APPS / Brake Pedal Plausibility Check",
+            "children": [
+              {
+                "text": "Must monitor for the two conditions: The mechanical brakes are engaged EV.4.6, T.3.2.4; The APPS signals more than 25% Pedal Travel EV.4.5",
+                "title": "Monitoring Conditions",
+                "children": [],
+                "rule_number": "EV.4.7.1"
+              },
+              {
+                "text": "If the two conditions in EV.4.7.1 occur at the same time: Power to the Motor(s) must be immediately and completely shut down. The Motor shut down must stay active until the APPS signals less than 5% Pedal Travel, with or without brake operation. The team must be able to demonstrate these actions at Technical Inspection",
+                "title": "Response to Conditions",
+                "children": [],
+                "rule_number": "EV.4.7.2"
+              }
+            ],
+            "rule_number": "EV.4.7"
+          },
+          {
+            "text": "All parts belonging to the Tractive System must meet F.10.5.8",
+            "title": "Tractive System Part Positioning",
+            "children": [],
+            "rule_number": "EV.4.8"
+          },
+          {
+            "text": "",
+            "title": "Housings and Enclosures",
+            "children": [
+              {
+                "text": "Every housing or enclosure containing parts of the Tractive System other than Motor housings, must be labelled with the Symbol specified in ISO 7010-W012 (triangle with black lightning bolt on yellow background), Text “High Voltage” if the voltage meets T.9.1.1",
+                "title": "Labelling of Housings",
+                "children": [],
+                "rule_number": "EV.4.9.1"
+              },
+              {
+                "text": "If the material of the housing containing parts of the Tractive System is electrically conductive, it must have a low resistance connection to GLV System Ground, see EV.6.7",
+                "title": "Conductive Material Housing",
+                "children": [],
+                "rule_number": "EV.4.9.2"
+              }
+            ],
+            "rule_number": "EV.4.9"
+          },
+          {
+            "text": "",
+            "title": "Accumulator Hand Cart",
+            "children": [
+              {
+                "text": "Teams must have a Hand Cart to transport their Accumulator Container(s)",
+                "title": "Hand Cart Requirement",
+                "children": [],
+                "rule_number": "EV.4.10.1"
+              },
+              {
+                "text": "The Hand Cart must be used when the Accumulator Container(s) are transported on the competition site EV.11.4.2 EV.11.5.1",
+                "title": "Hand Cart Usage",
+                "children": [],
+                "rule_number": "EV.4.10.2"
+              },
+              {
+                "text": "The Hand Cart must be able to carry the load of the Accumulator Container(s) without tipping over, contain a minimum of two wheels, have a brake that must be released only using a dead man type switch (where the brake is always on except when released by pushing and holding a handle) or by manually lifting part of the cart off the ground, able to stop the Hand Cart with a fully loaded Accumulator Container",
+                "title": "Hand Cart Specifications",
+                "children": [],
+                "rule_number": "EV.4.10.3"
+              },
+              {
+                "text": "Accumulator Container(s) must be securely attached to the Hand Cart",
+                "title": "Secure Attachment to Hand Cart",
+                "children": [],
+                "rule_number": "EV.4.10.4"
+              }
+            ],
+            "rule_number": "EV.4.10"
+          },
+          {
+            "text": "",
+            "title": "Accumulator",
+            "children": [
+              {
+                "text": "All cells or super capacitors which store the Tractive System energy are built into Accumulator Segments and must be enclosed in (an) Accumulator Container(s).",
+                "title": "Accumulator Segments",
+                "children": [],
+                "rule_number": "EV.5.1.1"
+              },
+              {
+                "text": "Each Accumulator Segment must contain: Maximum static voltage of less than 120 V DC, Maximum energy of 6 MJ. The contained energy of a stack is calculated by multiplying the maximum stack voltage with the nominal capacity of the used cell(s).",
+                "title": "Accumulator Segment Specifications",
+                "children": [],
+                "rule_number": "EV.5.1.2"
+              },
+              {
+                "text": "No further energy storage except for reasonably sized intermediate circuit capacitors are allowed after the Energy Meter EV.3.1",
+                "title": "Energy Storage Restrictions",
+                "children": [
+                  {
+                    "text": "This diagram shows an electrical circuit with two accumulator containers on the left side, each containing battery symbols with positive and negative terminals and capacitor symbols. The accumulators are connected by electrical lines to an energy meter on the right side, which then connects to the tractive system. The energy meter is represented as a rectangular box with dashed lines on the bottom, and all components are connected by solid black lines representing electrical connections.",
+                    "title": "Figure Description",
+                    "figures": [
+                      {
+                        "figure_url": "fig-EV.5.1.3",
+                        "figure_description": "Diagram of electrical circuit with accumulator containers and energy meter."
+                      }
+                    ],
+                    "rule_number": "EV.5.1.3.1"
+                  }
+                ],
+                "rule_number": "EV.5.1.3"
+              },
+              {
+                "text": "All Accumulator Segments and/or Accumulator Containers (including spares and replacement parts) must be identical to the design documented in the ESF and SES",
+                "title": "Design Consistency",
+                "children": [],
+                "rule_number": "EV.5.1.4"
+              }
+            ],
+            "rule_number": "EV.5.1"
+          },
+          {
+            "text": "",
+            "title": "Electrical Configuration",
+            "children": [
+              {
+                "text": "All Tractive System components must be rated for the maximum Tractive System voltage",
+                "title": "Component Rating",
+                "children": [],
+                "rule_number": "EV.5.2.1"
+              },
+              {
+                "text": "If the Accumulator Container is made from an electrically conductive material: The poles of the Accumulator Segment(s) and/or cells must be isolated from the inner wall of the Accumulator Container with an insulating material that is rated for the maximum Tractive System voltage. All conductive surfaces on the outside of the Accumulator Container must have a low resistance connection to the GLV System Ground, see EV.6.7. Any conductive penetrations, such as mounting hardware, must be protected against puncturing the insulating barrier.",
+                "title": "Conductive Material Accumulator Container",
+                "children": [],
+                "rule_number": "EV.5.2.2"
+              },
+              {
+                "text": "Each Accumulator Segment must be electrically insulated with suitable Nonflammable Material (F.1.18) (not air) for the two: Between the segments in the container, On top of the segment. The intent is to prevent arc flashes caused by inter segment contact or by parts/tools accidentally falling into the container during maintenance for example.",
+                "title": "Insulation of Accumulator Segments",
+                "children": [],
+                "rule_number": "EV.5.2.3"
+              },
+              {
+                "text": "Soldering electrical connections in the high current path is prohibited. Soldering wires to cells for the voltage monitoring input of the AMS is allowed, these wires are not part of the high current path.",
+                "title": "Prohibition of Soldering in High Current Path",
+                "children": [],
+                "rule_number": "EV.5.2.4"
+              },
+              {
+                "text": "Every wire used in an Accumulator Container, whether it is part of the GLV or Tractive System, must be rated to the maximum Tractive System voltage.",
+                "title": "Wire Rating",
+                "children": [],
+                "rule_number": "EV.5.2.5"
+              }
+            ],
+            "rule_number": "EV.5.2"
+          },
+          {
+            "text": "Maintenance Plugs must allow electrical separation of the Accumulator Segments to meet specific requirements.",
+            "title": "Maintenance Plugs",
+            "children": [
+              {
+                "text": "Maintenance Plugs must allow electrical separation of the Accumulator Segments to meet: a. The separated Segments meet voltage and energy limits of EV.5.1.2 b. The separation must affect both poles of the Segment",
+                "title": "Electrical Separation",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team designs a maintenance plug that separates both poles of the accumulator segment, ensuring compliance with voltage limits."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is focused on safety by ensuring electrical separation."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To allow electrical separation of the accumulator segments.",
+                      "q": "What is the purpose of maintenance plugs?"
+                    },
+                    {
+                      "a": "They must meet the voltage and energy limits of EV.5.1.2.",
+                      "q": "What must the separated segments meet?"
+                    }
+                  ],
+                  "interpretation": "Maintenance plugs are required to separate the accumulator segments electrically, ensuring that both poles are affected and that the segments meet specific voltage and energy limits.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.3.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.5.1.2"
+                  }
+                ]
+              },
+              {
+                "text": "Maintenance Plugs must: a. Require the physical removal or separation of a component. Contactors or switches are not acceptable Maintenance Plugs b. Have access after opening the Accumulator Container and not necessary to move or remove any other components c. Not be physically possible to connect in any configuration other than the design intended configuration d. Not require tools to install or remove e. Include a positive locking feature which prevents the plug from unintentionally becoming loose f. Be nonconductive on surfaces that do not provide any electrical connection",
+                "title": "Maintenance Plug Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A maintenance plug that can be removed without tools and locks securely in place."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule emphasizes safety and ease of maintenance."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Contactors or switches are not acceptable.",
+                      "q": "What is not acceptable as a maintenance plug?"
+                    },
+                    {
+                      "a": "A positive locking feature to prevent unintentional loosening.",
+                      "q": "What feature must maintenance plugs include?"
+                    }
+                  ],
+                  "interpretation": "Maintenance plugs must be designed to ensure safety and ease of use, requiring physical removal and having a positive locking feature to prevent accidental disconnection.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.3.2",
+                "cross_references": []
+              },
+              {
+                "text": "When the Accumulator Containers are opened or Segments are removed, the Accumulator Segments must be separated by using the Maintenance Plugs. See EV.11.4.1",
+                "title": "Use of Maintenance Plugs",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "During maintenance, a team uses maintenance plugs to safely separate accumulator segments."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is intended to ensure safety during maintenance."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "When the accumulator containers are opened or segments are removed.",
+                      "q": "When must maintenance plugs be used?"
+                    }
+                  ],
+                  "interpretation": "Maintenance plugs must be used to separate accumulator segments whenever the containers are opened or segments are removed, ensuring safety during maintenance.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.3.3",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.11.4.1"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "EV.5.3"
+          },
+          {
+            "text": "Every Accumulator Container must contain minimum one fuse and two or more Accumulator Isolation Relays (AIR).",
+            "title": "Accumulator Isolation Relays - AIR",
+            "children": [
+              {
+                "text": "Every Accumulator Container must contain minimum one fuse (EV.6.6) and two or more Accumulator Isolation Relays (AIR)",
+                "title": "Fuse and AIR Requirement",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An accumulator container is designed with two AIRs and a fuse to meet safety standards."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is focused on ensuring electrical safety."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "At least one fuse.",
+                      "q": "How many fuses must each accumulator container have?"
+                    },
+                    {
+                      "a": "Two or more AIRs.",
+                      "q": "What is the minimum number of AIRs required?"
+                    }
+                  ],
+                  "interpretation": "Each accumulator container must have at least one fuse and two or more accumulator isolation relays to ensure safety and proper electrical isolation.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.4.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.6.6"
+                  }
+                ]
+              },
+              {
+                "text": "The Accumulator Isolation Relays must: a. Be a Normally Open type b. Open both poles of the Accumulator",
+                "title": "AIR Specifications",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An AIR that opens both poles of the accumulator when activated."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures complete electrical isolation."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Normally Open type.",
+                      "q": "What type must AIRs be?"
+                    },
+                    {
+                      "a": "Open both poles of the accumulator.",
+                      "q": "What must AIRs do to the accumulator?"
+                    }
+                  ],
+                  "interpretation": "AIRs must be normally open and capable of opening both poles of the accumulator to ensure complete electrical isolation.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.4.2",
+                "cross_references": []
+              },
+              {
+                "text": "When the AIRs are open, High Voltage T.9.1.1 must not be external of the Accumulator Container",
+                "title": "High Voltage Containment",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Designing an accumulator container that contains high voltage when AIRs are open."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is focused on preventing high voltage exposure."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "It must not be external of the accumulator container.",
+                      "q": "What must happen to high voltage when AIRs are open?"
+                    }
+                  ],
+                  "interpretation": "When AIRs are open, high voltage must be contained within the accumulator container to prevent exposure.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.4.3",
+                "cross_references": [
+                  {
+                    "rule_id": "T.9.1.1"
+                  }
+                ]
+              },
+              {
+                "text": "The Accumulator Isolation Relays and any fuses must be separated from the rest of the Accumulator with an electrically insulated and Nonflammable Material (F.1.18).",
+                "title": "Material Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using nonflammable insulation to separate AIRs from the accumulator."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safety by preventing electrical and fire hazards."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Electrically insulated and nonflammable material.",
+                      "q": "What material must separate AIRs and fuses from the rest of the accumulator?"
+                    }
+                  ],
+                  "interpretation": "AIRs and fuses must be separated from the rest of the accumulator using electrically insulated and nonflammable materials to ensure safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.4.4",
+                "cross_references": [
+                  {
+                    "rule_id": "F.1.18"
+                  }
+                ]
+              },
+              {
+                "text": "A capacitor may be used to hold the AIRs closed for up to 250 ms after the Shutdown Circuit Opens EV.7.2.2",
+                "title": "Capacitor Use",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using a capacitor to delay the opening of AIRs for 250 ms during shutdown."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule allows for controlled shutdown of the system."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Up to 250 ms.",
+                      "q": "How long can a capacitor hold AIRs closed after the shutdown circuit opens?"
+                    }
+                  ],
+                  "interpretation": "A capacitor can be used to keep AIRs closed for a short duration after the shutdown circuit opens, allowing for controlled shutdown.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.4.5",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.2.2"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "EV.5.4"
+          },
+          {
+            "text": "A High Voltage Disconnect (HVD) must be included to quickly disconnect one or both poles of the Accumulator.",
+            "title": "High Voltage Disconnect - HVD",
+            "children": [
+              {
+                "text": "The High Voltage Disconnect (HVD) must be: a. A directly accessible element, fuse or connector b. More than 350 mm from the ground c. Easily visible when standing behind the vehicle d. Operable in 10 seconds or less by an untrained person e. Operable without removing any bodywork or obstruction or using tools f. Directly operated. Remote operation through a long handle, rope or wire is not acceptable. g. Clearly marked with \"HVD\"",
+                "title": "HVD Specifications",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An HVD that can be accessed and operated quickly in an emergency."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures rapid disconnection for safety."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "In 10 seconds or less by an untrained person.",
+                      "q": "How quickly must the HVD be operable?"
+                    },
+                    {
+                      "a": "\"HVD\"",
+                      "q": "What must the HVD be marked with?"
+                    }
+                  ],
+                  "interpretation": "The HVD must be easily accessible, operable quickly without tools, and clearly marked to ensure rapid disconnection in emergencies.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.5.1",
+                "cross_references": []
+              },
+              {
+                "text": "An Interlock EV.7.8 must Open the Shutdown Circuit EV.7.2.2 when the HVD is removed",
+                "title": "Interlock Requirement",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Designing an HVD that triggers an interlock to open the shutdown circuit when removed."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safe deactivation of the system."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "An interlock opens the shutdown circuit.",
+                      "q": "What happens when the HVD is removed?"
+                    }
+                  ],
+                  "interpretation": "Removing the HVD must trigger an interlock that opens the shutdown circuit, ensuring the system is safely deactivated.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.5.2",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.8"
+                  },
+                  {
+                    "rule_id": "EV.7.2.2"
+                  }
+                ]
+              },
+              {
+                "text": "A dummy connector or similar may be used to restore isolation to meet EV.6.1.2",
+                "title": "Dummy Connector Use",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using a dummy connector to maintain electrical isolation during maintenance."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures electrical isolation is maintained."
+                      }
+                    ],
+                    "confidence_score": 0.85,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A dummy connector or similar.",
+                      "q": "What can be used to restore isolation?"
+                    }
+                  ],
+                  "interpretation": "A dummy connector can be used to restore electrical isolation, ensuring compliance with safety standards.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.5.3",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.6.1.2"
+                  }
+                ]
+              }
+            ],
+            "rule_number": "EV.5.5"
+          },
+          {
+            "text": "The Accumulator must contain a Precharge Circuit and a Discharge Circuit to manage electrical flow safely.",
+            "title": "Precharge and Discharge Circuits",
+            "children": [
+              {
+                "text": "The Accumulator must contain a Precharge Circuit. The Precharge Circuit must: a. Be able to charge the Intermediate Circuit to minimum 90% of the Accumulator voltage before closing the second AIR b. Be supplied from the Shutdown Circuit EV.7.1 c. Not be fused",
+                "title": "Precharge Circuit Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A precharge circuit that charges the intermediate circuit to 90% before closing the second AIR."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safe electrical flow management."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "At least 90%.",
+                      "q": "What percentage of the accumulator voltage must the precharge circuit reach?"
+                    }
+                  ],
+                  "interpretation": "The precharge circuit must charge the intermediate circuit to at least 90% of the accumulator voltage before the second AIR closes, ensuring safe electrical flow.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.6.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.1"
+                  }
+                ]
+              },
+              {
+                "text": "The Intermediate Circuit must precharge before closing the second AIR. The end of precharge must be controlled by one of the following two options: a. Feedback by monitoring the voltage in the Intermediate Circuit b. A conservative time defined by the longer of: • Twice the time to charge to 90% • The time to charge to 90% plus 500ms",
+                "title": "Precharge Control Options",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using voltage feedback to control the end of the precharge process."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures controlled precharge for safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Voltage feedback or a conservative timing method.",
+                      "q": "What are the two options for controlling the end of precharge?"
+                    }
+                  ],
+                  "interpretation": "The precharge process must be controlled either by monitoring voltage feedback or by a conservative timing method to ensure safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.6.2",
+                "cross_references": []
+              },
+              {
+                "text": "The Tractive System must contain a Discharge Circuit. The Discharge Circuit must be: a. Wired in a way that it is always active when the Shutdown Circuit is open b. Able to discharge the Intermediate Circuit capacitors if the HVD has been opened c. Not be fused d. Designed to handle the maximum Tractive System voltage for minimum 15 seconds",
+                "title": "Discharge Circuit Requirements",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A discharge circuit that safely discharges capacitors when the shutdown circuit is open."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safe discharge of electrical components."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "When the shutdown circuit is open.",
+                      "q": "When must the discharge circuit be active?"
+                    }
+                  ],
+                  "interpretation": "The discharge circuit must be active when the shutdown circuit is open and capable of handling maximum voltage for at least 15 seconds, ensuring safe discharge of capacitors.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.6.3",
+                "cross_references": []
+              },
+              {
+                "text": "Positive Temperature Coefficient (PTC) devices must not be used to limit current for the Precharge Circuit or Discharge Circuit",
+                "title": "PTC Device Restriction",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Designing a precharge circuit without PTC devices for current limiting."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures reliability by restricting PTC devices."
+                      }
+                    ],
+                    "confidence_score": 0.85,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they must not be used.",
+                      "q": "Can PTC devices be used in precharge circuits?"
+                    }
+                  ],
+                  "interpretation": "PTC devices are not allowed for current limiting in precharge or discharge circuits to ensure reliability and safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.6.4",
+                "cross_references": []
+              },
+              {
+                "text": "The precharge relay must be a mechanical type relay",
+                "title": "Precharge Relay Type",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using a mechanical relay in the precharge circuit for reliability."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures reliability by specifying relay type."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A mechanical type relay.",
+                      "q": "What type of relay must be used for precharge?"
+                    }
+                  ],
+                  "interpretation": "The precharge relay must be mechanical to ensure reliable operation and safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.6.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "EV.5.6"
+          },
+          {
+            "text": "Each Accumulator Container must have a prominent indicator when High Voltage is present at the vehicle side of the AIRs.",
+            "title": "Voltage Indicator",
+            "children": [
+              {
+                "text": "The Voltage Indicator must always function, including when the Accumulator Container is disconnected or removed",
+                "title": "Indicator Functionality",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A voltage indicator that remains active when the accumulator is removed."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures continuous safety awareness."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Always, even when the accumulator container is disconnected.",
+                      "q": "When must the voltage indicator function?"
+                    }
+                  ],
+                  "interpretation": "The voltage indicator must function at all times, even when the accumulator container is disconnected, to ensure safety awareness.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.7.1",
+                "cross_references": []
+              },
+              {
+                "text": "The voltage being present at the connectors must directly control the Voltage Indicator using hard wired electronics with no software control.",
+                "title": "Control Method",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A voltage indicator controlled by direct electrical connections without software."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures reliability by avoiding software control."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Using hard-wired electronics, not software.",
+                      "q": "How must the voltage indicator be controlled?"
+                    }
+                  ],
+                  "interpretation": "The voltage indicator must be controlled by hard-wired electronics, not software, to ensure reliability and immediate response.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.7.2",
+                "cross_references": []
+              },
+              {
+                "text": "The control signal which closes the AIRs must not control the Voltage Indicator",
+                "title": "Control Signal Independence",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Designing a system where the AIR control signal is separate from the voltage indicator control."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures accurate voltage indication."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, it must not control the voltage indicator.",
+                      "q": "Can the control signal for AIRs control the voltage indicator?"
+                    }
+                  ],
+                  "interpretation": "The control signal for closing AIRs must be independent of the voltage indicator to prevent false readings and ensure safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.7.3",
+                "cross_references": []
+              },
+              {
+                "text": "The Voltage Indicator must: a. Be located where it is clearly visible when connecting/disconnecting the Accumulator Tractive System connections b. Be labeled “High Voltage Present”",
+                "title": "Indicator Visibility and Labeling",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A clearly visible voltage indicator labeled with \"High Voltage Present\" near the accumulator connections."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures visibility and awareness of high voltage."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "\"High Voltage Present\"",
+                      "q": "What must the voltage indicator be labeled with?"
+                    }
+                  ],
+                  "interpretation": "The voltage indicator must be clearly visible and labeled to ensure that anyone working with the system is aware of high voltage presence.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.7.4",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "EV.5.7"
+          },
+          {
+            "text": "Two Tractive System Measuring Points (TSMP) must be installed in the vehicle and charger to monitor electrical parameters safely.",
+            "title": "Tractive System Measuring Points - TSMP",
+            "children": [
+              {
+                "text": "Two Tractive System Measuring Points (TSMP) must be installed in the vehicle which are: a. Connected to the positive and negative motor controller/inverter supply lines b. Next to the Master Switches EV.7.9 c. Protected by a nonconductive housing that can be opened without tools d. Protected from being touched with bare hands / fingers once the housing is opened",
+                "title": "Vehicle TSMP Installation",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Installing TSMPs near the master switches for easy access and monitoring."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safe monitoring of electrical parameters."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Next to the Master Switches and connected to the motor controller/inverter supply lines.",
+                      "q": "Where must TSMPs be installed in the vehicle?"
+                    }
+                  ],
+                  "interpretation": "TSMPs must be installed in the vehicle to monitor electrical parameters, ensuring they are protected and accessible without tools.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.8.1",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.9"
+                  }
+                ]
+              },
+              {
+                "text": "Two TSMPs must be installed in the Charger EV.8.2 which are: a. Connected to the positive and negative Charger output lines b. Available during charging of any Accumulator(s)",
+                "title": "Charger TSMP Installation",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Installing TSMPs in the charger to monitor output lines during charging."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safe monitoring during charging."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Connected to the positive and negative charger output lines.",
+                      "q": "Where must TSMPs be installed in the charger?"
+                    }
+                  ],
+                  "interpretation": "TSMPs must be installed in the charger to monitor electrical parameters during charging, ensuring safety and accessibility.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.8.2",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.8.2"
+                  }
+                ]
+              },
+              {
+                "text": "The TSMPs must be: a. 4 mm shrouded banana jacks rated to an appropriate voltage level b. Color: Red c. Marked “HV+” and “HV-“",
+                "title": "TSMP Specifications",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Using red shrouded banana jacks for TSMPs to ensure clear identification."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures clear identification and safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Red.",
+                      "q": "What color must TSMPs be?"
+                    }
+                  ],
+                  "interpretation": "TSMPs must be designed with specific specifications, including shrouded banana jacks and color coding, to ensure safety and clarity.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.8.3",
+                "cross_references": []
+              },
+              {
+                "text": "Each TSMP must be secured with a current limiting resistor. a. The resistor must be sized per the following: <table><tr><th>Maximum TS Voltage (Vmax)</th><th>Resistor Value</th></tr><tr><td>Vmax <= 200 V DC</td><td>5 kOhm</td></tr><tr><td>200 V DC < Vmax <= 400 V DC</td><td>10 kOhm</td></tr><tr><td>400 V DC < Vmax <= 600 V DC</td><td>15 kOhm</td></tr></table> b. Resistor continuous power rating must be more than the power dissipated across the TSMPs if they are shorted together c. Direct measurement of the value of the resistor must be possible during Electrical Technical Inspection.",
+                "title": "Current Limiting Resistor",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Installing a 10 kOhm resistor for a TSMP with a voltage between 200 V DC and 400 V DC."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures safety by limiting current."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A current limiting resistor.",
+                      "q": "What must each TSMP include?"
+                    }
+                  ],
+                  "interpretation": "TSMPs must include a current limiting resistor sized according to voltage levels, ensuring safety and compliance during inspections.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.8.4",
+                "cross_references": []
+              },
+              {
+                "text": "Any TSMP must not contain additional Overcurrent Protection.",
+                "title": "Overcurrent Protection Restriction",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Designing a TSMP without additional overcurrent protection for accurate measurements."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures accurate measurement by restricting overcurrent protection."
+                      }
+                    ],
+                    "confidence_score": 0.85,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they must not contain additional overcurrent protection.",
+                      "q": "Can TSMPs have additional overcurrent protection?"
+                    }
+                  ],
+                  "interpretation": "TSMPs must not have additional overcurrent protection to ensure accurate measurement and safety.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.8.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "EV.5.8"
+          },
+          {
+            "text": "The vehicle must include a Tractive Systems Active Light (TSAL) that indicates the status of the Tractive System.",
+            "title": "Tractive System Active Light - TSAL",
+            "children": [
+              {
+                "text": "The vehicle must include a Tractive Systems Active Light (TSAL) that must: a. Illuminate when the GLV System is energized to indicate the status of the Tractive System b. Be directly controlled by the voltage present in the Tractive System using hard wired electronics. Software control is not permitted. c. Not perform any other functions.",
+                "title": "TSAL Functionality",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A TSAL that lights up when the GLV system is energized, indicating the tractive system status."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures reliable indication of system status."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The status of the Tractive System.",
+                      "q": "What must the TSAL indicate?"
+                    }
+                  ],
+                  "interpretation": "The TSAL must illuminate to indicate the status of the tractive system, controlled by hard-wired electronics to ensure reliability.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.1",
+                "cross_references": []
+              },
+              {
+                "text": "The TSAL may be composed of multiple lights inside a single housing",
+                "title": "TSAL Composition",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A TSAL with multiple lights in one housing for better visibility."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule allows flexibility in TSAL design."
+                      }
+                    ],
+                    "confidence_score": 0.85,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, inside a single housing.",
+                      "q": "Can the TSAL be composed of multiple lights?"
+                    }
+                  ],
+                  "interpretation": "The TSAL can consist of multiple lights within a single housing to provide clear indication of the tractive system status.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.2",
+                "cross_references": []
+              },
+              {
+                "text": "When the voltage outside the Accumulator Container(s) exceeds T.9.1.1, the TSAL must: a. Be Color: Red b. Flash with a frequency between 2 Hz and 5 Hz",
+                "title": "TSAL High Voltage Indication",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A TSAL that flashes red when high voltage is detected outside the accumulator."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures clear warning of high voltage."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Red, flashing between 2 Hz and 5 Hz.",
+                      "q": "What color must the TSAL be when high voltage is present?"
+                    }
+                  ],
+                  "interpretation": "The TSAL must flash red when high voltage is present outside the accumulator container, ensuring clear warning of potential danger.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.3",
+                "cross_references": [
+                  {
+                    "rule_id": "T.9.1.1"
+                  }
+                ]
+              },
+              {
+                "text": "When the voltage outside the Accumulator Container(s) is below T.9.1.1, the TSAL must: a. Be Color: Green b. Stay continuously illuminated",
+                "title": "TSAL Low Voltage Indication",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A TSAL that stays green when low voltage is detected, indicating safety."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures clear indication of safe voltage levels."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Green, continuously illuminated.",
+                      "q": "What color must the TSAL be when low voltage is present?"
+                    }
+                  ],
+                  "interpretation": "The TSAL must be green and continuously illuminated when low voltage is present, indicating safe conditions.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.4",
+                "cross_references": [
+                  {
+                    "rule_id": "T.9.1.1"
+                  }
+                ]
+              },
+              {
+                "text": "The TSAL mounting location must: a. Be near the Main Hoop at the highest point of the vehicle. b. Be inside the Rollover Protection Envelope F.1.13 c. Be no lower than 150 mm from the highest point of the Main Hoop. d. Not allow contact with the driver’s helmet in any circumstances. e. Not be in proximity to other lights.",
+                "title": "TSAL Mounting Location",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Mounting the TSAL near the main hoop for maximum visibility."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures maximum visibility and safety."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Near the Main Hoop at the highest point of the vehicle.",
+                      "q": "Where must the TSAL be mounted?"
+                    }
+                  ],
+                  "interpretation": "The TSAL must be mounted at a high, visible location on the vehicle, ensuring it is within the rollover protection envelope and not obstructed.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.5",
+                "cross_references": [
+                  {
+                    "rule_id": "F.1.13"
+                  }
+                ]
+              },
+              {
+                "text": "The TSAL must be visible: a. From every horizontal direction, except small angles which are blocked by the Main Hoop b. From a point 1.6 m vertically from ground level, inside a 3 m horizontal radius from the TSAL c. In direct sunlight",
+                "title": "TSAL Visibility",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A TSAL that is visible from all angles and in bright sunlight."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule ensures visibility in all conditions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "From every horizontal direction and in direct sunlight.",
+                      "q": "From where must the TSAL be visible?"
+                    }
+                  ],
+                  "interpretation": "The TSAL must be visible from all directions and in direct sunlight to ensure it can be seen in all conditions.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.5.9.6",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "EV.5.9"
+          },
+          {
+            "text": "Tractive System connectors outside of a housing must meet specific requirements to ensure safety and compliance.",
+            "title": "Connectors",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "Using connectors with interlocks to ensure safety during operation."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "The rule ensures safety by requiring interlocks or sealing."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "An interlock to open the shutdown circuit or be sealed at tech inspection.",
+                  "q": "What must connectors outside of a housing contain?"
+                }
+              ],
+              "interpretation": "Connectors outside of a housing must either contain an interlock to open the shutdown circuit or be sealed at tech inspection to ensure safety.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "EV.5.10",
+            "cross_references": []
+          },
+          {
+            "text": "- EV.9.4.1 Definition – the Motor(s) will respond to the input of the APPS\n\n- EV.9.4.2 Ready to Drive must not be possible until the three at the same time:\n\n\t• Tractive System Active EV.9.3\n\n\t• The Brake Pedal is pressed and held to engage the mechanical brakes T.3.2\n\n\t• The driver performs a manual action to initiate Ready to Drive Such as pressing a specific button in the cockpit",
+            "table": null,
+            "title": "Ready to Drive",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A driver presses a button in the cockpit after ensuring the brake pedal is pressed and the tractive system is active to make the vehicle ready to drive."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "The manual action required is a deliberate action by the driver."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "It is a condition where the vehicle's motor(s) are ready to respond to the driver's input.",
+                  "q": "What is the 'Ready to Drive' state?"
+                },
+                {
+                  "a": "The tractive system must be active, the brake pedal must be pressed, and the driver must perform a manual action.",
+                  "q": "What conditions must be met for a vehicle to be 'Ready to Drive'?"
+                }
+              ],
+              "interpretation": "The 'Ready to Drive' state is a condition where the vehicle's motor(s) are prepared to respond to the driver's input via the Accelerator Pedal Position Sensor (APPS). This state can only be achieved when the tractive system is active, the brake pedal is pressed, and the driver performs a manual action, such as pressing a button.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "EV.9.4",
+            "cross_references": [
+              {
+                "rule_id": "EV.9.3"
+              },
+              {
+                "rule_id": "T.3.2"
+              }
+            ]
+          },
+          {
+            "text": "- EV.9.5.1 The vehicle must make a characteristic sound when it is Ready to Drive\n\n- EV.9.5.2 The Ready to Drive Sound must be:\n\ta. Sounded continuously for minimum 1 second and maximum 3 seconds\n\n\tb. A minimum sound level of 80 dBA, fast weighting IN.4.6\n\n\tc. Easily recognizable. No animal voices, song parts or sounds that could be interpreted as offensive will be accepted\n\n- EV.9.5.3 The vehicle must not make other sounds similar to the Ready to Drive Sound.",
+            "table": null,
+            "title": "Ready to Drive Sound",
+            "figures": [],
+            "children": [],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A vehicle emits a beep sound for 2 seconds at 85 dBA when it is ready to drive."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "The sound must be distinct and not offensive."
+                  }
+                ],
+                "confidence_score": 0.95,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "To alert the driver and others that the vehicle is ready to be driven.",
+                  "q": "What is the purpose of the 'Ready to Drive' sound?"
+                },
+                {
+                  "a": "It must last 1-3 seconds, be at least 80 dBA, and be easily recognizable.",
+                  "q": "What are the requirements for the 'Ready to Drive' sound?"
+                }
+              ],
+              "interpretation": "The vehicle must emit a distinct sound when it is in the 'Ready to Drive' state. This sound should last between 1 to 3 seconds, have a minimum sound level of 80 dBA, and be easily recognizable without being offensive or similar to other sounds the vehicle makes.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "EV.9.5",
+            "cross_references": [
+              {
+                "rule_id": "IN.4.6"
+              }
+            ]
+          },
+          {
+            "text": "",
+            "table": null,
+            "title": "Event Site Activities",
+            "figures": [],
+            "children": [
+              {
+                "text": "EV.10.1.1 The Accumulator must be onsite at the time the team registers to be eligible for Accumulator Technical Inspection and Dynamic Events\n\n- EV.10.1.2 Teams who register without the Accumulator:\n\ta. Must not bring their Accumulator onsite for the duration of the competition\n\nb. May participate in Technical Inspection and Static Events",
+                "table": null,
+                "title": "Onsite Registration",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team registers without an Accumulator and participates only in Static Events."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is strictly enforced without exceptions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "They cannot bring it later but can participate in Technical Inspection and Static Events.",
+                      "q": "What happens if a team registers without an Accumulator?"
+                    }
+                  ],
+                  "interpretation": "Teams must have their Accumulator present during onsite registration to participate in Accumulator Technical Inspection and Dynamic Events. If not, they cannot bring it later but can still participate in Technical Inspection and Static Events.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "EV.10.1",
+                "cross_references": []
+              },
+              {
+                "text": "EV.10.2.1 After the team registers onsite, the Accumulator must remain on the competition site until the end of the competition, or the team withdraws and leaves the site\n\nEV.10.2.2 Violators will be disqualified from the competition and must leave immediately",
+                "table": null,
+                "title": "Accumulator Removal",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team keeps their Accumulator on site throughout the competition to comply with the rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams understand the consequences of removing the Accumulator early."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, doing so will result in disqualification.",
+                      "q": "Can a team remove their Accumulator before the competition ends?"
+                    }
+                  ],
+                  "interpretation": "Once registered, teams must keep their Accumulator on site until the competition ends or they withdraw. Removing it earlier results in disqualification.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "EV.10.2",
+                "cross_references": []
+              }
+            ],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "A team ensures their Accumulator is present during registration to participate in all events."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Teams are aware of the onsite registration requirements."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "The Accumulator must be present during registration.",
+                  "q": "What are the requirements for onsite registration regarding the Accumulator?"
+                }
+              ],
+              "interpretation": "Event site activities include rules for onsite registration and Accumulator handling. Teams must have their Accumulator present during registration and keep it on site throughout the competition.",
+              "domain_category": "Documentation"
+            },
+            "rule_number": "EV.10",
+            "cross_references": []
+          },
+          {
+            "text": "",
+            "table": null,
+            "title": "Work Practices",
+            "figures": [],
+            "children": [
+              {
+                "text": "EV.11.1.1 The Electrical System Officer (ESO): AD.5.2\n\na. Is the only person on the team that may declare the vehicle electrically safe to allow work on any system\n\nb. Must accompany the vehicle when operated or moved at the competition site\n\nc. Must be immediately available by phone at all times during the event",
+                "table": null,
+                "title": "Personnel",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The ESO accompanies the vehicle during movement at the competition site."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The ESO is trained and aware of their responsibilities."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Only the Electrical System Officer (ESO).",
+                      "q": "Who can declare the vehicle electrically safe?"
+                    }
+                  ],
+                  "interpretation": "The Electrical System Officer (ESO) is responsible for declaring the vehicle electrically safe and must be present or reachable at all times during the event.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.11.1",
+                "cross_references": [
+                  {
+                    "rule_id": "AD.5.2"
+                  }
+                ]
+              },
+              {
+                "text": "- EV.11.2.1 All participating team members must wear safety glasses with side shields at any time when:\n\ta. Parts of the Tractive System are exposed while energized\n\nb. Work is performed on the Accumulators\n\nEV.11.2.2 Appropriate insulated tools must be used when working on the Accumulator or Tractive System",
+                "table": null,
+                "title": "Maintenance",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member uses insulated tools while working on the Accumulator."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Team members are aware of the safety requirements."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "When working on energized parts of the Tractive System or Accumulators.",
+                      "q": "When must team members wear safety glasses?"
+                    }
+                  ],
+                  "interpretation": "Team members must wear safety glasses with side shields when working on energized parts of the Tractive System or Accumulators. Insulated tools are required for such work.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.11.2",
+                "cross_references": []
+              },
+              {
+                "text": "- EV.11.3.1 The TSMS EV.7.9.3 must be locked in the OFF position when any work is done on the vehicle.\n\n- EV.11.3.2 The HVD EV.5.5 must be disconnected when vehicles are:\n\ta. Moved around the competition site\n\nb. Participating in Static Events",
+                "table": null,
+                "title": "Lockout",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The HVD is disconnected before moving the vehicle at the competition site."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Team members follow lockout procedures strictly."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "When any work is done on the vehicle.",
+                      "q": "When should the TSMS be locked in the OFF position?"
+                    }
+                  ],
+                  "interpretation": "The Tractive System Master Switch (TSMS) must be off during vehicle work. The High Voltage Disconnect (HVD) must be disconnected when moving the vehicle or during Static Events.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.11.3",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.7.9.3"
+                  },
+                  {
+                    "rule_id": "EV.5.5"
+                  }
+                ]
+              },
+              {
+                "text": "- EV.11.4.1 The following work activities at competition are allowed only in the designated area and during Electrical Technical Inspection IN.4SeeEV.5.3.3\n\ta. Opening Accumulator Containers\n\nb. Any work on Accumulators, cells, or Segments\n\nc. Energized electrical work\n\n- EV.11.4.2 Accumulator cells and/or Accumulator Segment(s) must be moved at the competition site inside one of the two:\n\ta. Completely closed Accumulator Container EV.4.3 SeeEV.4.10.2\n\nb. Segment/Cell Transport Container EV.11.4.3\n\n- EV.11.4.3 The Segment/Cell Transport Container(s) must be:\n\ta. Electrically insulated\n\nb. Protected from shock hazards and arc flash\n\n- EV.11.4.4 Segments/Cells inside the Transport Container must agree with the voltage and energy limits ofEV.5.1.2",
+                "table": null,
+                "title": "Accumulator",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "Accumulators are transported in a closed container to comply with safety rules."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams adhere to designated area restrictions for Accumulator work."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Only in designated areas during Electrical Technical Inspection.",
+                      "q": "Where can work on Accumulators be performed?"
+                    }
+                  ],
+                  "interpretation": "Work on Accumulators is restricted to designated areas and must comply with safety regulations. Accumulators must be transported in approved containers that meet insulation and safety standards.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.11.4",
+                "cross_references": [
+                  {
+                    "rule_id": "IN.4"
+                  },
+                  {
+                    "rule_id": "EV.5.3.3"
+                  },
+                  {
+                    "rule_id": "EV.4.3"
+                  },
+                  {
+                    "rule_id": "EV.4.10.2"
+                  },
+                  {
+                    "rule_id": "EV.11.4.3"
+                  },
+                  {
+                    "rule_id": "EV.5.1.2"
+                  }
+                ]
+              },
+              {
+                "text": "- EV.11.5.1 Accumulators must be removed from the vehicle inside the Accumulator Container and placed on the Accumulator Container Hand Cart EV.4.10 for Charging.\n\n- EV.11.5.2 Accumulator Charging must occur only inside the designated area\n\n- EV.11.5.3 A team member(s) who has knowledge of the Charging process must stay with the Accumulator(s) during Charging\n\n- EV.11.5.4 Each Accumulator Container(s) must have a label with the following data during Charging: Team name and Electrical System Officer phone number(s)\n\n- EV.11.5.5 Additional site specific rules or policies may apply",
+                "table": null,
+                "title": "Charging",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member supervises the charging process in the designated area."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams follow designated area and supervision requirements for charging."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Only in designated areas.",
+                      "q": "Where must Accumulator Charging take place?"
+                    }
+                  ],
+                  "interpretation": "Accumulators must be charged in designated areas, removed from the vehicle, and placed on a hand cart. A knowledgeable team member must supervise the charging process, and containers must be labeled with team and contact information.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "EV.11.5",
+                "cross_references": [
+                  {
+                    "rule_id": "EV.4.10"
+                  }
+                ]
+              }
+            ],
+            "enrichment": {
+              "examples": [
+                {
+                  "example": "The ESO is present during vehicle operation to ensure safety."
+                }
+              ],
+              "metadata": {
+                "assumptions_made": [
+                  {
+                    "assumption": "Teams are aware of and follow all work practice rules."
+                  }
+                ],
+                "confidence_score": 0.9,
+                "risk_of_enrichment": "Low"
+              },
+              "possible_q&a": [
+                {
+                  "a": "To declare the vehicle electrically safe and be present or reachable during the event.",
+                  "q": "What are the responsibilities of the Electrical System Officer?"
+                }
+              ],
+              "interpretation": "Work practices for electric vehicles include personnel responsibilities, maintenance safety, lockout procedures, Accumulator handling, and charging protocols. These ensure safety and compliance during the competition.",
+              "domain_category": "Safety"
+            },
+            "rule_number": "EV.11",
+            "cross_references": []
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/40b0ca2b-ec7b-464c-b2d6-0f25c62b821d"
+  }

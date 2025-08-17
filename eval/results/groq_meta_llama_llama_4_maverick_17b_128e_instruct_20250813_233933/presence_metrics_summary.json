@@ -1,0 +1,13 @@
+{
+  "total_questions": 62,
+  "total_processed": 62,
+  "mean_latency_s": 1.5692707492459206,
+  "total_latency_s": 97.29478645324707,
+  "mean_prompt_tokens": 2646.6129032258063,
+  "mean_output_tokens": 2.0483870967741935,
+  "mean_total_tokens": 2648.6612903225805,
+  "total_prompt_tokens": 164090,
+  "total_output_tokens": 127,
+  "total_tokens": 164217,
+  "errors": 0
+}

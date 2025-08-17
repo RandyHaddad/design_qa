@@ -1,0 +1,19 @@
+---
+globs: eval/**
+---
+**Evaluation entrypoints and metrics**
+
+- **entrypoint**: [eval/full_evaluation.py](mdc:eval/full_evaluation.py)
+  - flags: `--path_to_retrieval`, `--path_to_compilation`, `--path_to_definition`, `--path_to_presence`, `--path_to_dimension`, `--path_to_functional_performance`, `--save_path`
+  - writes `results.txt` with per‑subset scores and diagnostics; overall score is the simple average across the six subsets (supply all paths for a valid overall)
+
+- **metrics**: [eval/metrics/metrics.py](mdc:eval/metrics/metrics.py)
+  - retrieval: macro F1 (bag of tokens)
+  - compilation: macro F1 on rule lists; GT as python list string, prediction as comma+space separated list
+  - definition: macro F1 (bag of characters), handles `;`‑separated synonyms; splits by `mentions`
+  - presence: accuracy by first 'yes'/'no' token; splits by `mentions`
+  - dimensions: accuracy by first 'yes'/'no' in 'Answer:'; BLEU‑2 and ROUGE‑L on 'Explanation:' for direct dimensions; requires `dimension_type` and `explanation`
+  - functional performance: accuracy by first 'yes'/'no' in 'Answer:'; BLEU‑2 and ROUGE‑L on 'Explanation:'; requires `explanation`
+
+- **reference evaluations**: precomputed CSVs are under `eval/rule_extraction/`, `eval/rule_comprehension/`, and `eval/rule_compliance/` for baseline models; use as templates for expected schemas.
+

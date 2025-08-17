@@ -1,0 +1,2333 @@
+{
+    "usage": {
+      "credits": 6,
+      "num_pages": 6,
+      "num_fields": 813
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "The Formula SAE competitions challenge teams of university undergraduate and graduate students to conceive, design, fabricate, develop and compete with small, formula style vehicles.",
+            "title": "Formula SAE Competition Objective",
+            "children": [
+              {
+                "text": "SAE International's Collegiate Design Series (CDS) programs prepare undergraduate and graduate engineering students in a variety of disciplines for future employment in mobility-related industries by challenging them with a real world, engineering application. Through the Engineering Design Process, experiences may include but are not limited to: • Project management, budgeting, communication, and resource management skills • Team collaboration • Applying industry rules and regulations • Design, build, and test the performance of a real vehicle • Interact and compete with other students from around the globe • Develop and prepare technical documentation Students also gain valuable exposure to and engagement with industry professionals to enhance 21st century learning skills, to build their own network and help prepare them for the workforce after graduation.",
+                "title": "Collegiate Design Series",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team of engineering students designs and builds a small formula-style vehicle as part of their CDS project."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is focused on educational outcomes for students."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To prepare engineering students for future employment in mobility-related industries through real-world engineering applications.",
+                      "q": "What is the purpose of the Collegiate Design Series?"
+                    },
+                    {
+                      "a": "Students gain skills in project management, budgeting, communication, resource management, team collaboration, and technical documentation.",
+                      "q": "What skills do students gain from participating in the CDS?"
+                    }
+                  ],
+                  "interpretation": "The Collegiate Design Series (CDS) is a program by SAE International aimed at preparing engineering students for careers in mobility-related industries by engaging them in real-world engineering projects.",
+                  "domain_category": "Education"
+                },
+                "rule_number": "GR.1.1",
+                "cross_references": []
+              },
+              {
+                "text": "The Formula SAE® competitions challenge teams of university undergraduate and graduate students to conceive, design, fabricate, develop and compete with small, formula style vehicles.",
+                "title": "Formula SAE Concept",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A university team participates in a Formula SAE competition by designing a new vehicle from scratch."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is focused on the competition's design and engineering aspects."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To conceive, design, fabricate, develop, and compete with small formula-style vehicles.",
+                      "q": "What is the main challenge in Formula SAE competitions?"
+                    }
+                  ],
+                  "interpretation": "Formula SAE competitions are designed to challenge students to create and compete with small formula-style vehicles, enhancing their engineering and design skills.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "GR.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "Formula SAE® is an engineering education competition that requires performance demonstration of vehicles in a series of events, both off track and on track against the clock. Each competition gives teams the chance to demonstrate their creativity and engineering skills in comparison to teams from other universities around the world.",
+                "title": "Engineering Competition",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team competes in a timed track event to showcase their vehicle's speed and handling."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule emphasizes the educational and performance aspects of the competition."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Teams demonstrate their vehicle's performance and their engineering skills.",
+                      "q": "What do teams demonstrate in Formula SAE competitions?"
+                    }
+                  ],
+                  "interpretation": "Formula SAE is an educational competition where teams demonstrate their vehicle's performance in various events, showcasing their engineering skills.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "GR.1.3",
+                "cross_references": []
+              },
+              {
+                "text": "Teams are to assume that they work for an engineering firm that is designing, fabricating, testing and demonstrating a prototype vehicle. The vehicle should have high performance and be sufficiently durable to successfully complete all the events at the Formula SAE competitions. Additional design factors include: aesthetics, cost, ergonomics, maintainability, and manufacturability. Each design will be judged and evaluated against other competing designs in a series of Static and Dynamic events to determine the vehicle that best meets the design goals and may be profitably built and marketed.",
+                "title": "Vehicle Design Objectives",
+                "children": [
+                  {
+                    "text": "Teams are to assume that they work for an engineering firm that is designing, fabricating, testing and demonstrating a prototype vehicle.",
+                    "title": "Assumption of Engineering Firm",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team plans their project timeline as if they are delivering a product for a client."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about simulating a professional engineering environment."
+                          }
+                        ],
+                        "confidence_score": 0.85,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Teams should assume they are working for an engineering firm.",
+                          "q": "What mindset should teams adopt in the competition?"
+                        }
+                      ],
+                      "interpretation": "Teams should approach the competition as if they are working for an engineering firm, focusing on the complete lifecycle of vehicle design and testing.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.1.4.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The vehicle should have high performance and be sufficiently durable to successfully complete all the events at the Formula SAE competitions.",
+                    "title": "Performance and Durability",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team tests their vehicle's endurance by running it through multiple practice events."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule focuses on the vehicle's performance and durability."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "High performance and durability.",
+                          "q": "What are the key design goals for the vehicle?"
+                        }
+                      ],
+                      "interpretation": "Vehicles must be designed to perform well and endure the rigors of all competition events.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "GR.1.4.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Additional design factors include: aesthetics, cost, ergonomics, maintainability, and manufacturability.",
+                    "title": "Additional Design Factors",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team chooses materials that are both cost-effective and easy to maintain."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule highlights additional design considerations beyond performance."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Aesthetics, cost, ergonomics, maintainability, and manufacturability.",
+                          "q": "What additional factors should be considered in vehicle design?"
+                        }
+                      ],
+                      "interpretation": "Design considerations should also include aesthetics, cost, ergonomics, maintainability, and manufacturability.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.1.4.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Each design will be judged and evaluated against other competing designs in a series of Static and Dynamic events to determine the vehicle that best meets the design goals and may be profitably built and marketed.",
+                    "title": "Design Evaluation",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle is judged on its design efficiency and potential profitability."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about evaluating designs based on competition criteria."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Through Static and Dynamic events to assess design goals and market potential.",
+                          "q": "How are designs evaluated in the competition?"
+                        }
+                      ],
+                      "interpretation": "Designs are evaluated in various events to determine which vehicle best meets the competition's goals and has market potential.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "GR.1.4.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.1.4"
+              },
+              {
+                "text": "Vehicles entered into Formula SAE competitions should be designed and fabricated in accordance with good engineering practices.",
+                "title": "Good Engineering Practices",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team follows industry-standard safety protocols during vehicle fabrication."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule emphasizes adherence to engineering standards."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Good engineering practices.",
+                      "q": "What standards should vehicles adhere to in the competition?"
+                    }
+                  ],
+                  "interpretation": "Vehicles must adhere to established engineering standards and practices during design and fabrication.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "GR.1.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.1"
+          },
+          {
+            "text": "SAE International and the competition organizing bodies reserve the right to revise the schedule of any competition and/or interpret or modify the competition rules at any time and in any manner that is, in their sole judgment, required for the efficient operation of the event or the Formula SAE series as a whole.",
+            "title": "Organizer Authority",
+            "children": [
+              {
+                "text": "SAE International and the competition organizing bodies reserve the right to revise the schedule of any competition and/or interpret or modify the competition rules at any time and in any manner that is, in their sole judgment, required for the efficient operation of the event or the Formula SAE series as a whole.",
+                "title": "General Authority",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The competition schedule is adjusted due to unforeseen weather conditions."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about the authority of organizers to manage the event."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "SAE International and the competition organizing bodies.",
+                      "q": "Who can modify the competition rules?"
+                    }
+                  ],
+                  "interpretation": "The organizers have the authority to change the competition schedule or rules as needed for efficient event management.",
+                  "domain_category": "Administration"
+                },
+                "rule_number": "GR.2.1",
+                "cross_references": []
+              },
+              {
+                "text": "SAE International and other competition organizing bodies may impound any onsite vehicle or part of the vehicle at any time during a competition. Team access to the vehicle or impound may be restricted.",
+                "title": "Right to Impound",
+                "children": [
+                  {
+                    "text": "SAE International and other competition organizing bodies may impound any onsite vehicle or part of the vehicle at any time during a competition.",
+                    "title": "Impound Authority",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle is impounded for a detailed inspection after a rule violation is suspected."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about ensuring compliance through impoundment."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They can impound the vehicle or parts for inspection.",
+                          "q": "What can organizers do if they suspect rule violations?"
+                        }
+                      ],
+                      "interpretation": "Organizers can impound vehicles or parts during the competition for inspection or rule compliance.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.2.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Team access to the vehicle or impound may be restricted.",
+                    "title": "Access Restriction",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team is not allowed to access their vehicle while it is under inspection."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about access restrictions during impoundment."
+                          }
+                        ],
+                        "confidence_score": 0.85,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Team access to the vehicle may be restricted.",
+                          "q": "What happens if a vehicle is impounded?"
+                        }
+                      ],
+                      "interpretation": "Teams may have limited access to their vehicles if they are impounded during the competition.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.2.2.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.2.2"
+              },
+              {
+                "text": "Any problems that arise during the competition will be resolved through the onsite organizers and the decision will be final.",
+                "title": "Problem Resolution",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A dispute over a rule interpretation is settled by the onsite organizers."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about the authority of organizers to resolve issues."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The onsite organizers.",
+                      "q": "Who resolves problems during the competition?"
+                    }
+                  ],
+                  "interpretation": "Onsite organizers have the final say in resolving any issues that occur during the competition.",
+                  "domain_category": "Administration"
+                },
+                "rule_number": "GR.2.3",
+                "cross_references": []
+              },
+              {
+                "text": "SAE International, competition organizer(s) and officials are not responsible for use of vehicles designed in compliance with these Formula SAE Rules outside of the official Formula SAE competitions.",
+                "title": "Restriction on Vehicle Use",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses their vehicle for a demonstration outside the competition, and organizers are not liable for any incidents."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule clarifies liability outside official events."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they are not responsible.",
+                      "q": "Are organizers responsible for vehicle use outside competitions?"
+                    }
+                  ],
+                  "interpretation": "Organizers are not liable for how vehicles are used outside of official competitions.",
+                  "domain_category": "Liability"
+                },
+                "rule_number": "GR.2.4",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.2"
+          },
+          {
+            "text": "By registering for a Formula SAE competition, the team, members of the team as individuals, faculty advisors and other personnel of the entering university agree to comply with, and be bound by, these rules and all rule interpretations or procedures issued or announced by SAE International, the Formula SAE Rules Committee and the other organizing bodies.",
+            "title": "Team Responsibility",
+            "children": [
+              {
+                "text": "By registering for a Formula SAE competition, the team, members of the team as individuals, faculty advisors and other personnel of the entering university agree to comply with, and be bound by, these rules and all rule interpretations or procedures issued or announced by SAE International, the Formula SAE Rules Committee and the other organizing bodies.",
+                "title": "Rules Compliance",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team reviews all rule updates before the competition to ensure compliance."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about ensuring compliance with competition rules."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "To comply with all rules and interpretations.",
+                      "q": "What must teams agree to when registering?"
+                    }
+                  ],
+                  "interpretation": "Teams and their members must adhere to all rules and interpretations set by the organizing bodies.",
+                  "domain_category": "Compliance"
+                },
+                "rule_number": "GR.3.1",
+                "cross_references": []
+              },
+              {
+                "text": "By registering for any university program, the University registered assumes liability of the student project.",
+                "title": "Student Project",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A university ensures all safety protocols are followed as they are liable for the project."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about liability for student projects."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The registered university.",
+                      "q": "Who assumes liability for the student project?"
+                    }
+                  ],
+                  "interpretation": "The university assumes liability for the student project when registering for the competition.",
+                  "domain_category": "Liability"
+                },
+                "rule_number": "GR.3.2",
+                "cross_references": []
+              },
+              {
+                "text": "Teams, team members as individuals and faculty advisors, are responsible for reading and understanding the rules in effect for the competition in which they are participating.",
+                "title": "Understanding the Rules",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team holds a meeting to discuss and clarify any rule ambiguities."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule emphasizes the importance of understanding competition rules."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Teams, team members, and faculty advisors.",
+                      "q": "Who is responsible for understanding the competition rules?"
+                    }
+                  ],
+                  "interpretation": "All participants must thoroughly understand the rules applicable to their competition.",
+                  "domain_category": "Compliance"
+                },
+                "rule_number": "GR.3.3",
+                "cross_references": []
+              },
+              {
+                "text": "Teams, individual team members, faculty advisors and other representatives of a registered university who are present onsite at a competition are “participating in the competition” from the time they arrive at the competition site until they depart the site at the conclusion of the competition or earlier by withdrawing.",
+                "title": "Participating in the Competition",
+                "children": [
+                  {
+                    "text": "Teams, individual team members, faculty advisors and other representatives of a registered university who are present onsite at a competition are “participating in the competition” from the time they arrive at the competition site until they depart the site at the conclusion of the competition or earlier by withdrawing.",
+                    "title": "Definition of Participation",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team arrives at the competition site and is considered participating until they leave."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule defines the timeframe of participation."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "From arrival at the site until departure or withdrawal.",
+                          "q": "When is a team considered to be participating in the competition?"
+                        }
+                      ],
+                      "interpretation": "Participation is defined as being present at the competition site from arrival until departure or withdrawal.",
+                      "domain_category": "Participation"
+                    },
+                    "rule_number": "GR.3.4.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "All team members, faculty advisors and other university representatives must cooperate with, and follow all instructions from, competition organizers, officials and judges.",
+                    "title": "Cooperation Requirement",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team follows the instructions of a judge during an event."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about ensuring cooperation with officials."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "To cooperate with and follow instructions from officials.",
+                          "q": "What is required of participants during the competition?"
+                        }
+                      ],
+                      "interpretation": "Participants must cooperate with and follow instructions from competition officials.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.3.4.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.3.4"
+              },
+              {
+                "text": "It is the responsibility of each team to be in the right place at the right time. If a team is not present and ready to compete at the scheduled time, they forfeit their attempt at that event. There are no makeups for missed appearances.",
+                "title": "Forfeit for Non Appearance",
+                "children": [
+                  {
+                    "text": "It is the responsibility of each team to be in the right place at the right time.",
+                    "title": "Responsibility for Timeliness",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team misses their scheduled time and cannot compete in that event."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule emphasizes the importance of punctuality."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They forfeit their attempt at that event.",
+                          "q": "What happens if a team is late for their event?"
+                        }
+                      ],
+                      "interpretation": "Teams must ensure they are present and ready at the scheduled time for their events.",
+                      "domain_category": "Participation"
+                    },
+                    "rule_number": "GR.3.5.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "If a team is not present and ready to compete at the scheduled time, they forfeit their attempt at that event.",
+                    "title": "Forfeit Consequence",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team is not ready at their scheduled time and loses their chance to compete."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the consequences of not being on time."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The team forfeits their attempt at the event.",
+                          "q": "What is the consequence of not being ready at the scheduled time?"
+                        }
+                      ],
+                      "interpretation": "Failure to appear on time results in forfeiting the event attempt.",
+                      "domain_category": "Participation"
+                    },
+                    "rule_number": "GR.3.5.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "There are no makeups for missed appearances.",
+                    "title": "No Makeups",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team misses an event and cannot reschedule it."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the finality of missed events."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, there are no makeups for missed appearances.",
+                          "q": "Can a team make up for a missed event?"
+                        }
+                      ],
+                      "interpretation": "Missed events cannot be rescheduled or made up.",
+                      "domain_category": "Participation"
+                    },
+                    "rule_number": "GR.3.5.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.3.5"
+              }
+            ],
+            "rule_number": "GR.3"
+          },
+          {
+            "text": "The Formula SAE Rules are the responsibility of the Formula SAE Rules Committee and are issued under the authority of the SAE International Collegiate Design Series.",
+            "title": "Rules Authority and Issue",
+            "children": [
+              {
+                "text": "The Formula SAE Rules are the responsibility of the Formula SAE Rules Committee and are issued under the authority of the SAE International Collegiate Design Series.",
+                "title": "Rules Authority",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The Rules Committee releases the updated rules for the upcoming competition year."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about the authority responsible for the rules."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The Formula SAE Rules Committee under the authority of the SAE International Collegiate Design Series.",
+                      "q": "Who is responsible for issuing the Formula SAE Rules?"
+                    }
+                  ],
+                  "interpretation": "The Rules Committee is responsible for issuing the rules under the authority of the SAE International Collegiate Design Series.",
+                  "domain_category": "Administration"
+                },
+                "rule_number": "GR.4.1",
+                "cross_references": []
+              },
+              {
+                "text": "The Formula SAE Rules posted on the website and dated for the calendar year of the competition are the rules in effect for the competition. Rules appendices or supplements may be posted on the website and incorporated into the rules by reference. Additional guidance or reference documents may be posted on the website. Any rules, questions, or resolutions from previous years are not valid for the current competition year.",
+                "title": "Rules Validity",
+                "children": [
+                  {
+                    "text": "The Formula SAE Rules posted on the website and dated for the calendar year of the competition are the rules in effect for the competition.",
+                    "title": "Current Year Rules",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team checks the website for the latest rules before the competition."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about ensuring teams use the correct version of the rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "On the official website, dated for the calendar year of the competition.",
+                          "q": "Where can the current competition rules be found?"
+                        }
+                      ],
+                      "interpretation": "The rules for the current competition year are those posted on the official website.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Rules appendices or supplements may be posted on the website and incorporated into the rules by reference.",
+                    "title": "Incorporation by Reference",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A new safety guideline is added as a supplement on the website."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the process of updating rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Through appendices or supplements posted on the website.",
+                          "q": "How are additional rules incorporated?"
+                        }
+                      ],
+                      "interpretation": "Additional rules or supplements may be added to the main rules by reference on the website.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Additional guidance or reference documents may be posted on the website.",
+                    "title": "Additional Guidance",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team downloads a reference document for clarification on a rule."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about providing additional resources for rule understanding."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "On the official website.",
+                          "q": "Where can teams find additional guidance on the rules?"
+                        }
+                      ],
+                      "interpretation": "Guidance documents may be provided online to assist teams in understanding the rules.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.2.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Any rules, questions, or resolutions from previous years are not valid for the current competition year.",
+                    "title": "Invalidity of Previous Rules",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team discards last year's rulebook and uses the current one."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about ensuring only current rules are used."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, only the current year's rules are valid.",
+                          "q": "Are previous years' rules valid for the current competition?"
+                        }
+                      ],
+                      "interpretation": "Only the current year's rules are valid; previous years' rules do not apply.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.2.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.4.2"
+              },
+              {
+                "text": "The Formula SAE rules may be revised, updated, or amended at any time. Official designated announcements from the Formula SAE Rules Committee, SAE International or the other organizing bodies are to be considered part of, and have the same validity as, these rules. Draft rules or proposals may be issued for comments, however they are a courtesy, are not valid for any competitions, and may or may not be implemented in whole or in part.",
+                "title": "Rules Alterations",
+                "children": [
+                  {
+                    "text": "The Formula SAE rules may be revised, updated, or amended at any time.",
+                    "title": "Revision Authority",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A new rule is introduced mid-year to address a safety concern."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the flexibility of rule changes."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, they can be revised, updated, or amended at any time.",
+                          "q": "Can the rules be changed during the competition year?"
+                        }
+                      ],
+                      "interpretation": "The rules can be changed at any time by the organizing bodies.",
+                      "domain_category": "Administration"
+                    },
+                    "rule_number": "GR.4.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Official designated announcements from the Formula SAE Rules Committee, SAE International or the other organizing bodies are to be considered part of, and have the same validity as, these rules.",
+                    "title": "Announcement Validity",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team follows a new guideline announced by the Rules Committee."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the authority of official announcements."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, they have the same validity as the written rules.",
+                          "q": "Are official announcements considered part of the rules?"
+                        }
+                      ],
+                      "interpretation": "Official announcements are as valid as the written rules and must be followed.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Draft rules or proposals may be issued for comments, however they are a courtesy, are not valid for any competitions, and may or may not be implemented in whole or in part.",
+                    "title": "Draft Rules",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team reviews draft rules but knows they are not yet applicable."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about the purpose of draft rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, they are not valid and are issued for comments only.",
+                          "q": "Are draft rules valid for competitions?"
+                        }
+                      ],
+                      "interpretation": "Draft rules are for feedback purposes only and are not valid for competition use.",
+                      "domain_category": "Administration"
+                    },
+                    "rule_number": "GR.4.3.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.4.3"
+              },
+              {
+                "text": "All participants must comply with the latest issue of the Formula SAE Rules. Refer to the FSAE Online Website to verify the current version. Teams and team members must comply with the general rules and any specific rules for each competition they enter. Any regulations pertaining to the use of the competition site by teams or individuals and which are posted, announced and/or otherwise publicly available are incorporated into the Formula SAE Rules by reference. As examples, all competition site waiver requirements, speed limits, parking and facility use rules apply to Formula SAE participants.",
+                "title": "Rules Compliance",
+                "children": [
+                  {
+                    "text": "All participants must comply with the latest issue of the Formula SAE Rules. Refer to the FSAE Online Website to verify the current version.",
+                    "title": "Latest Rules Compliance",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team checks the website before the competition to ensure they have the latest rules."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about ensuring compliance with the latest rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "By checking the FSAE Online Website for the current version.",
+                          "q": "How can participants ensure they are following the latest rules?"
+                        }
+                      ],
+                      "interpretation": "Participants must ensure they are following the most current version of the rules available online.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.4.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Teams and team members must comply with the general rules and any specific rules for each competition they enter.",
+                    "title": "General and Specific Rules",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team reviews both the general rules and specific event rules before competing."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about comprehensive rule compliance."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Both general and specific rules for each competition.",
+                          "q": "What types of rules must teams comply with?"
+                        }
+                      ],
+                      "interpretation": "Teams must adhere to both general and specific rules for each competition they participate in.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.4.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Any regulations pertaining to the use of the competition site by teams or individuals and which are posted, announced and/or otherwise publicly available are incorporated into the Formula SAE Rules by reference. As examples, all competition site waiver requirements, speed limits, parking and facility use rules apply to Formula SAE participants.",
+                    "title": "Site Regulations",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team follows posted speed limits at the competition site."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is about incorporating site-specific regulations into the rules."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, they are incorporated by reference.",
+                          "q": "Are site-specific regulations part of the competition rules?"
+                        }
+                      ],
+                      "interpretation": "Site-specific regulations are part of the rules and must be followed by all participants.",
+                      "domain_category": "Compliance"
+                    },
+                    "rule_number": "GR.4.4.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.4.4"
+              },
+              {
+                "text": "The violation of the intent of a rule will be considered a violation of the rule itself.",
+                "title": "Violations on Intent",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team finds a loophole in a rule but is penalized for violating its intent."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about maintaining the integrity of rule compliance."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "It is considered a violation of the rule itself.",
+                      "q": "What happens if a team violates the intent of a rule?"
+                    }
+                  ],
+                  "interpretation": "Violating the spirit or intent of a rule is treated as a rule violation.",
+                  "domain_category": "Compliance"
+                },
+                "rule_number": "GR.4.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.4"
+          },
+          {
+            "text": "If unsportsmanlike conduct occurs, the team will receive a warning from an official. A second violation will result in expulsion of the team from the competition. Failure of a team member to follow an instruction or command directed specifically to that team or team member will result in a 25 point penalty.",
+            "title": "Rules of Conduct",
+            "children": [
+              {
+                "text": "If unsportsmanlike conduct occurs, the team will receive a warning from an official. A second violation will result in expulsion of the team from the competition.",
+                "title": "Unsportsmanlike Conduct",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team is warned for unsportsmanlike behavior and expelled after a second incident."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about maintaining sportsmanship during the competition."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "A warning for the first offense and expulsion for the second.",
+                      "q": "What is the consequence of unsportsmanlike conduct?"
+                    }
+                  ],
+                  "interpretation": "Teams exhibiting unsportsmanlike behavior will be warned, and repeated offenses will lead to expulsion.",
+                  "domain_category": "Conduct"
+                },
+                "rule_number": "GR.5.1",
+                "cross_references": []
+              },
+              {
+                "text": "Failure of a team member to follow an instruction or command directed specifically to that team or team member will result in a 25 point penalty.",
+                "title": "Official Instructions",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member ignores a judge's command and the team is penalized 25 points."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule is about ensuring compliance with official instructions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The team receives a 25 point penalty.",
+                      "q": "What happens if a team member ignores an official's instruction?"
+                    }
+                  ],
+                  "interpretation": "Not following specific instructions from officials results in a point penalty.",
+                  "domain_category": "Compliance"
+                },
+                "rule_number": "GR.5.2",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.5"
+          },
+          {
+            "text": "Argument with, or disobedience of, any official may result in the team being eliminated from the competition. All members of the team may be immediately escorted from the grounds.",
+            "title": "Arguments with Officials",
+            "children": [],
+            "rule_number": "GR.5.3"
+          },
+          {
+            "text": "",
+            "title": "Alcohol and Illegal Material",
+            "children": [
+              {
+                "text": "Alcohol, illegal drugs, weapons or other illegal material are prohibited on the competition site during the entire competition.",
+                "title": "Prohibition of Alcohol and Illegal Material",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team member is caught with a weapon at the competition site, leading to the team's disqualification."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule applies to all team members and faculty advisors."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, alcohol is prohibited at the competition site.",
+                      "q": "Can team members bring alcohol to the competition site?"
+                    },
+                    {
+                      "a": "The team will be immediately disqualified and expelled.",
+                      "q": "What happens if a team member is found with illegal drugs?"
+                    }
+                  ],
+                  "interpretation": "No alcohol, illegal drugs, weapons, or other illegal materials are allowed at the competition site at any time.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "GR.5.4.1",
+                "cross_references": []
+              },
+              {
+                "text": "Any violation of this rule by any team member or faculty advisor will cause immediate disqualification and expulsion of the entire team.",
+                "title": "Violation Consequences",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A faculty advisor is found with illegal drugs, resulting in the team's expulsion."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule applies to all team members and faculty advisors."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The entire team will be disqualified and expelled.",
+                      "q": "What is the consequence of a team member violating the alcohol rule?"
+                    }
+                  ],
+                  "interpretation": "If any team member or faculty advisor violates the rule regarding alcohol and illegal materials, the entire team will be disqualified and expelled.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "GR.5.4.2",
+                "cross_references": []
+              },
+              {
+                "text": "Any use of drugs, or the use of alcohol by an underage individual will be reported to the local authorities.",
+                "title": "Reporting to Authorities",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "An underage team member is caught drinking alcohol, and the incident is reported to the police."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The rule applies to all team members and faculty advisors."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The incident will be reported to the local authorities.",
+                      "q": "What happens if an underage individual is caught using alcohol?"
+                    }
+                  ],
+                  "interpretation": "If drugs are used or alcohol is consumed by an underage individual, it will be reported to the local authorities.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "GR.5.4.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.5.4"
+          },
+          {
+            "text": "Smoking and e-cigarette use is prohibited in all competition areas.",
+            "title": "Smoking – Prohibited",
+            "children": [],
+            "rule_number": "GR.5.5"
+          },
+          {
+            "text": "",
+            "title": "Rules Format and Use",
+            "children": [
+              {
+                "text": "• Must - designates a requirement • Must NOT - designates a prohibition or restriction • Should - gives an expectation • May - gives permission, not a requirement and not a recommendation",
+                "title": "Definition of Terms",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A rule stating 'The vehicle must have a fire extinguisher' means it is a requirement."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The definitions apply universally across the rules."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "It indicates a requirement.",
+                      "q": "What does 'Must' indicate in the rules?"
+                    }
+                  ],
+                  "interpretation": "The terms 'Must', 'Must NOT', 'Should', and 'May' have specific meanings in the rules, indicating requirements, prohibitions, expectations, and permissions, respectively.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.6.1",
+                "cross_references": []
+              },
+              {
+                "text": "Items or areas which have specific definitions or are covered by specific rules are capitalized. For example, “Rules Questions” or “Primary Structure”",
+                "title": "Capitalized Terms",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "The term 'Primary Structure' is capitalized because it has a specific definition."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Capitalized terms are consistently defined throughout the document."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "They have specific definitions or are covered by specific rules.",
+                      "q": "Why are some terms capitalized in the rules?"
+                    }
+                  ],
+                  "interpretation": "Terms that are capitalized in the rules have specific definitions or are covered by specific rules.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.6.2",
+                "cross_references": []
+              },
+              {
+                "text": "The article, section and paragraph headings in these rules are provided only to facilitate reading: they do not affect the paragraph contents.",
+                "title": "Headings",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A section heading 'Vehicle Requirements' does not change the rules within that section."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Headings are consistently used for organizational purposes only."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, they are only for easier reading.",
+                      "q": "Do headings affect the content of the rules?"
+                    }
+                  ],
+                  "interpretation": "Headings are used for easier reading and do not influence the content of the paragraphs.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.6.3",
+                "cross_references": []
+              },
+              {
+                "text": "",
+                "title": "Applicability",
+                "children": [
+                  {
+                    "text": "Unless otherwise specified, all rules apply to all vehicles at all times",
+                    "title": "General Applicability",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A rule stating 'All vehicles must have seatbelts' applies to all vehicles."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rules are universally applicable unless exceptions are noted."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, unless specified otherwise.",
+                          "q": "Do all rules apply to all vehicles?"
+                        }
+                      ],
+                      "interpretation": "All rules are generally applicable to all vehicles unless specified otherwise.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.6.4.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Rules specific to vehicles based on their powertrain will be specified as such in the rule text: • Internal Combustion “IC” or “IC Only” • Electric Vehicle “EV” or “EV Only”",
+                    "title": "Powertrain Specific Rules",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A rule stating 'IC Only vehicles must have a specific exhaust system' applies only to internal combustion vehicles."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Powertrain-specific rules are clearly marked in the text."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "They are specified as 'IC' or 'EV' in the rule text.",
+                          "q": "How are powertrain-specific rules indicated?"
+                        }
+                      ],
+                      "interpretation": "Rules that apply specifically to certain powertrains will be clearly indicated in the text.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.6.4.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.6.4"
+              },
+              {
+                "text": "Figures and illustrations give clarification or guidance, but are rules only when referred to in the text of a rule",
+                "title": "Figures and Illustrations",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A diagram of a roll cage is not a rule unless the text refers to it as such."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Figures are used for clarification unless stated otherwise."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Only if they are explicitly referenced in the text.",
+                      "q": "Are figures considered rules?"
+                    }
+                  ],
+                  "interpretation": "Figures and illustrations are for guidance and are only considered rules if explicitly referenced in the text.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.6.5",
+                "cross_references": []
+              },
+              {
+                "text": "Any summary of changed rules and/or changed portions marked in the rules themselves are provided for courtesy, and may or may not include all changes.",
+                "title": "Change Identification",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A rule change summary might list major updates but miss minor edits."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Change summaries are not exhaustive."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Not necessarily, summaries may not include all changes.",
+                      "q": "Are all changes in the rules summarized?"
+                    }
+                  ],
+                  "interpretation": "Summaries of changes in the rules are provided for convenience but may not be comprehensive.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.6.6",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.6"
+          },
+          {
+            "text": "",
+            "title": "Rules Questions",
+            "children": [
+              {
+                "text": "Designated officials will answer questions that are not already answered in the rules or FAQs or that require new or novel rule interpretations. Rules Questions may also be used to request approval, as specified in these rules.",
+                "title": "Question Types",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team asks for clarification on a rule not mentioned in the FAQs."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Officials are available to answer questions as needed."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Designated officials.",
+                      "q": "Who answers questions not covered by the rules?"
+                    }
+                  ],
+                  "interpretation": "Officials will answer questions not covered by the rules or FAQs, and questions can also be used to request approvals.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.7.1",
+                "cross_references": []
+              },
+              {
+                "text": "",
+                "title": "Question Format",
+                "children": [
+                  {
+                    "text": "All Rules Questions must include: • Full name and contact information of the person submitting the question • University name – no abbreviations • The specific competition your team has, or is planning to, enter. • Number of the applicable rule(s)",
+                    "title": "Required Information",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A student submits a question with all required details to get clarification on a rule."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Submitters will provide all required information."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Full name, contact information, university name, competition details, and rule numbers.",
+                          "q": "What information is required when submitting a rules question?"
+                        }
+                      ],
+                      "interpretation": "Questions must include the submitter's full name, contact information, university name, competition details, and applicable rule numbers.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.7.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "• Please allow a minimum of two weeks for a response • Do not resubmit questions",
+                    "title": "Response Time",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team submits a question and waits two weeks for a response."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Responses will be provided within the specified timeframe."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "At least two weeks.",
+                          "q": "How long should you wait for a response to a rules question?"
+                        }
+                      ],
+                      "interpretation": "Allow at least two weeks for a response to a rules question, and do not resubmit questions.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.7.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "a. Teams entering Formula SAE competitions: Follow the link and instructions published on the FSAE Online Website to \"Submit a Rules Question\" b. Teams entering other competitions please visit those respective competition websites for further instructions.",
+                    "title": "Submission Addresses",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team follows the link on the FSAE website to submit a question."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams have access to the necessary websites for submission."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "On the FSAE Online Website or respective competition websites.",
+                          "q": "Where should teams submit rules questions?"
+                        }
+                      ],
+                      "interpretation": "Teams should follow specific instructions on the FSAE Online Website or respective competition websites to submit rules questions.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.7.2.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.7.2"
+              },
+              {
+                "text": "Any submitted question and the official answer may be reproduced and freely distributed, in both complete and edited versions.",
+                "title": "Question Publication",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team shares a question and answer with other teams for clarification."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Questions and answers are shared to improve understanding."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, they can be reproduced and distributed.",
+                      "q": "Can submitted questions and answers be shared?"
+                    }
+                  ],
+                  "interpretation": "Submitted questions and their official answers can be shared and distributed freely.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.7.3",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.7"
+          },
+          {
+            "text": "",
+            "title": "Protests",
+            "children": [
+              {
+                "text": "A team may protest any rule interpretation, score or official action (unless specifically excluded from Protest) which they feel has caused some actual, non trivial, harm to their team, or has had a substantive effect on their score.",
+                "title": "Cause for Protest",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team protests a scoring decision they believe was unfair."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Protests are based on significant issues affecting the team."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Rule interpretations, scores, or official actions causing significant harm or score effects.",
+                      "q": "What can a team protest?"
+                    }
+                  ],
+                  "interpretation": "Teams can protest rule interpretations, scores, or official actions that have caused significant harm or affected their score.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.1",
+                "cross_references": []
+              },
+              {
+                "text": "Questions about scoring, judging, policies or any official action must be brought to the attention of the organizer or SAE International staff for an informal preliminary review before a protest may be filed.",
+                "title": "Preliminary Review – Required",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team discusses a judging issue with the organizer before filing a protest."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Preliminary reviews help resolve issues before formal protests."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Seek an informal preliminary review from the organizer or SAE staff.",
+                      "q": "What must be done before filing a protest?"
+                    }
+                  ],
+                  "interpretation": "Before filing a protest, teams must seek an informal preliminary review from the organizer or SAE staff.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.2",
+                "cross_references": []
+              },
+              {
+                "text": "• All protests must be filed in writing • The completed protest must be presented to the organizer or SAE International staff by the team captain. • Team video or data acquisition will not be reviewed as part of a protest.",
+                "title": "Protest Format",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team captain submits a written protest to the organizer."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Protests are submitted in a formal, written format."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "In writing, by the team captain.",
+                      "q": "How should protests be submitted?"
+                    }
+                  ],
+                  "interpretation": "Protests must be written and submitted by the team captain, and video or data will not be considered.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.3",
+                "cross_references": []
+              },
+              {
+                "text": "A team must post a 25 point protest bond which will be forfeited if their protest is rejected.",
+                "title": "Protest Point Bond",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team loses their protest bond after their protest is rejected."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The bond is intended to discourage frivolous protests."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The 25-point bond is forfeited.",
+                      "q": "What happens to the protest bond if a protest is rejected?"
+                    }
+                  ],
+                  "interpretation": "Teams must post a 25-point bond when filing a protest, which is forfeited if the protest is rejected.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.4",
+                "cross_references": []
+              },
+              {
+                "text": "Protests concerning any aspect of the competition must be filed in the protest period announced by the competition organizers or 30 minutes of the posting of the scores of the event to which the protest relates.",
+                "title": "Protest Period",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team files a protest immediately after scores are posted."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams are aware of the protest period timing."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Within the announced protest period or 30 minutes of score posting.",
+                      "q": "When must protests be filed?"
+                    }
+                  ],
+                  "interpretation": "Protests must be filed within the announced protest period or within 30 minutes of score posting.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.5",
+                "cross_references": []
+              },
+              {
+                "text": "The decision regarding any protest is final.",
+                "title": "Decision",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team accepts the final decision on their protest."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Final decisions are made fairly and transparently."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, the decision is final.",
+                      "q": "Can a protest decision be appealed?"
+                    }
+                  ],
+                  "interpretation": "The decision made on a protest is final and cannot be appealed.",
+                  "domain_category": "Documentation"
+                },
+                "rule_number": "GR.8.6",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "GR.8"
+          },
+          {
+            "text": "",
+            "title": "Vehicle Eligibility",
+            "children": [
+              {
+                "text": "",
+                "title": "Student Developed Vehicle",
+                "children": [
+                  {
+                    "text": "Vehicles entered into Formula SAE competitions must be conceived, designed, fabricated and maintained by the student team members without direct involvement from professional engineers, automotive engineers, racers, machinists or related professionals.",
+                    "title": "Student Design and Fabrication",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team designs and builds their vehicle without professional help."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Students have the necessary skills to design and fabricate the vehicle."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Only student team members.",
+                          "q": "Who can design and fabricate the vehicles?"
+                        }
+                      ],
+                      "interpretation": "Vehicles must be entirely student-designed and fabricated, with no direct professional involvement.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.9.1.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The student team may use any literature or knowledge related to design and information from professionals or from academics as long as the information is given as a discussion of alternatives with their pros and cons.",
+                    "title": "Information Sources",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team consults a textbook to understand different suspension designs."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Students will use external information responsibly."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Yes, but only as a discussion of alternatives.",
+                          "q": "Can students use professional advice for design?"
+                        }
+                      ],
+                      "interpretation": "Students can use professional or academic information for design discussions, but not for direct design decisions.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.9.1.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Professionals must not make design decisions or drawings. The Faculty Advisor may be required to sign a statement of compliance with this restriction.",
+                    "title": "Professional Assistance",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A faculty advisor signs a compliance statement confirming no professional involvement."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Faculty advisors ensure compliance with the rule."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, they cannot.",
+                          "q": "Can professionals make design decisions for the team?"
+                        }
+                      ],
+                      "interpretation": "Professionals cannot make design decisions or drawings, and faculty advisors may need to confirm compliance.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.9.1.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Students should perform all fabrication tasks",
+                    "title": "Student Fabrication",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team fabricates their vehicle's chassis in the university workshop."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Students have access to necessary fabrication tools and facilities."
+                          }
+                        ],
+                        "confidence_score": 0.95,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Students should perform all fabrication tasks.",
+                          "q": "Who should perform the fabrication tasks?"
+                        }
+                      ],
+                      "interpretation": "All fabrication tasks should be performed by students.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "GR.9.1.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.9.1"
+              },
+              {
+                "text": "",
+                "title": "Definitions",
+                "children": [
+                  {
+                    "text": "The period beginning at the event of the Formula SAE series where the vehicle first competes and continuing until the start of the corresponding event held approximately 12 months later.",
+                    "title": "Competition Year",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle competes in May 2023, so its competition year ends in May 2024."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The competition year is consistently defined across events."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "It starts at the first competition event and ends at the next corresponding event.",
+                          "q": "When does the competition year start and end?"
+                        }
+                      ],
+                      "interpretation": "The competition year starts when the vehicle first competes and lasts until the next corresponding event.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.2.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A vehicle which has, at minimum, a newly built chassis and is in its initial Competition Year",
+                    "title": "First Year Vehicle",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team builds a new vehicle for the 2024 competition, making it a first-year vehicle."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The definition of a first-year vehicle is clear and consistent."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A new chassis and its first competition year.",
+                          "q": "What defines a first-year vehicle?"
+                        }
+                      ],
+                      "interpretation": "A first-year vehicle has a new chassis and is competing for the first time.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.2.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A vehicle which has competed in a previous Competition Year",
+                    "title": "Second Year Vehicle",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle that competed in 2023 and is competing again in 2024."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The definition of a second-year vehicle is clear and consistent."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A vehicle that has competed in one previous competition year.",
+                          "q": "What is a second-year vehicle?"
+                        }
+                      ],
+                      "interpretation": "A second-year vehicle has competed in one previous competition year.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.2.3",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "A vehicle which has competed in more than one previous Competition Year",
+                    "title": "Third Year Vehicle",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle that competed in 2022, 2023, and is competing again in 2024."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The definition of a third-year vehicle is clear and consistent."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "A vehicle that has competed in more than one previous competition year.",
+                          "q": "What is a third-year vehicle?"
+                        }
+                      ],
+                      "interpretation": "A third-year vehicle has competed in more than one previous competition year.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.2.4",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.9.2"
+              },
+              {
+                "text": "",
+                "title": "Formula SAE Competition Eligibility",
+                "children": [
+                  {
+                    "text": "Only First Year Vehicles may enter the Formula SAE Competitions. a. If there is any question about the status as a First Year Vehicle, the team must provide additional information and/or evidence.",
+                    "title": "First Year Vehicle Eligibility",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team provides documentation to prove their vehicle is a first-year entry."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Teams understand the eligibility requirements for competition."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Only first-year vehicles.",
+                          "q": "Which vehicles are eligible for Formula SAE competitions?"
+                        }
+                      ],
+                      "interpretation": "Only first-year vehicles are eligible to enter Formula SAE competitions, and teams must provide evidence if their vehicle's status is questioned.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.3.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Second Year Vehicles must not enter Formula SAE Competitions, unless permitted by the organizer of the specific competition.",
+                    "title": "Second Year Vehicle Restrictions",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A second-year vehicle is allowed to compete after receiving special permission."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Organizers have the discretion to allow second-year vehicles."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "Only if permitted by the competition organizer.",
+                          "q": "Can second-year vehicles enter Formula SAE competitions?"
+                        }
+                      ],
+                      "interpretation": "Second-year vehicles are generally not allowed to enter competitions unless specifically permitted by the organizer.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.3.2",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "Third Year Vehicles must not enter any Formula SAE Competitions",
+                    "title": "Third Year Vehicle Restrictions",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A team with a third-year vehicle is not eligible to compete."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The restriction on third-year vehicles is strictly enforced."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No, they are not allowed.",
+                          "q": "Are third-year vehicles allowed in competitions?"
+                        }
+                      ],
+                      "interpretation": "Third-year vehicles are not allowed to enter any Formula SAE competitions.",
+                      "domain_category": "Documentation"
+                    },
+                    "rule_number": "GR.9.3.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "GR.9.3"
+              }
+            ],
+            "rule_number": "GR.9"
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/88343833-36aa-4014-8add-18831801016a"
+  }

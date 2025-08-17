@@ -1,0 +1,9 @@
+nltk
+rouge
+pandas
+sentence_transformers
+graphrag
+pyyaml
+reductoai
+python-dotenv
+google-generativeai

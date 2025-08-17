@@ -1,0 +1,39 @@
+---
+alwaysApply: true
+---
+**Evaluation contract: formatting, normalization, and outputs**
+
+- **global output rules**:
+  - yes/no: lowercase 'yes' or 'no' only
+  - synonyms: separate with ';' (no extra spaces around ';')
+  - rule lists: ', ' separated (comma+space), canonicalized tokens
+  - retrieval: output rule text only (no extra words)
+
+- **compliance answers (dimensions, functional performance)**:
+  - return exactly two sections:
+    - 'Explanation: <short reason>'
+    - 'Answer: yes/no'
+  - post‑processing extracts the first 'yes'/'no' token from the 'Answer:' line for scoring
+
+- **definition**:
+  - return canonical component name(s)
+  - if multiple valid names: 'name1; name2'
+
+- **presence**:
+  - return 'yes' or 'no' as the first token
+
+- **compilation**:
+  - return only rule numbers, normalized and joined as 'AA.1, AA.1.1, ...'
+
+- **csv schema validation** (fail fast):
+  - required columns by subset per [eval/metrics/metrics.py](mdc:eval/metrics/metrics.py)
+  - row counts must match ground truth datasets
+
+- **results layout**:
+  - write run artifacts under `eval/results/<model_tag>_<YYYYMMDD_HHMMSS>/`
+  - include: per‑subset CSVs with 'model_prediction', consolidated `results.txt`, and a per‑question log (prompt, response, normalized output, correctness)
+
+- **non‑interactive runs**:
+  - auto‑generate timestamped filenames to avoid overwrite prompts
+  - always provide all six subset paths to the evaluator to ensure proper overall averaging
+

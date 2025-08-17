@@ -1,0 +1,13 @@
+{
+  "calls": 21,
+  "successes": 0,
+  "errors": 21,
+  "avg_latency_s": 15.959858349391393,
+  "p50_latency_s": 14.143513917922974,
+  "p90_latency_s": 28.35799765586853,
+  "total_tokens_sum": 33011,
+  "prompt_tokens_sum": 9433,
+  "output_tokens_sum": 1994,
+  "avg_total_tokens": 1571.952380952381,
+  "model": "gemini-2.5-pro"
+}

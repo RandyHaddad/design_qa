@@ -1,0 +1,33 @@
+---
+alwaysApply: false
+description: DesignQA retrieval best practices from the paper/hackathon; coding guidance for robust rule extraction
+globs: scripts/**, eval/**
+---
+## Retrieval in DesignQA (Rule Extraction)
+- Retrieval tests whether the system can locate the exact supporting rule text in the 140+ page Formula SAE handbook given a question. Errors here propagate to downstream subsets (definition, compliance).
+
+## Why naive RAG fails
+- Engineering docs are long, hierarchical, and heavily cross‑referenced
+- Fixed‑window chunking + vanilla embedding search often returns partial/irrelevant snippets
+- Rules include numbers, tables, and figures; pure text embeddings miss structure and visuals
+
+## What good retrieval requires (coding implications)
+- Smarter chunking: align chunks with rule sections/subsections, not arbitrary token windows; keep tables and figure captions attached
+- Hierarchical indexing: index by rule ID, section, subsection, page; allow direct mapping from queries mentioning IDs (e.g., `T.3.2`)
+- Context stitching: follow cross‑references (e.g., “see section T.3.2”) and pull linked excerpts together
+- Multi‑modal grounding: index images/figures alongside text; consider CLIP/BLIP image embeddings + text embeddings for hybrid search
+- Re‑ranking: use a cross‑encoder (MiniLM/BERT) to re‑rank top‑k candidates by semantic match to the query
+- Noise filtering: keep returned snippets short and high‑signal; precision over recall
+- Traceability: always return rule snippet with its ID and citation for auditability
+
+## Evaluation alignment
+- Retrieval accuracy is measured by whether the returned snippet matches the gold rule span (macro F1 over normalized tokens in [eval/metrics/metrics.py](mdc:eval/metrics/metrics.py))
+- Strict formatting for predictions (no extra words) improves overlap and scores
+
+## Practical checklist
+- Build a custom retriever; do not rely solely on off‑the‑shelf LlamaIndex default pipelines
+- Chunk by rule boundaries; preserve hierarchy metadata
+- Add cross‑reference expansion + small cross‑encoder re‑ranker
+- Optionally add hybrid text+image indexing for rules tied to figures
+- Return concise text and rule IDs to enable citations and debugging
+

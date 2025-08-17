@@ -1,0 +1,12 @@
+---
+globs: docs/**
+---
+**Docs assets overview**
+
+- `docs/images/` contains figures referenced in `README.md` and sample prompts/answers:
+  - dataset overview: [docs/images/designqa_overview.png](mdc:docs/images/designqa_overview.png)
+  - hackathon scoring: [docs/images/hackathon_scoring.png](mdc:docs/images/hackathon_scoring.png)
+  - example QA media used in the README: e.g., [docs/images/1.jpg](mdc:docs/images/1.jpg), [docs/images/1.png](mdc:docs/images/1.png), [docs/images/V.1.4.2a.jpg](mdc:docs/images/V.1.4.2a.jpg)
+
+- `docs/.gitkeep` maintains the directory in version control.
+

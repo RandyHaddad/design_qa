@@ -1,0 +1,1378 @@
+{
+    "usage": {
+      "credits": 4,
+      "num_pages": 4,
+      "num_fields": 477
+    },
+    "result": [
+      {
+        "rules": [
+          {
+            "text": "The vehicle must be open wheeled and open cockpit (a formula style body) with four wheels that are not in a straight line.",
+            "title": "Configuration",
+            "children": [
+              {
+                "text": "Open Wheel vehicles must satisfy all of the following criteria:\n\na. The top 180° of the wheels/tires must be unobstructed when viewed from vertically above the wheel.\n\nb. The wheels/tires must be unobstructed when viewed from the side.\n\nc. No part of the vehicle may enter a keep out zone defined by two lines extending vertically from positions 75 mm in front of and 75 mm aft of, the outer diameter of the front and rear tires in the side view elevation of the vehicle, with tires steered straight ahead. This keep out zone will extend laterally from the outside plane of the wheel/tire to the inboard plane of the wheel/tire.",
+                "title": "Open Wheel",
+                "figures": [
+                  {
+                    "figure_url": "fig-V.1.1",
+                    "figure_description": "Technical drawing illustrating spatial constraints with clearance diagram."
+                  }
+                ],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle design where the bodywork does not cover the top half of the wheels when viewed from above."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The vehicle design adheres to the open wheel criteria as specified."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The top 180° of the wheels/tires must be unobstructed when viewed from vertically above the wheel.",
+                      "q": "What is the requirement for the top view of the wheels?"
+                    },
+                    {
+                      "a": "The keep out zone is defined by two lines extending vertically from positions 75 mm in front of and 75 mm aft of the outer diameter of the front and rear tires.",
+                      "q": "What is the keep out zone for the vehicle?"
+                    }
+                  ],
+                  "interpretation": "The vehicle must have an open wheel design, ensuring that the wheels are not obstructed from above or the side, and must maintain a specific clearance zone around the wheels.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "V.1.1",
+                "cross_references": []
+              },
+              {
+                "text": "The vehicle must have a minimum wheelbase of 1525 mm.",
+                "title": "Wheelbase",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A vehicle with a wheelbase of 1600 mm meets the requirement."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "The measurement is taken from the center of the front axle to the center of the rear axle."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The minimum wheelbase required is 1525 mm.",
+                      "q": "What is the minimum wheelbase required for the vehicle?"
+                    }
+                  ],
+                  "interpretation": "The vehicle's wheelbase, the distance between the front and rear axles, must be at least 1525 mm.",
+                  "domain_category": "Design"
+                },
+                "rule_number": "V.1.2",
+                "cross_references": []
+              },
+              {
+                "text": "",
+                "title": "Vehicle Track",
+                "children": [
+                  {
+                    "text": "The track and center of gravity must combine to provide sufficient rollover stability. See IN.9.2",
+                    "title": "Rollover Stability",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle with a low center of gravity and wide track width to prevent rollover."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The vehicle's design considers both track width and center of gravity for stability."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Medium"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The track width and center of gravity must combine to provide sufficient rollover stability.",
+                          "q": "What factors contribute to the vehicle's rollover stability?"
+                        }
+                      ],
+                      "interpretation": "The vehicle's track width and center of gravity must be designed to ensure stability and prevent rollover during operation.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "V.1.3.1",
+                    "cross_references": [
+                      {
+                        "rule_id": "IN.9.2"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "The smaller track of the vehicle (front or rear) must be no less than 75% of the larger track.",
+                    "title": "Track Width Ratio",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "If the rear track is 1000 mm, the front track must be at least 750 mm."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The measurement is taken from the outermost points of the wheels."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The smaller track must be no less than 75% of the larger track.",
+                          "q": "What is the minimum track width ratio required?"
+                        }
+                      ],
+                      "interpretation": "The vehicle's track width, whether front or rear, must be at least 75% of the larger track width to ensure stability.",
+                      "domain_category": "Design"
+                    },
+                    "rule_number": "V.1.3.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "V.1.3"
+              },
+              {
+                "text": "",
+                "title": "Ground Clearance",
+                "children": [
+                  {
+                    "text": "Ground clearance must be sufficient to prevent any portion of the vehicle except the tires from touching the ground during dynamic events.",
+                    "title": "Dynamic Event Clearance",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle with a ground clearance of 100 mm to prevent scraping during turns."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The vehicle is tested on a flat surface to ensure compliance."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "No part of the vehicle except the tires should touch the ground.",
+                          "q": "What must be ensured regarding ground clearance during dynamic events?"
+                        }
+                      ],
+                      "interpretation": "The vehicle must have enough ground clearance to ensure that no part other than the tires touches the ground during events.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "V.1.4.1",
+                    "cross_references": []
+                  },
+                  {
+                    "text": "The distance to the ground below the Lower Side Impact Structure (F.6.4.5, F.7.5.1) at its lowest point should be 75 mm or less.",
+                    "title": "Lower Side Impact Structure Clearance",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle with a side impact structure clearance of 70 mm."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The measurement is taken at the lowest point of the structure."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Medium"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The clearance should be 75 mm or less.",
+                          "q": "What is the maximum allowable clearance for the Lower Side Impact Structure?"
+                        }
+                      ],
+                      "interpretation": "The clearance below the Lower Side Impact Structure must be 75 mm or less to ensure safety and compliance with design standards.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "V.1.4.2",
+                    "cross_references": [
+                      {
+                        "rule_id": "F.6.4.5"
+                      },
+                      {
+                        "rule_id": "F.7.5.1"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "Intentional or excessive ground contact of any portion of the vehicle other than the tires will forfeit a run or an entire dynamic event.\n\nThe intent is that sliding skirts or other devices that by design, fabrication or as a consequence of moving, contact the track surface are prohibited and any unintended contact with the ground which causes damage, or in the opinion of the Dynamic Event Officials could result in damage to the track, will result in forfeit of a run or an entire dynamic event.",
+                    "title": "Ground Contact Penalty",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle with a low-hanging component that scrapes the track, leading to disqualification."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "The rule is enforced during all dynamic events."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Medium"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "The vehicle may forfeit a run or the entire dynamic event.",
+                          "q": "What happens if a vehicle part other than the tires touches the ground?"
+                        }
+                      ],
+                      "interpretation": "If any part of the vehicle other than the tires makes intentional or excessive contact with the ground, it may result in disqualification from the event.",
+                      "domain_category": "Performance"
+                    },
+                    "rule_number": "V.1.4.3",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "V.1.4"
+              },
+              {
+                "text": "",
+                "title": "Driver",
+                "children": [
+                  {
+                    "text": "",
+                    "title": "Accommodation",
+                    "children": [
+                      {
+                        "text": "The vehicle must be able to accommodate drivers of sizes ranging from 5th percentile female up to 95th percentile male.\n\nAccommodation includes driver position, driver controls, and driver equipment.\n\nAnthropometric data may be found on the FSAE Online Website.",
+                        "title": "Driver Size Accommodation",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with adjustable seats and controls to fit a wide range of driver sizes."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The vehicle design includes adjustable components for driver accommodation."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "From 5th percentile female to 95th percentile male.",
+                              "q": "What range of driver sizes must the vehicle accommodate?"
+                            }
+                          ],
+                          "interpretation": "The vehicle must be designed to fit drivers of various sizes, from small females to large males, ensuring comfort and accessibility.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.2.1.1",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "The driver’s head and hands must not contact the ground in any rollover attitude.",
+                        "title": "Rollover Protection",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a roll cage that prevents the driver's head from touching the ground during a rollover."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The vehicle includes a roll cage or similar protective structure."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "The driver's head and hands must not contact the ground.",
+                              "q": "What must be ensured regarding driver safety in a rollover?"
+                            }
+                          ],
+                          "interpretation": "In the event of a rollover, the vehicle must protect the driver such that their head and hands do not touch the ground.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.2.1.2",
+                        "cross_references": []
+                      }
+                    ],
+                    "rule_number": "V.2.1"
+                  },
+                  {
+                    "text": "a. The driver must have sufficient visibility to the front and sides of the vehicle\n\nb. When seated in a normal driving position, the driver must have a minimum field of vision of 100° to both sides\n\nc. If mirrors are required for this rule, they must remain in place and adjusted to enable the required visibility throughout all dynamic events.",
+                    "title": "Visibility",
+                    "figures": [],
+                    "children": [],
+                    "enrichment": {
+                      "examples": [
+                        {
+                          "example": "A vehicle equipped with side mirrors to ensure a 100° field of vision."
+                        }
+                      ],
+                      "metadata": {
+                        "assumptions_made": [
+                          {
+                            "assumption": "Mirrors are properly adjusted and maintained during events."
+                          }
+                        ],
+                        "confidence_score": 0.9,
+                        "risk_of_enrichment": "Low"
+                      },
+                      "possible_q&a": [
+                        {
+                          "a": "100° to both sides.",
+                          "q": "What is the minimum field of vision required for the driver?"
+                        }
+                      ],
+                      "interpretation": "The vehicle must provide the driver with adequate visibility to the front and sides, with a minimum field of vision of 100° to each side, using mirrors if necessary.",
+                      "domain_category": "Safety"
+                    },
+                    "rule_number": "V.2.2",
+                    "cross_references": []
+                  }
+                ],
+                "rule_number": "V.2"
+              },
+              {
+                "text": "",
+                "title": "Suspension and Steering",
+                "children": [
+                  {
+                    "text": "",
+                    "title": "Suspension",
+                    "children": [
+                      {
+                        "text": "The vehicle must have a fully operational suspension system with shock absorbers, front and rear, with usable minimum wheel travel of 50 mm, with a driver seated.",
+                        "title": "Operational Suspension System",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a suspension system that allows for 60 mm of wheel travel."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The suspension system is tested with a driver seated."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "50 mm with a driver seated.",
+                              "q": "What is the minimum wheel travel required for the suspension system?"
+                            }
+                          ],
+                          "interpretation": "The vehicle must be equipped with a functional suspension system that includes shock absorbers and allows for at least 50 mm of wheel travel.",
+                          "domain_category": "Performance"
+                        },
+                        "rule_number": "V.3.1.1",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Officials may disqualify vehicles which do not represent a serious attempt at an operational suspension system, or which demonstrate handling inappropriate for an autocross circuit.",
+                        "title": "Disqualification for Inadequate Suspension",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a rigid suspension that fails to absorb shocks properly."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The suspension system is evaluated during technical inspection."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Medium"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "Inadequate suspension or poor handling.",
+                              "q": "What can lead to disqualification regarding the suspension system?"
+                            }
+                          ],
+                          "interpretation": "Vehicles with inadequate suspension systems or poor handling may be disqualified from the competition.",
+                          "domain_category": "Performance"
+                        },
+                        "rule_number": "V.3.1.2",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "All suspension mounting points must be visible at Technical Inspection by direct view or by removing any covers.",
+                        "title": "Visibility of Suspension Mounting Points",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with transparent covers over suspension mounting points for easy inspection."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Inspectors have access to tools to remove covers if necessary."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "They must be visible either directly or by removing covers.",
+                              "q": "What must be ensured about suspension mounting points during inspection?"
+                            }
+                          ],
+                          "interpretation": "During technical inspection, all suspension mounting points must be visible, either directly or by removing covers.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "V.3.1.3",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Fasteners in the Suspension system are Critical Fasteners, see T.8.2",
+                        "title": "Critical Fasteners in Suspension",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "Using high-strength bolts for suspension components as per T.8.2."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The fasteners meet the criteria specified in T.8.2."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Medium"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "They are classified as Critical Fasteners.",
+                              "q": "What is the classification of fasteners in the suspension system?"
+                            }
+                          ],
+                          "interpretation": "Fasteners used in the suspension system are considered critical and must meet specific standards as outlined in T.8.2.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.1.4",
+                        "cross_references": [
+                          {
+                            "rule_id": "T.8.2"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "All spherical rod ends and spherical bearings on the suspension and steering must be one of:\n\n• Mounted in double shear\n\n• Captured by having a screw/bolt head or washer with an outside diameter that is larger than spherical bearing housing inside diameter.",
+                        "title": "Spherical Bearings and Rod Ends",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A suspension system with spherical bearings mounted in double shear for added security."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The mounting method prevents dislodgement during operation."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "In double shear or captured with a larger screw/bolt head or washer.",
+                              "q": "How must spherical rod ends and bearings be mounted?"
+                            }
+                          ],
+                          "interpretation": "Spherical rod ends and bearings must be securely mounted, either in double shear or with a larger screw/bolt head or washer to prevent dislodgement.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.1.5",
+                        "cross_references": []
+                      }
+                    ],
+                    "rule_number": "V.3.1"
+                  },
+                  {
+                    "text": "",
+                    "title": "Steering",
+                    "children": [
+                      {
+                        "text": "The Steering Wheel must be mechanically connected to the front wheels.",
+                        "title": "Mechanical Connection",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a rack and pinion steering system."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The mechanical connection is maintained throughout the event."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "Through a mechanical connection.",
+                              "q": "How must the steering wheel be connected to the front wheels?"
+                            }
+                          ],
+                          "interpretation": "The steering wheel must have a direct mechanical linkage to the front wheels, ensuring precise control.",
+                          "domain_category": "Performance"
+                        },
+                        "rule_number": "V.3.2.1",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Electrically actuated steering of the front wheels is prohibited.",
+                        "title": "Prohibition of Electrically Actuated Steering",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle using a traditional mechanical steering system instead of electric actuators."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The rule is enforced to prevent failures associated with electric steering."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "No, it is prohibited.",
+                              "q": "Is electrically actuated steering allowed for the front wheels?"
+                            }
+                          ],
+                          "interpretation": "The use of electric actuators for steering the front wheels is not allowed, ensuring mechanical reliability.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.2.2",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Steering systems must use a rigid mechanical linkage capable of tension and compression loads for operation.",
+                        "title": "Rigid Mechanical Linkage",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering system with a solid metal linkage to ensure durability."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The linkage is tested for both tension and compression."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "A rigid mechanical linkage capable of tension and compression loads.",
+                              "q": "What type of linkage must the steering system use?"
+                            }
+                          ],
+                          "interpretation": "The steering system must be designed with a rigid mechanical linkage that can handle both tension and compression loads.",
+                          "domain_category": "Performance"
+                        },
+                        "rule_number": "V.3.2.3",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "The steering system must have positive steering stops that prevent the steering linkages from locking up (the inversion of a four bar linkage at one of the pivots). The stops:\n\na. Must prevent the wheels and tires from contacting suspension, bodywork, or Chassis during the track events\n\nb. May be placed on the uprights or on the rack",
+                        "title": "Positive Steering Stops",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with steering stops installed on the uprights to limit wheel movement."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The stops are properly installed and maintained."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Medium"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "To prevent the steering linkages from locking up and avoid contact with other vehicle parts.",
+                              "q": "What is the purpose of positive steering stops?"
+                            }
+                          ],
+                          "interpretation": "The steering system must include stops to prevent the linkages from locking up and to avoid contact with other vehicle parts.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.2.4",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Allowable steering system free play is limited to seven degrees (7°) total measured at the steering wheel.",
+                        "title": "Steering System Free Play",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a steering system that has been adjusted to minimize free play."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The free play is measured accurately during inspection."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "Seven degrees (7°) total measured at the steering wheel.",
+                              "q": "What is the maximum allowable free play in the steering system?"
+                            }
+                          ],
+                          "interpretation": "The steering system must be designed to limit free play to a maximum of 7° at the steering wheel to ensure precise control.",
+                          "domain_category": "Performance"
+                        },
+                        "rule_number": "V.3.2.5",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "The steering rack must be mechanically attached to the Chassis.",
+                        "title": "Steering Rack Attachment",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with a bolted steering rack to the chassis for secure attachment."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The attachment method is robust and secure."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "It must be mechanically attached.",
+                              "q": "How must the steering rack be attached to the chassis?"
+                            }
+                          ],
+                          "interpretation": "The steering rack must be securely attached to the chassis to ensure stability and control.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.2.6",
+                        "cross_references": [
+                          {
+                            "rule_id": "F.5.14"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Joints between all components attaching the Steering Wheel to the steering rack must be mechanical and be visible at Technical Inspection. Bonded joints without a mechanical backup are not permitted.",
+                        "title": "Joint Visibility",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering system with visible bolted joints for inspection."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "Inspectors have clear access to view all joints."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "They must be mechanical and visible at inspection.",
+                              "q": "What is required for joints in the steering system?"
+                            }
+                          ],
+                          "interpretation": "All joints in the steering system must be mechanical and visible during inspection, with no reliance on bonded joints without mechanical backup.",
+                          "domain_category": "Documentation"
+                        },
+                        "rule_number": "V.3.2.7",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "Fasteners in the steering system are Critical Fasteners, see T.8.2",
+                        "title": "Critical Fasteners in Steering",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "Using high-grade bolts in the steering system as per T.8.2."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The fasteners meet the criteria specified in T.8.2."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Medium"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "As Critical Fasteners.",
+                              "q": "How are fasteners in the steering system classified?"
+                            }
+                          ],
+                          "interpretation": "Fasteners used in the steering system are critical and must comply with standards outlined in T.8.2.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.2.8",
+                        "cross_references": [
+                          {
+                            "rule_id": "T.8.2"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Spherical rod ends and spherical bearings in the steering must meet V.3.1.5 above",
+                        "title": "Spherical Bearings in Steering",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering system with spherical bearings mounted in double shear."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The mounting method prevents dislodgement during operation."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "They must meet the mounting requirements outlined in V.3.1.5.",
+                              "q": "What requirements must spherical bearings in the steering meet?"
+                            }
+                          ],
+                          "interpretation": "Spherical bearings in the steering system must be mounted securely, following the guidelines in V.3.1.5.",
+                          "domain_category": "Safety"
+                        },
+                        "rule_number": "V.3.2.9",
+                        "cross_references": [
+                          {
+                            "rule_id": "V.3.1.5"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "Rear wheel steering may be used.\n\na. Rear wheel steering must incorporate mechanical stops to limit the range of angular movement of the rear wheels to a maximum of six degrees (6°).\n\nb. The team must provide the ability for the steering angle range to be verified at Technical Inspection with a driver in the vehicle.\n\nc. Rear wheel steering may be electrically actuated.",
+                        "title": "Rear Wheel Steering",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with rear wheel steering that includes mechanical stops to limit movement."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The mechanical stops are properly installed and functional."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Medium"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "Six degrees (6°).",
+                              "q": "What is the maximum angular movement allowed for rear wheel steering?"
+                            }
+                          ],
+                          "interpretation": "Rear wheel steering is allowed but must include mechanical stops to limit movement to 6°, and the angle must be verifiable during inspection. Electric actuation is permitted.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.2.10",
+                        "cross_references": []
+                      }
+                    ],
+                    "rule_number": "V.3.2"
+                  },
+                  {
+                    "text": "",
+                    "title": "Steering Wheel",
+                    "children": [
+                      {
+                        "text": "In any angular position, the Steering Wheel must meet T.1.4.4",
+                        "title": "Angular Position Compliance",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering wheel designed to meet T.1.4.4 specifications at all angles."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The steering wheel design adheres to T.1.4.4."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "It must meet the specifications in T.1.4.4.",
+                              "q": "What must the steering wheel comply with in any angular position?"
+                            }
+                          ],
+                          "interpretation": "The steering wheel must comply with the specifications in T.1.4.4, regardless of its angular position.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.3.1",
+                        "cross_references": [
+                          {
+                            "rule_id": "T.1.4.4"
+                          }
+                        ]
+                      },
+                      {
+                        "text": "The Steering Wheel must be attached to the column with a quick disconnect.",
+                        "title": "Quick Disconnect",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering wheel with a quick release hub for easy detachment."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The quick disconnect is functional and reliable."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "A quick disconnect mechanism.",
+                              "q": "What feature must the steering wheel have for attachment?"
+                            }
+                          ],
+                          "interpretation": "The steering wheel must be equipped with a quick disconnect mechanism for easy removal and attachment.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.3.2",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "The driver must be able to operate the quick disconnect while in the normal driving position with gloves on.",
+                        "title": "Operation with Gloves",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A quick disconnect that can be easily operated with racing gloves."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The driver is wearing standard racing gloves."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "Operate it while in the normal driving position with gloves on.",
+                              "q": "What must the driver be able to do with the quick disconnect?"
+                            }
+                          ],
+                          "interpretation": "The quick disconnect mechanism must be operable by the driver while wearing gloves and seated in the normal driving position.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.3.3",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "The Steering Wheel must have a continuous perimeter that is near circular or near oval. The outer perimeter profile may have some straight sections, but no concave sections. “H”, “Figure 8”, or cutout wheels are not allowed.",
+                        "title": "Steering Wheel Shape",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A steering wheel with a near-oval shape and no concave sections."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The steering wheel design prioritizes ergonomic handling."
+                              }
+                            ],
+                            "confidence_score": 0.9,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "“H”, “Figure 8”, or cutout shapes are not allowed.",
+                              "q": "What shapes are prohibited for the steering wheel?"
+                            }
+                          ],
+                          "interpretation": "The steering wheel must have a continuous, near-circular or near-oval shape, with no concave sections, ensuring ergonomic handling.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.3.3.4",
+                        "cross_references": []
+                      }
+                    ],
+                    "rule_number": "V.3.3"
+                  },
+                  {
+                    "text": "",
+                    "title": "Wheels and Tires",
+                    "children": [
+                      {
+                        "text": "Wheels must be 203.2 mm (8.0 inches) or more in diameter.",
+                        "title": "Wheel Size",
+                        "figures": [],
+                        "children": [],
+                        "enrichment": {
+                          "examples": [
+                            {
+                              "example": "A vehicle with 9-inch diameter wheels to meet the requirement."
+                            }
+                          ],
+                          "metadata": {
+                            "assumptions_made": [
+                              {
+                                "assumption": "The wheel size is measured accurately to ensure compliance."
+                              }
+                            ],
+                            "confidence_score": 0.95,
+                            "risk_of_enrichment": "Low"
+                          },
+                          "possible_q&a": [
+                            {
+                              "a": "203.2 mm (8.0 inches).",
+                              "q": "What is the minimum diameter required for the wheels?"
+                            }
+                          ],
+                          "interpretation": "The wheels on the vehicle must have a minimum diameter of 203.2 mm (8.0 inches) to ensure compatibility with standard racing tires.",
+                          "domain_category": "Design"
+                        },
+                        "rule_number": "V.4.1",
+                        "cross_references": []
+                      },
+                      {
+                        "text": "",
+                        "title": "Wheel Attachment",
+                        "children": [
+                          {
+                            "text": "Any wheel mounting system that uses a single retaining nut must incorporate a device to retain the nut and the wheel if the nut loosens.\n\nA second nut (jam nut) does not meet this requirement",
+                            "title": "Single Retaining Nut System",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A wheel hub with a locking mechanism to secure the retaining nut."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "The retaining device is robust and reliable."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Medium"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "A device to retain the nut and wheel if the nut loosens.",
+                                  "q": "What is required if a single retaining nut is used for wheel attachment?"
+                                }
+                              ],
+                              "interpretation": "If a single retaining nut is used for wheel attachment, a secondary device must be in place to secure the nut and wheel, as a jam nut is insufficient.",
+                              "domain_category": "Safety"
+                            },
+                            "rule_number": "V.4.2.1",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "Teams using modified lug bolts or custom designs must provide proof that Good Engineering Practices have been followed in their design.",
+                            "title": "Modified Lug Bolts",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A team presenting engineering analysis for custom wheel bolts."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "The engineering practices ensure the safety and reliability of the design."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Medium"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "Proof that Good Engineering Practices have been followed.",
+                                  "q": "What must teams provide if using modified lug bolts?"
+                                }
+                              ],
+                              "interpretation": "Teams must demonstrate that any modified lug bolts or custom wheel designs adhere to Good Engineering Practices, ensuring safety and reliability.",
+                              "domain_category": "Documentation"
+                            },
+                            "rule_number": "V.4.2.2",
+                            "cross_references": []
+                          },
+                          {
+                            "text": "If used, aluminum wheel nuts must be hard anodized and in pristine condition.",
+                            "title": "Aluminum Wheel Nuts",
+                            "figures": [],
+                            "children": [],
+                            "enrichment": {
+                              "examples": [
+                                {
+                                  "example": "A vehicle with hard anodized aluminum wheel nuts that show no signs of wear."
+                                }
+                              ],
+                              "metadata": {
+                                "assumptions_made": [
+                                  {
+                                    "assumption": "The anodizing process enhances the durability of the wheel nuts."
+                                  }
+                                ],
+                                "confidence_score": 0.9,
+                                "risk_of_enrichment": "Medium"
+                              },
+                              "possible_q&a": [
+                                {
+                                  "a": "They must be hard anodized and in pristine condition.",
+                                  "q": "What condition must aluminum wheel nuts be in if used?"
+                                }
+                              ],
+                              "interpretation": "Aluminum wheel nuts must be hard anodized to enhance durability and must be in excellent condition to ensure safety.",
+                              "domain_category": "Safety"
+                            },
+                            "rule_number": "V.4.2.3",
+                            "cross_references": []
+                          }
+                        ],
+                        "rule_number": "V.4.2"
+                      }
+                    ],
+                    "rule_number": "V.4"
+                  }
+                ],
+                "rule_number": "V.3"
+              }
+            ],
+            "rule_number": "V.1"
+          },
+          {
+            "text": "Vehicles may have two types of tires, Dry and Wet",
+            "table": null,
+            "title": "Tires",
+            "figures": [],
+            "children": [
+              {
+                "text": "The tires on the vehicle when it is presented for Technical Inspection. May be any size or type, slicks or treaded.",
+                "title": "Dry Tires",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team presents their vehicle with slick dry tires for the technical inspection."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Dry tires are only used during dry conditions."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Any size or type, including slicks or treaded, is allowed for dry tires.",
+                      "q": "What types of dry tires are allowed?"
+                    },
+                    {
+                      "a": "Dry tires are inspected during the Technical Inspection.",
+                      "q": "When are dry tires inspected?"
+                    }
+                  ],
+                  "interpretation": "Dry tires are the ones used during technical inspection and can be of any size or type, including slicks or treaded.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "V.4.3.1",
+                "cross_references": []
+              },
+              {
+                "text": "Any size or type of treaded or grooved tire where the tread pattern or grooves were molded in by the tire manufacturer, or were cut by the tire manufacturer or appointed agent. Any grooves that have been cut must have documented proof that this rule was met. There is a minimum tread depth of 2.4 mm.",
+                "title": "Wet Tires",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses wet tires with a tread depth of 3 mm, molded by the manufacturer."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams will have documentation for any manufacturer-cut grooves."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "The minimum tread depth for wet tires is 2.4 mm.",
+                      "q": "What is the minimum tread depth for wet tires?"
+                    },
+                    {
+                      "a": "No, any grooves must be cut by the manufacturer or an appointed agent, with documented proof.",
+                      "q": "Can teams cut grooves into wet tires themselves?"
+                    }
+                  ],
+                  "interpretation": "Wet tires must have a tread pattern or grooves that are either molded or cut by the manufacturer, with a minimum tread depth of 2.4 mm.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "V.4.3.2",
+                "cross_references": []
+              },
+              {
+                "text": "All four Dry Tires and Wheels or all four Wet Tires and Wheels do not have to be identical. Once each tire set has been presented for Technical Inspection, any tire compound or size, or wheel type or size must not be changed.",
+                "title": "Tire Set",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team uses two different brands of tires in their dry tire set."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams will not attempt to change tire specifications after inspection."
+                      }
+                    ],
+                    "confidence_score": 0.9,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Yes, all four tires and wheels in a set do not have to be identical.",
+                      "q": "Can a team use different types of tires in a set?"
+                    },
+                    {
+                      "a": "No, tire compounds or sizes cannot be changed after they have been presented for Technical Inspection.",
+                      "q": "Can tire compounds be changed after inspection?"
+                    }
+                  ],
+                  "interpretation": "Teams can use non-identical tires and wheels in a set, but cannot change the tire compound, size, or wheel type after inspection.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "V.4.3.3",
+                "cross_references": []
+              },
+              {
+                "text": "Tire Pressure must be in the range allowed by the manufacturer at all times. Tire Pressure may be inspected at any time.",
+                "title": "Tire Pressure",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team checks their tire pressure before each event to ensure compliance."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams will adhere to manufacturer specifications for tire pressure."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "Tire pressure can be inspected at any time.",
+                      "q": "When can tire pressure be inspected?"
+                    },
+                    {
+                      "a": "Tire pressure must be within the range allowed by the manufacturer.",
+                      "q": "What should the tire pressure be?"
+                    }
+                  ],
+                  "interpretation": "Tire pressure must always be within the manufacturer's specified range and can be checked at any time during the competition.",
+                  "domain_category": "Performance"
+                },
+                "rule_number": "V.4.3.4",
+                "cross_references": []
+              },
+              {
+                "text": "Teams must not perform any hand cutting, grooving or modification of the tires. Tire warmers are not allowed. No traction enhancers may be applied to the tires at any time onsite at the competition.",
+                "title": "Requirements for All Tires",
+                "figures": [],
+                "children": [],
+                "enrichment": {
+                  "examples": [
+                    {
+                      "example": "A team ensures their tires are compliant by not using any traction enhancers."
+                    }
+                  ],
+                  "metadata": {
+                    "assumptions_made": [
+                      {
+                        "assumption": "Teams will follow the rules to ensure fair competition."
+                      }
+                    ],
+                    "confidence_score": 0.95,
+                    "risk_of_enrichment": "Low"
+                  },
+                  "possible_q&a": [
+                    {
+                      "a": "No, teams cannot perform any hand cutting, grooving, or modification of the tires.",
+                      "q": "Can teams modify their tires by hand?"
+                    },
+                    {
+                      "a": "No, tire warmers are not allowed.",
+                      "q": "Are tire warmers allowed?"
+                    }
+                  ],
+                  "interpretation": "Teams are prohibited from modifying tires by hand, using tire warmers, or applying traction enhancers during the competition.",
+                  "domain_category": "Safety"
+                },
+                "rule_number": "V.4.3.5",
+                "cross_references": []
+              }
+            ],
+            "rule_number": "V.4.3",
+            "cross_references": []
+          }
+        ]
+      }
+    ],
+    "citations": null,
+    "studio_link": "https://studio.reducto.ai/job/a2a7c20b-c79d-4c65-97ef-461a1e50ac80"
+  }
